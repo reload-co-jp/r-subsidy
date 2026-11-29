@@ -31,13 +31,13 @@
     "デジタル化"
   ],
   "usePurpose": "設備整備・IT導入をしたい / エコ・SDGs活動支援がほしい",
-  "status": "closed",
+  "status": "open",
   "workflow": "さいたま市商用車の電動化等普及促進補助金",
   "subsidizedRate": null,
   "upperLimit": "0円",
   "lowerLimit": null,
   "startDate": "2025-12-31",
-  "endDate": "2025-12-31",
+  "endDate": "2027-03-19",
   "source": "jgrants",
   "referenceUrl": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYUWMA5",
   "updatedAt": "2026-08-08T07:49:02.342Z"

@@ -22,13 +22,13 @@
     "デジタル化"
   ],
   "usePurpose": "人材育成を行いたい / 雇用・職場環境を改善したい / 設備整備・IT導入をしたい",
-  "status": "closed",
+  "status": "open",
   "workflow": "病院勤務者勤務環境改善事業・救急医療体制強化事業",
   "subsidizedRate": "【病院勤務者勤務環境改善事業】1/2（施設・設備整備事業は2/3）　　【救急医療体制強化事業】1/4",
   "upperLimit": "0円",
   "lowerLimit": null,
   "startDate": "2024-10-29",
-  "endDate": "2025-05-31",
+  "endDate": "2026-11-30",
   "source": "jgrants",
   "referenceUrl": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDKBZMA5",
   "updatedAt": "2026-05-26T06:10:52.247Z"

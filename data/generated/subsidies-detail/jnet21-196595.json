@@ -1,0 +1,31 @@
+{
+  "overview": "物価高騰の影響を受け厳しい経営環境下にある市内農業者等に対し、経営の安定及び継続を後押しするため、補助金を交付します。申請期間：令和8年11月16日（月曜日）～令和9年2月1日（月曜日）募集期間2026年11月16日～2027年2月1日",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>物価高騰の影響を受け厳しい経営環境下にある市内農業者等に対し、経営の安定及び継続を後押しするため、補助金を交付します。申請期間：令和8年11月16日（月曜日）～令和9年2月1日（月曜日）募集期間2026年11月16日～2027年2月1日</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：経営改善・経営強化</li><li>業種：農業，林業</li><li>地域：京都府</li><li>実施機関：宮津市</li><li>J-Net21掲載日：2026-11-19</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/196595\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "京都府"
+  ],
+  "industries": [
+    "農業",
+    "林業"
+  ],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [],
+  "usePurpose": "経営改善・経営強化",
+  "status": "open",
+  "workflow": "宮津市",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": "2026-11-16",
+  "endDate": "2027-02-01",
+  "referenceUrl": "https://www.city.miyazu.kyoto.jp/soshiki/10/31796.html",
+  "updatedAt": "2026-11-19T00:00:00.000Z",
+  "id": "jnet21-196595",
+  "slug": "jnet21-196595",
+  "title": "宮津市農業者等物価高騰対策支援事業補助金の申請受付について",
+  "source": "jnet21"
+}

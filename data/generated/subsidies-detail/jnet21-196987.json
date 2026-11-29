@@ -1,0 +1,28 @@
+{
+  "overview": "震災からの事業再建に取り組む事業者で「石川県なりわい再建支援補助金」・「小規模事業者持続化補助金（災害支援枠（令和6年能登半島地震））」「中小企業持続化補助金（災害支援枠（令和6年能登半島地震））」のいずれかの交付を受けた場合に上乗せ補助します。",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>震災からの事業再建に取り組む事業者で「石川県なりわい再建支援補助金」・「小規模事業者持続化補助金（災害支援枠（令和6年能登半島地震））」「中小企業持続化補助金（災害支援枠（令和6年能登半島地震））」のいずれかの交付を受けた場合に上乗せ補助します。</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：被災事業者支援</li><li>業種：指定無し</li><li>地域：石川県</li><li>実施機関：七尾市</li><li>J-Net21掲載日：2026-11-26</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/196987\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "石川県"
+  ],
+  "industries": [],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [],
+  "usePurpose": "被災事業者支援",
+  "status": "unknown",
+  "workflow": "七尾市",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": null,
+  "endDate": null,
+  "referenceUrl": "https://www.city.nanao.lg.jp/sangyou-s/nariwaisaisei.html",
+  "updatedAt": "2026-11-26T00:00:00.000Z",
+  "id": "jnet21-196987",
+  "slug": "jnet21-196987",
+  "title": "七尾市なりわい再生支援補助金",
+  "source": "jnet21"
+}

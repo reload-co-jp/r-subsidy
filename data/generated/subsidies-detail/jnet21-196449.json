@@ -1,0 +1,30 @@
+{
+  "overview": "本事業は、鹿児島市が主催する創業に関するセミナー等の修了者が中心市街地や団地核の空き店舗を活用して新規開業する場合、空き店舗の整備に要する経費に対して、一部を補助するものです。募集期間（第3次募集）：令和8年10月1日（木曜日）～11月30日（月曜日）※申し込みを希望される方は、必ず事前にご相談ください。募集期間2026年10月1日～2026年11月30日",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>本事業は、鹿児島市が主催する創業に関するセミナー等の修了者が中心市街地や団地核の空き店舗を活用して新規開業する場合、空き店舗の整備に要する経費に対して、一部を補助するものです。募集期間（第3次募集）：令和8年10月1日（木曜日）～11月30日（月曜日）※申し込みを希望される方は、必ず事前にご相談ください。募集期間2026年10月1日～2026年11月30日</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：起業・創業、地域活性化、経営改善・経営強化</li><li>業種：指定無し</li><li>地域：鹿児島県</li><li>実施機関：鹿児島市</li><li>J-Net21掲載日：2026-11-18</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/196449\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "鹿児島県"
+  ],
+  "industries": [],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [
+    "創業"
+  ],
+  "usePurpose": "起業・創業、地域活性化、経営改善・経営強化",
+  "status": "open",
+  "workflow": "鹿児島市",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": "2026-10-01",
+  "endDate": "2026-11-30",
+  "referenceUrl": "https://www.city.kagoshima.lg.jp/san-shien/sougyousyatenanto.html",
+  "updatedAt": "2026-11-18T00:00:00.000Z",
+  "id": "jnet21-196449",
+  "slug": "jnet21-196449",
+  "title": "令和8年度空き店舗を活用して開業する場合の整備費用を補助します～創業者テナントマッチング事業（鹿児島市）",
+  "source": "jnet21"
+}
