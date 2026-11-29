@@ -11,6 +11,7 @@ import {
 } from "../../../lib/site"
 import { Breadcrumb } from "../../../components/elements/breadcrumb"
 import { RichMarkdown } from "../../../components/elements/rich-markdown"
+import ArticleAd from "../../../components/elements/article-ad"
 import type { Guide } from "../page"
 import type { SubsidyIndexItem } from "../../../lib/types"
 
@@ -246,6 +247,7 @@ const Page: FC<Props> = async ({ params }) => {
         <div style={{ color: "var(--text-base)" }} className="rich-html">
           <RichMarkdown>{item.body}</RichMarkdown>
         </div>
+        <ArticleAd />
       </div>
 
       {item.tags.length > 0 && (

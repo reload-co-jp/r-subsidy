@@ -9,6 +9,7 @@ import StatusBadge, {
   STATUS_LABEL,
 } from "../../../components/elements/status-badge"
 import SubsidyLinkList from "../../../components/elements/subsidy-link-list"
+import ArticleAd from "../../../components/elements/article-ad"
 import fs from "fs"
 import path from "path"
 import type { Metadata } from "next"
@@ -746,6 +747,8 @@ const Page: FC<Props> = async ({ params }) => {
           </div>
         )}
       </section>
+
+      <ArticleAd />
 
       {lawyerComment && (
         <section

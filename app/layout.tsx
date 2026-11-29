@@ -17,6 +17,7 @@ import { loadUpdateHistory, toJstDate } from "../lib/seo"
 import { formatDate } from "../lib/format"
 
 const GA_MEASUREMENT_ID = "G-LECQC20MLT"
+const ADSENSE_CLIENT_ID = "ca-pub-6542845006087970"
 const isProduction = process.env.NODE_ENV === "production"
 
 export const metadata: Metadata = {
@@ -97,6 +98,13 @@ const RootLayout = ({ children }: { children: React.ReactNode }) => {
           href="/llms.txt"
           title="LLMs.txt"
         />
+        {isProduction && (
+          <script
+            async
+            src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT_ID}`}
+            crossOrigin="anonymous"
+          />
+        )}
       </head>
       <body>
         <script

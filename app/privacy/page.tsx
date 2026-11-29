@@ -5,7 +5,7 @@ import { OPERATOR_NAME, SITE_NAME, absoluteUrl } from "../../lib/site"
 
 export const metadata: Metadata = {
   title: "プライバシーポリシー",
-  description: `${SITE_NAME}におけるアクセス解析（Google アナリティクス）、Cookie、補助金診断の入力情報の取り扱いについて説明します。`,
+  description: `${SITE_NAME}におけるアクセス解析（Google アナリティクス）、広告配信（Google アドセンス）、Cookie、補助金診断の入力情報の取り扱いについて説明します。`,
   alternates: {
     canonical: absoluteUrl("/privacy/"),
   },
@@ -49,7 +49,26 @@ export default function PrivacyPage() {
         </section>
         <section>
           <h2 style={{ fontSize: "1.15rem", marginBottom: ".5rem" }}>
-            2. 補助金診断の入力情報について
+            2. 広告配信について
+          </h2>
+          <p>
+            本サイトでは、第三者配信の広告サービス「Google
+            アドセンス」を利用しています。Google
+            などの第三者配信事業者は Cookie
+            を使用して、利用者が本サイトや他のサイトに過去にアクセスした際の情報に基づいて広告を配信します。パーソナライズ広告は
+            <a
+              href="https://adssettings.google.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Google の広告設定
+            </a>
+            で無効にできます。
+          </p>
+        </section>
+        <section>
+          <h2 style={{ fontSize: "1.15rem", marginBottom: ".5rem" }}>
+            3. 補助金診断の入力情報について
           </h2>
           <p>
             補助金診断で入力した事業形態・所在地・業種・従業員数などは、診断結果の表示と再訪時の入力補助のため、利用者のブラウザ内（localStorage）にのみ保存されます。本サイトのサーバーへ送信・保存されることはありません。ブラウザのサイトデータを削除すると消去されます。
@@ -57,7 +76,7 @@ export default function PrivacyPage() {
         </section>
         <section>
           <h2 style={{ fontSize: "1.15rem", marginBottom: ".5rem" }}>
-            3. 外部サイトへのリンク
+            4. 外部サイトへのリンク
           </h2>
           <p>
             本サイトから移動した外部サイト（公的機関の公式ページなど）における情報の取り扱いは、各サイトの方針に従います。
@@ -65,7 +84,7 @@ export default function PrivacyPage() {
         </section>
         <section>
           <h2 style={{ fontSize: "1.15rem", marginBottom: ".5rem" }}>
-            4. お問い合わせ・改定
+            5. お問い合わせ・改定
           </h2>
           <p>
             本ポリシーに関するお問い合わせは
