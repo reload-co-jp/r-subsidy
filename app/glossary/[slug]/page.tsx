@@ -2,6 +2,7 @@ import type { Metadata } from "next"
 import Link from "next/link"
 import { Breadcrumb } from "../../../components/elements/breadcrumb"
 import { RichMarkdown } from "../../../components/elements/rich-markdown"
+import ArticleAd from "../../../components/elements/article-ad"
 import { formatDate } from "../../../lib/format"
 import { loadGlossary } from "../../../lib/glossary"
 import { SITE_NAME, absoluteUrl, buildBreadcrumbList } from "../../../lib/site"
@@ -106,6 +107,7 @@ export default async function GlossaryTermPage({ params }: Props) {
         <div className="rich-html">
           <RichMarkdown>{term.body}</RichMarkdown>
         </div>
+        <ArticleAd />
         <p
           style={{
             color: "var(--text-muted)",

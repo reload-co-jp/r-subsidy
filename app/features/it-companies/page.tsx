@@ -6,6 +6,7 @@ import Link from "next/link"
 import type { SubsidyIndexItem } from "../../../lib/types"
 import { SITE_NAME, absoluteUrl, buildBreadcrumbList } from "../../../lib/site"
 import { Breadcrumb } from "../../../components/elements/breadcrumb"
+import ArticleAd from "../../../components/elements/article-ad"
 import SubsidiesListClient from "../../subsidies/subsidies-list-client"
 
 const PAGE_TITLE = "IT系・零細企業向け補助金特集"
@@ -343,6 +344,8 @@ const Page: FC = () => {
           ))}
         </div>
       </section>
+
+      <ArticleAd />
 
       <section
         className="note"
