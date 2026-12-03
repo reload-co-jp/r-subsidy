@@ -1,0 +1,33 @@
+{
+  "overview": "四国内に本社または事業所を持つ企業等が事業化に向けて取り組み中または検討中の技術開発・製品開発のうち、単独または他の企業等と共同で行う事業について、最大100万円を支援します。募集期間：2027年1月18日（月）～2027年2月12日（金）募集期間2027年1月18日～2027年2月12日",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>四国内に本社または事業所を持つ企業等が事業化に向けて取り組み中または検討中の技術開発・製品開発のうち、単独または他の企業等と共同で行う事業について、最大100万円を支援します。募集期間：2027年1月18日（月）～2027年2月12日（金）募集期間2027年1月18日～2027年2月12日</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：研究・商品開発、経営改善・経営強化</li><li>業種：指定無し</li><li>地域：徳島県、香川県、愛媛県、高知県</li><li>実施機関：一般財団法人四国産業・技術振興センター</li><li>J-Net21掲載日：2026-12-01</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/197279\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "徳島県",
+    "香川県",
+    "愛媛県",
+    "高知県"
+  ],
+  "industries": [],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [
+    "研究開発"
+  ],
+  "usePurpose": "研究・商品開発、経営改善・経営強化",
+  "status": "upcoming",
+  "workflow": "一般財団法人四国産業・技術振興センター",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": "2027-01-18",
+  "endDate": "2027-02-12",
+  "referenceUrl": "https://www.tri-step.or.jp/news/11808/",
+  "updatedAt": "2026-12-01T00:00:00.000Z",
+  "id": "jnet21-197279",
+  "slug": "jnet21-197279",
+  "title": "2027年度事業化案件研究調査事業の募集について（1/18～2/12）（一般財団法人四国産業・技術振興センター）",
+  "source": "jnet21"
+}

@@ -1,0 +1,33 @@
+{
+  "overview": "厚生労働省から、「令和8年度（令和7年度繰越分）施設整備促進支援事業」の追加募集の案内がありましたので、活用意向調査を実施します。提出期限：令和8年12月14日（月）17時まで募集期間～2026年12月14日",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>厚生労働省から、「令和8年度（令和7年度繰越分）施設整備促進支援事業」の追加募集の案内がありましたので、活用意向調査を実施します。提出期限：令和8年12月14日（月）17時まで募集期間～2026年12月14日</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：経営改善・経営強化、設備投資</li><li>業種：医療，福祉</li><li>地域：徳島県</li><li>実施機関：徳島県</li><li>J-Net21掲載日：2026-12-01</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/197358\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "徳島県"
+  ],
+  "industries": [
+    "医療",
+    "福祉"
+  ],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [
+    "設備投資"
+  ],
+  "usePurpose": "経営改善・経営強化、設備投資",
+  "status": "upcoming",
+  "workflow": "徳島県",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": "2026-12-14",
+  "endDate": "2026-12-14",
+  "referenceUrl": "https://www.pref.tokushima.lg.jp/med/categoryMedical/shinsei/kikan/7318333",
+  "updatedAt": "2026-12-01T00:00:00.000Z",
+  "id": "jnet21-197358",
+  "slug": "jnet21-197358",
+  "title": "【12月14日提出期限】施設整備促進支援事業の追加募集に係る事業計画（活用意向調査の実施）について（徳島県）",
+  "source": "jnet21"
+}

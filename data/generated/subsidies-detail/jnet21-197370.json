@@ -1,0 +1,34 @@
+{
+  "overview": "エネルギー価格等物価高騰の影響を受けている見附市内の中小事業者のうち、指定する業種で、対象要件を満たした事業者に対し、従業員数に応じて支援金を交付します。申請期限：令和8年12月15日火曜日募集期間2026年7月15日～2026年12月15日",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>エネルギー価格等物価高騰の影響を受けている見附市内の中小事業者のうち、指定する業種で、対象要件を満たした事業者に対し、従業員数に応じて支援金を交付します。申請期限：令和8年12月15日火曜日募集期間2026年7月15日～2026年12月15日</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：経営改善・経営強化</li><li>業種：製造業 建設業 卸売業，小売業 運輸業，郵便業</li><li>地域：新潟県</li><li>実施機関：見附市</li><li>J-Net21掲載日：2026-12-02</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/197370\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "新潟県"
+  ],
+  "industries": [
+    "製造業 建設業 卸売業",
+    "小売業 運輸業",
+    "郵便業"
+  ],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [
+    "省エネ"
+  ],
+  "usePurpose": "経営改善・経営強化",
+  "status": "upcoming",
+  "workflow": "見附市",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": "2026-12-15",
+  "endDate": "2026-12-15",
+  "referenceUrl": "https://www.city.mitsuke.niigata.jp/soshiki/19/60967.html",
+  "updatedAt": "2026-12-02T00:00:00.000Z",
+  "id": "jnet21-197370",
+  "slug": "jnet21-197370",
+  "title": "申込締切間近 物価高騰対策支援金 申込締切【12月15日（火）】（見附市）",
+  "source": "jnet21"
+}

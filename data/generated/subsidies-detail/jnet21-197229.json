@@ -1,0 +1,31 @@
+{
+  "overview": "西条市では、ソーシャルビジネス事業者等が実施するクラウドファンディングを支援をします。一定の要件を満たした事業者等がクラウドファンディングを活用して資金調達したときに発生する利用手数料の補助を行います。クラウドファンディングを活用して、皆さんの活動への共感を広げませんか。申請期限：クラウドファンディング開始日の前日",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>西条市では、ソーシャルビジネス事業者等が実施するクラウドファンディングを支援をします。一定の要件を満たした事業者等がクラウドファンディングを活用して資金調達したときに発生する利用手数料の補助を行います。クラウドファンディングを活用して、皆さんの活動への共感を広げませんか。申請期限：クラウドファンディング開始日の前日</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：起業・創業、経営改善・経営強化</li><li>業種：指定無し</li><li>地域：愛媛県</li><li>実施機関：西条市</li><li>J-Net21掲載日：2026-11-30</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/197229\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "愛媛県"
+  ],
+  "industries": [],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [
+    "創業",
+    "デジタル化"
+  ],
+  "usePurpose": "起業・創業、経営改善・経営強化",
+  "status": "unknown",
+  "workflow": "西条市",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": null,
+  "endDate": null,
+  "referenceUrl": "https://www.city.saijo.ehime.jp/soshiki/chiikishinko/cf.html",
+  "updatedAt": "2026-11-30T00:00:00.000Z",
+  "id": "jnet21-197229",
+  "slug": "jnet21-197229",
+  "title": "【今年度の補助金活用をお考えの方はお早めに！】クラウドファンディングを活用して共感を広げよう（西条市）",
+  "source": "jnet21"
+}

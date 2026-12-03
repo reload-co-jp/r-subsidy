@@ -1,0 +1,31 @@
+{
+  "overview": "東京都が掲げる「2035年におけるAirソーラー都内導入目標約1GW」の達成に向け、民間事業者等によるAirソーラーの設置を促進し、Airソーラーの設置事例の蓄積および量産体制構築を目指すため、都内においてAirソーラーを新たに設置する民間事業者等に対し、当該設置に要する経費を助成します。申請期限：令和9年3月31日（水）17時まで募集期間～2027年3月31日",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>東京都が掲げる「2035年におけるAirソーラー都内導入目標約1GW」の達成に向け、民間事業者等によるAirソーラーの設置を促進し、Airソーラーの設置事例の蓄積および量産体制構築を目指すため、都内においてAirソーラーを新たに設置する民間事業者等に対し、当該設置に要する経費を助成します。申請期限：令和9年3月31日（水）17時まで募集期間～2027年3月31日</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：環境・省エネ・SDGs、経営改善・経営強化、設備投資</li><li>業種：指定無し</li><li>地域：東京都</li><li>実施機関：公益財団法人東京都環境公社</li><li>J-Net21掲載日：2026-12-03</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/197405\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "tokyo",
+  "prefectures": [
+    "東京都"
+  ],
+  "industries": [],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [
+    "設備投資",
+    "省エネ"
+  ],
+  "usePurpose": "環境・省エネ・SDGs、経営改善・経営強化、設備投資",
+  "status": "upcoming",
+  "workflow": "公益財団法人東京都環境公社",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": "2027-03-31",
+  "endDate": "2027-03-31",
+  "referenceUrl": "https://www.tokyo-co2down.jp/subsidy/airsolar-secchi/r08/",
+  "updatedAt": "2026-12-03T00:00:00.000Z",
+  "id": "jnet21-197405",
+  "slug": "jnet21-197405",
+  "title": "令和8年度 Airソーラー設置事業者支援事業（公益財団法人東京都環境公社）",
+  "source": "jnet21"
+}

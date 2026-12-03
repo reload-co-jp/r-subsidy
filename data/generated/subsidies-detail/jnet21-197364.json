@@ -1,0 +1,35 @@
+{
+  "overview": "横手市産の農作物などを活用し、6次産業化に取り組む際の経費の一部を補助します。申請期間：令和8年12月1日（火曜日）～12月25日（金曜日）午後5時までに必着募集期間2026年12月1日～2026年12月25日",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>横手市産の農作物などを活用し、6次産業化に取り組む際の経費の一部を補助します。申請期間：令和8年12月1日（火曜日）～12月25日（金曜日）午後5時までに必着募集期間2026年12月1日～2026年12月25日</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：人材育成・雇用、販路開拓、経営改善・経営強化、設備投資</li><li>業種：農業，林業</li><li>地域：秋田県</li><li>実施機関：横手市</li><li>J-Net21掲載日：2026-12-02</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/197364\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "秋田県"
+  ],
+  "industries": [
+    "農業",
+    "林業"
+  ],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [
+    "設備投資",
+    "人材育成",
+    "販路拡大"
+  ],
+  "usePurpose": "人材育成・雇用、販路開拓、経営改善・経営強化、設備投資",
+  "status": "closed",
+  "workflow": "横手市",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": "2026-12-01",
+  "endDate": "2026-12-01",
+  "referenceUrl": "https://www.city.yokote.lg.jp/shigoto/1001165/1001371/1005227.html",
+  "updatedAt": "2026-12-02T00:00:00.000Z",
+  "id": "jnet21-197364",
+  "slug": "jnet21-197364",
+  "title": "令和8年度 横手市6次産業化推進支援事業補助金3次募集開始のお知らせ",
+  "source": "jnet21"
+}
