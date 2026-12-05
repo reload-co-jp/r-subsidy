@@ -1,0 +1,31 @@
+{
+  "overview": "【初期投資補助金】中心市街地区域内で創業又は新たな事業所を開設する中小企業者に対して、創業又は新たな事業所開設に必要となる初期投資費用を補助します。【雇用奨励金】新規市内雇用者1名につき10万円の奨励金を支給します。",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>【初期投資補助金】中心市街地区域内で創業又は新たな事業所を開設する中小企業者に対して、創業又は新たな事業所開設に必要となる初期投資費用を補助します。【雇用奨励金】新規市内雇用者1名につき10万円の奨励金を支給します。</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：起業・創業、人材育成・雇用、経営改善・経営強化</li><li>業種：指定無し</li><li>地域：和歌山県</li><li>実施機関：田辺市</li><li>J-Net21掲載日：2026-12-04</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/197656\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "和歌山県"
+  ],
+  "industries": [],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [
+    "人材育成",
+    "創業"
+  ],
+  "usePurpose": "起業・創業、人材育成・雇用、経営改善・経営強化",
+  "status": "unknown",
+  "workflow": "田辺市",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": null,
+  "endDate": null,
+  "referenceUrl": "https://www.city.tanabe.lg.jp/sangyo_business/shokoshinko/2/5067.html",
+  "updatedAt": "2026-12-04T00:00:00.000Z",
+  "id": "jnet21-197656",
+  "slug": "jnet21-197656",
+  "title": "田辺市創業及び事業規模拡大支援事業費補助金及び雇用奨励金",
+  "source": "jnet21"
+}

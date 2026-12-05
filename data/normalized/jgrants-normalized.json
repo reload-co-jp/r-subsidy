@@ -1,6 +1,6 @@
 {
-  "normalizedAt": "2026-12-03T10:15:40.007Z",
-  "count": 3552,
+  "normalizedAt": "2026-12-05T17:14:52.951Z",
+  "count": 3554,
   "warnings": 0,
   "subsidies": [
     {
@@ -177818,6 +177818,40 @@
       "updatedAt": "2026-05-26T06:10:56.607Z"
     },
     {
+      "id": "a0WJ200000CDYefMAH",
+      "slug": "a0wj200000cdyefmah",
+      "title": "観光関連事業者デジタルシフト応援事業（宿泊税システム導入改修費補助）補助金",
+      "overview": "東京都内の中小の宿泊事業者向けに、東京都宿泊税条例の改正に伴うシステム導入改修等を支援します！",
+      "detail": "<p><strong style=\"font-size: 14px; color: rgb(0, 111, 173);\">■目的・概要</strong></p><p><span style=\"font-size: 14px;\">東京都宿泊税条例の改正に伴う都内中小企業の宿泊事業者のシステム導入改修等を支援し、宿泊事業者の事務負担軽減及び宿泊税の円滑な徴収を図ることを目的とします。</span></p><p><br></p><p><strong style=\"font-size: 14px; color: rgb(0, 111, 173);\">■応募資格</strong></p><p><span style=\"color: rgb(0, 0, 0); font-size: 14px;\">（１）中小企業者又は個人事業主に該当するもの</span></p><p><span style=\"color: rgb(0, 0, 0); font-size: 14px;\">（２）</span><span style=\"color: black; font-size: 14px;\">次のア～ウの</span><u style=\"color: black; font-size: 14px;\">いずれか</u><span style=\"color: black; font-size: 14px;\">に該当するもの</span></p><p><span style=\"color: black; font-size: 14px;\"> ア　東京都内において、旅館業法（昭和２３年法律第１３８号）第３条第１項の許可を受けて、同法第２条第２項又は第３項の営業を行っている宿泊事業者</span></p><p><span style=\"font-size: 14px; color: black;\"> イ　東京都内において、国家戦略特別区域法（平成２５年法律第１０７号）第１３条第１項の認定を受けて、営業を行っている特区民泊事業者</span></p><p><span style=\"font-size: 14px; color: black;\"> ウ　東京都内において、住宅宿泊事業法（平成２９年法律第６５号）第３条第１項の届出を行い、同法第２条第４項に規定する住宅宿泊事業者</span></p><p><span style=\"color: rgb(0, 0, 0); font-size: 14px;\">（３）</span><span style=\"color: black; font-size: 14px;\">交付申請時点において、</span><span style=\"font-size: 14px; color: rgb(30, 30, 30);\">申請する宿泊施設の経営に責任を有する者が</span><span style=\"font-size: 14px;\">特別徴収義務者として登録しているもの又は登録申請を予定しているもの</span></p><p><span style=\"color: rgb(0, 0, 0); font-size: 14px;\">（４）補助事業の成果を活用し、東京都内で引き続き事業を営む予定であること</span></p><p><span style=\"color: rgb(18, 17, 17); font-size: 14px;\">※上記以外にも補助対象要件がありますので、交付要綱・申請の手引き等をご確認ください。</span></p><p><br></p><p><strong style=\"font-size: 14px; color: rgb(0, 111, 173);\">■問合せ先</strong></p><p><span style=\"font-size: 14px;\">観光関連事業者デジタルシフト応援事業（宿泊税システム導入改修費補助）事務局</span></p><p><span style=\"font-size: 14px;\">住所：〒１０１－００３２ 東京都千代田区岩本町２－１－１５ JMFビル神田０１・４階 </span></p><p><span style=\"font-size: 14px;\">電話：０３－６７０６－７９８７</span></p><p><span style=\"font-size: 14px;\">メール：shukuhaku-zei@jtb.com</span></p><p><br></p><p><strong style=\"color: rgb(0, 111, 173); font-size: 14px;\">■参照URL</strong></p><p><a href=\"https://www.shukuhaku-zei.tokyotourism-onestop.jp\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"font-size: 0.8rem;\">https://www.shukuhaku-zei.tokyotourism-onestop.jp</a></p>",
+      "region": "tokyo",
+      "prefectures": [
+        "東京都"
+      ],
+      "industries": [
+        "宿泊業",
+        "飲食サービス業"
+      ],
+      "targetNumberOfEmployees": "従業員数の制約なし",
+      "employeeMin": null,
+      "employeeMax": null,
+      "isForSME": true,
+      "purposes": [
+        "設備投資",
+        "デジタル化"
+      ],
+      "usePurpose": "設備整備・IT導入をしたい",
+      "status": "open",
+      "workflow": "観光関連事業者デジタルシフト応援事業",
+      "subsidizedRate": "2/3",
+      "upperLimit": "2,000,000円",
+      "lowerLimit": null,
+      "startDate": "2026-05-18",
+      "endDate": "2027-03-31",
+      "source": "jgrants",
+      "referenceUrl": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYefMAH",
+      "updatedAt": "2026-12-05T17:14:50.683Z"
+    },
+    {
       "id": "a0WJ200000CDYf9MAH",
       "slug": "a0wj200000cdyf9mah",
       "title": "【福岡県】令和8年度_中小企業等海外展開支援事業費補助金（海外出願支援事業）",
@@ -194289,13 +194323,13 @@
         "人材育成"
       ],
       "usePurpose": "資金繰りを改善したい",
-      "status": "closed",
+      "status": "open",
       "workflow": "障害者施設等物価高騰緊急対策事業",
       "subsidizedRate": "補助対象経費と補助基準額を比べて少ない方に10/10を乗じる",
       "upperLimit": "0円",
       "lowerLimit": null,
       "startDate": "2026-08-06",
-      "endDate": "2026-11-30",
+      "endDate": "2027-01-31",
       "source": "jgrants",
       "referenceUrl": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdNtMAL",
       "updatedAt": "2026-08-08T07:49:04.699Z"
@@ -208150,6 +208184,41 @@
       "source": "jgrants",
       "referenceUrl": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004MP0fUAG",
       "updatedAt": "2026-11-29T03:40:46.359Z"
+    },
+    {
+      "id": "a0WfQ000004OKWLUA4",
+      "slug": "a0wfq000004okwlua4",
+      "title": "東京都生産性向上・職場環境整備等支援事業補助金_消費税仕入控除税額報告",
+      "overview": "",
+      "detail": "<p><strong style=\"color: rgb(0, 111, 173);\">■目的・概要</strong></p><p>　本事業は、人材確保が喫緊の課題となっている中で、限られた人員でより効率的に業務を行う環境の整備費用に相当する金額を、補助金として支給することにより、業務の生産性を向上させ、職員の処遇改善につなげることを目的としている。</p><p><br></p><p><strong style=\"color: rgb(0, 111, 173);\">■支給対象医療機関</strong></p><p>令和7年3月31日時点でベースアップ評価料を届け出ている病院、有床診療所（医科・歯科）、無床診療所（医科・歯科）及び訪問看護ステーション</p><p><br></p><p><strong style=\"color: rgb(0, 111, 173);\">■対象事業</strong></p><p>令和6年4月1日から令和8年3月31日までの間に、以下の業務効率化や職員の処遇改善を図る場合（いずれか（複数可））に所要の経費に相当する補助金を支給します。</p><p>１　ICT機器等の導入による業務効率化</p><p>２　タスクシフト・シェアによる業務効率化</p><p>３　給付金を活用した更なる賃上げ</p><p><br></p><p><strong style=\"color: rgb(0, 111, 173);\">■支給額の算定方法</strong></p><p><span style=\"color: rgb(0, 0, 0);\">１　病院・有床診療所（医科・歯科）</span></p><p><span style=\"color: rgb(0, 0, 0);\">　　許可病床数×4万円</span></p><p><span style=\"color: rgb(0, 0, 0);\">　　※4床以下の場合は18万円</span></p><p><span style=\"color: rgb(0, 0, 0);\">２　無床診療所（医科・歯科）・訪問看護ステーション</span></p><p><span style=\"color: rgb(0, 0, 0);\">　　1施設　18万円</span></p><p><span style=\"color: rgb(0, 0, 0);\">※いずれの場合も補助率は10分の10</span></p><p><br></p><p><strong style=\"color: rgb(0, 111, 173);\">■問合せ先</strong></p><p><span style=\"color: rgb(0, 0, 0);\">郵送先：〒163-8001　新宿区西新宿二丁目8番1号</span></p><p><span style=\"color: rgb(0, 0, 0);\">東京都保健医療局医療政策部医療人材課人材計画担当　</span></p><p><span style=\"color: rgb(0, 0, 0);\">E-mail：S1150404@section.metro.tokyo.jp</span></p><p>★問い合わせフォーム　<a href=\"https://logoform.jp/form/tmgform/1919990\" rel=\"noopener noreferrer\" target=\"_blank\">https://logoform.jp/form/tmgform/1919990</a></p>",
+      "region": "tokyo",
+      "prefectures": [
+        "東京都"
+      ],
+      "industries": [
+        "医療",
+        "福祉"
+      ],
+      "targetNumberOfEmployees": "従業員数の制約なし",
+      "employeeMin": null,
+      "employeeMax": null,
+      "isForSME": false,
+      "purposes": [
+        "設備投資",
+        "人材育成",
+        "デジタル化"
+      ],
+      "usePurpose": "雇用・職場環境を改善したい / 設備整備・IT導入をしたい",
+      "status": "open",
+      "workflow": "東京都生産性向上・職場環境整備等支援事業補助金　消費税仕入控除税額報告",
+      "subsidizedRate": "10分の10",
+      "upperLimit": "0円",
+      "lowerLimit": null,
+      "startDate": "2026-04-01",
+      "endDate": "2027-05-31",
+      "source": "jgrants",
+      "referenceUrl": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004OKWLUA4",
+      "updatedAt": "2026-12-05T17:14:52.944Z"
     },
     {
       "id": "a0WfQ000004REW1UAO",

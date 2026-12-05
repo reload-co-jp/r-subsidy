@@ -1,0 +1,32 @@
+{
+  "overview": "米の価格が高騰している影響を受けている町内の飲食店・宿泊事業者や、米を使った食品を製造・販売する事業者の皆さまを支援するため、補助金を交付します。事業の継続と、町内経済・地域の活性化につなげることを目的としています。申請期限：令和8年12月25日（金曜日）まで募集期間～2026年12月25日",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>米の価格が高騰している影響を受けている町内の飲食店・宿泊事業者や、米を使った食品を製造・販売する事業者の皆さまを支援するため、補助金を交付します。事業の継続と、町内経済・地域の活性化につなげることを目的としています。申請期限：令和8年12月25日（金曜日）まで募集期間～2026年12月25日</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：地域活性化、経営改善・経営強化</li><li>業種：製造業 卸売業，小売業 宿泊業，飲食サービス業</li><li>地域：島根県</li><li>実施機関：津和野町</li><li>J-Net21掲載日：2026-12-04</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/197611\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "島根県"
+  ],
+  "industries": [
+    "製造業 卸売業",
+    "小売業 宿泊業",
+    "飲食サービス業"
+  ],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [],
+  "usePurpose": "地域活性化、経営改善・経営強化",
+  "status": "upcoming",
+  "workflow": "津和野町",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": "2026-12-25",
+  "endDate": "2026-12-25",
+  "referenceUrl": "https://www.town.tsuwano.lg.jp/shigoto_sangyo/koyo_sangyo/4883.html",
+  "updatedAt": "2026-12-04T00:00:00.000Z",
+  "id": "jnet21-197611",
+  "slug": "jnet21-197611",
+  "title": "津和野町米価高騰緊急対策事業補助金について",
+  "source": "jnet21"
+}

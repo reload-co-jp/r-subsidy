@@ -1,0 +1,30 @@
+{
+  "overview": "県では、地域産業と雇用の維持を図るため、物価高騰の影響を受け、支援機関の伴走により経営課題に対応する中小企業・小規模事業者等に対し、臨時的に支給する支援金の受付を本日より開始します。申請期間：令和8年11月30日（月）から令和9年2月12日（金）まで募集期間2026年11月30日～2027年2月12日",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>県では、地域産業と雇用の維持を図るため、物価高騰の影響を受け、支援機関の伴走により経営課題に対応する中小企業・小規模事業者等に対し、臨時的に支給する支援金の受付を本日より開始します。申請期間：令和8年11月30日（月）から令和9年2月12日（金）まで募集期間2026年11月30日～2027年2月12日</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：経営改善・経営強化</li><li>業種：指定無し</li><li>地域：長野県</li><li>実施機関：長野県</li><li>J-Net21掲載日：2026-11-30</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/197245\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "長野県"
+  ],
+  "industries": [],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [
+    "人材育成"
+  ],
+  "usePurpose": "経営改善・経営強化",
+  "status": "open",
+  "workflow": "長野県",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": "2026-11-30",
+  "endDate": "2027-02-12",
+  "referenceUrl": "https://www.pref.nagano.lg.jp/keieishien/happyou/1130press.html",
+  "updatedAt": "2026-11-30T00:00:00.000Z",
+  "id": "jnet21-197245",
+  "slug": "jnet21-197245",
+  "title": "中東情勢物価高騰対応中小企業等特別支援金の受付を11月30日（月）から開始します！（長野県）",
+  "source": "jnet21"
+}

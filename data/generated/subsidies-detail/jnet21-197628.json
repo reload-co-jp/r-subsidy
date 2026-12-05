@@ -1,0 +1,28 @@
+{
+  "overview": "長期化する物価高騰等の影響により中小企業を取り巻く経営環境が厳しさを増し、事業資金の円滑な調達に支障を来していることから、町内中小企業の経営を支援することを目的として補給金の交付を行います。",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>長期化する物価高騰等の影響により中小企業を取り巻く経営環境が厳しさを増し、事業資金の円滑な調達に支障を来していることから、町内中小企業の経営を支援することを目的として補給金の交付を行います。</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：経営改善・経営強化</li><li>業種：指定無し</li><li>地域：島根県</li><li>実施機関：吉賀町</li><li>J-Net21掲載日：2026-12-04</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/197628\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "島根県"
+  ],
+  "industries": [],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [],
+  "usePurpose": "経営改善・経営強化",
+  "status": "unknown",
+  "workflow": "吉賀町",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": null,
+  "endDate": null,
+  "referenceUrl": "https://www.town.yoshika.lg.jp/sangyou/syoukou/shoukoukannkeihojokinn/yosikachoukinnkyuuhoshouryouhokyuukinn.html",
+  "updatedAt": "2026-12-04T00:00:00.000Z",
+  "id": "jnet21-197628",
+  "slug": "jnet21-197628",
+  "title": "吉賀町緊急信用保証料補給金",
+  "source": "jnet21"
+}

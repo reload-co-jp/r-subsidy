@@ -1,0 +1,32 @@
+{
+  "overview": "本事業では、市内の中小企業者がデジタル技術を活用し、生産性向上に取り組むための導入を支援します。募集期間2026年11月20日～",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>本事業では、市内の中小企業者がデジタル技術を活用し、生産性向上に取り組むための導入を支援します。募集期間2026年11月20日～</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：生産性向上・IT化、経営改善・経営強化</li><li>業種：指定無し</li><li>地域：佐賀県</li><li>実施機関：佐賀市</li><li>J-Net21掲載日：2026-12-04</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/197629\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "佐賀県"
+  ],
+  "industries": [],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [
+    "設備投資",
+    "研究開発",
+    "デジタル化"
+  ],
+  "usePurpose": "生産性向上・IT化、経営改善・経営強化",
+  "status": "open",
+  "workflow": "佐賀市",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": "2026-11-20",
+  "endDate": null,
+  "referenceUrl": "https://www.city.saga.lg.jp/main/116036.html",
+  "updatedAt": "2026-12-04T00:00:00.000Z",
+  "id": "jnet21-197629",
+  "slug": "jnet21-197629",
+  "title": "【受付再開】令和8年度佐賀市デジタル技術導入支援事業補助金について",
+  "source": "jnet21"
+}

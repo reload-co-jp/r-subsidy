@@ -1,0 +1,30 @@
+{
+  "overview": "物価高騰の影響を受ける市内中小企業者を支援するため、エネルギーコスト削減につながる取組に要する経費の一部を補助します。申請受付期間（第3回）：令和8年12月7日（月）～令和8年12月25日（金）募集期間2026年12月7日～2026年12月25日",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>物価高騰の影響を受ける市内中小企業者を支援するため、エネルギーコスト削減につながる取組に要する経費の一部を補助します。申請受付期間（第3回）：令和8年12月7日（月）～令和8年12月25日（金）募集期間2026年12月7日～2026年12月25日</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：経営改善・経営強化</li><li>業種：指定無し</li><li>地域：島根県</li><li>実施機関：安来市</li><li>J-Net21掲載日：2026-12-04</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/197627\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "島根県"
+  ],
+  "industries": [],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [
+    "省エネ"
+  ],
+  "usePurpose": "経営改善・経営強化",
+  "status": "upcoming",
+  "workflow": "安来市",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": "2026-12-07",
+  "endDate": "2026-12-25",
+  "referenceUrl": "https://www.city.yasugi.shimane.jp/shigoto/shokokanko/kigyoshien/R8-energycosthojokin.html",
+  "updatedAt": "2026-12-04T00:00:00.000Z",
+  "id": "jnet21-197627",
+  "slug": "jnet21-197627",
+  "title": "安来市中小企業者物価高騰対策省エネ支援補助金",
+  "source": "jnet21"
+}

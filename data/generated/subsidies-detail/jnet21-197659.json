@@ -1,0 +1,31 @@
+{
+  "overview": "町では、農業用施設等で使用される燃油価格の高騰により、施設栽培農家の経営難を支援すべく、燃油使用量に応じた支援を行います。",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>町では、農業用施設等で使用される燃油価格の高騰により、施設栽培農家の経営難を支援すべく、燃油使用量に応じた支援を行います。</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：経営改善・経営強化</li><li>業種：農業，林業</li><li>地域：和歌山県</li><li>実施機関：日高川町</li><li>J-Net21掲載日：2026-12-04</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/197659\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "和歌山県"
+  ],
+  "industries": [
+    "農業",
+    "林業"
+  ],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [],
+  "usePurpose": "経営改善・経営強化",
+  "status": "unknown",
+  "workflow": "日高川町",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": null,
+  "endDate": null,
+  "referenceUrl": "https://www.town.hidakagawa.lg.jp/shigoto/nougyou/shienseido/nenyu.html",
+  "updatedAt": "2026-12-04T00:00:00.000Z",
+  "id": "jnet21-197659",
+  "slug": "jnet21-197659",
+  "title": "燃油価格高騰緊急対策事業（日高川町）",
+  "source": "jnet21"
+}
