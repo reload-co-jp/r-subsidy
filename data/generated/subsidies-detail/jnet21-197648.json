@@ -1,0 +1,33 @@
+{
+  "overview": "生産性の向上と経営基盤の安定を図り、地域経済の活性化につなげることを目的に、市内で製造業を営む事業者が、新たな設備（機械及び装置、金型）を取得する際、その経費の一部を補助します。提出期限：令和8年12月28日（月曜日）募集期間2026年4月1日～2026年12月28日",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>生産性の向上と経営基盤の安定を図り、地域経済の活性化につなげることを目的に、市内で製造業を営む事業者が、新たな設備（機械及び装置、金型）を取得する際、その経費の一部を補助します。提出期限：令和8年12月28日（月曜日）募集期間2026年4月1日～2026年12月28日</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：生産性向上・IT化、地域活性化、経営改善・経営強化、設備投資</li><li>業種：製造業</li><li>地域：和歌山県</li><li>実施機関：海南市</li><li>J-Net21掲載日：2026-12-04</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/197648\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "和歌山県"
+  ],
+  "industries": [
+    "製造業"
+  ],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [
+    "設備投資",
+    "デジタル化"
+  ],
+  "usePurpose": "生産性向上・IT化、地域活性化、経営改善・経営強化、設備投資",
+  "status": "upcoming",
+  "workflow": "海南市",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": "2026-12-28",
+  "endDate": "2026-12-28",
+  "referenceUrl": "https://www.city.kainan.lg.jp/kakubusho/machizukuribu/sangyoushinkouka/jigyousyasien/hojyokin_jyoseikin/9229.html",
+  "updatedAt": "2026-12-04T00:00:00.000Z",
+  "id": "jnet21-197648",
+  "slug": "jnet21-197648",
+  "title": "海南市中小企業設備投資促進事業補助金の募集",
+  "source": "jnet21"
+}

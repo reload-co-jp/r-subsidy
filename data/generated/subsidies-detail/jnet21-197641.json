@@ -1,0 +1,30 @@
+{
+  "overview": "中小企業の振興を図るため、町内の商工業者のうち、設備の近代化、経営の合理化を図るために国、県及び町の各種制度資金の中設備資金の貸付を受けた人に対し、利子補給を行うものです。",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>中小企業の振興を図るため、町内の商工業者のうち、設備の近代化、経営の合理化を図るために国、県及び町の各種制度資金の中設備資金の貸付を受けた人に対し、利子補給を行うものです。</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：経営改善・経営強化、設備投資</li><li>業種：指定無し</li><li>地域：佐賀県</li><li>実施機関：大町町</li><li>J-Net21掲載日：2026-12-04</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/197641\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "佐賀県"
+  ],
+  "industries": [],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [
+    "設備投資"
+  ],
+  "usePurpose": "経営改善・経営強化、設備投資",
+  "status": "unknown",
+  "workflow": "大町町",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": null,
+  "endDate": null,
+  "referenceUrl": "https://www.town.omachi.lg.jp/kiji003717/index.html",
+  "updatedAt": "2026-12-04T00:00:00.000Z",
+  "id": "jnet21-197641",
+  "slug": "jnet21-197641",
+  "title": "設備資金借入利子補給（大町町）",
+  "source": "jnet21"
+}
