@@ -8,6 +8,7 @@ import { PREFECTURES } from "../../lib/prefectures"
 import type { SubsidyIndexItem } from "../../lib/types"
 import { SITE_NAME, absoluteUrl, buildBreadcrumbList } from "../../lib/site"
 import { Breadcrumb } from "../../components/elements/breadcrumb"
+import ArticleAd from "../../components/elements/article-ad"
 import SubsidiesListClient from "./subsidies-list-client"
 import { CURRENT_YEAR } from "../../lib/seo"
 
@@ -122,6 +123,8 @@ const Page: FC = () => {
           ))}
         </div>
       </section>
+
+      <ArticleAd />
 
       <Suspense fallback={null}>
         <SubsidiesListClient
