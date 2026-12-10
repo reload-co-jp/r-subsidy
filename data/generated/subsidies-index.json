@@ -108827,7 +108827,7 @@
     "prefectures": [
       "東京都"
     ],
-    "status": "closed",
+    "status": "open",
     "industries": [
       "医療",
       "福祉"
@@ -108841,7 +108841,7 @@
     "isForSME": false,
     "source": "jgrants",
     "startDate": "2024-10-29",
-    "endDate": "2026-11-30",
+    "endDate": "2026-12-28",
     "updatedAt": "2026-05-26T06:10:52.247Z"
   },
   {
@@ -141491,7 +141491,7 @@
     "overview": "DR家庭用蓄電池",
     "region": "national",
     "prefectures": [],
-    "status": "open",
+    "status": "closed",
     "industries": [
       "電気・ガス・熱供給・水道業"
     ],
@@ -172013,7 +172013,7 @@
     "overview": "成田空港内で働く若者の奨学金返還を支援する企業等に対して補助金を交付します。",
     "region": "national",
     "prefectures": [],
-    "status": "closed",
+    "status": "open",
     "industries": [
       "漁業",
       "建設業",
@@ -172055,7 +172055,7 @@
     "isForSME": false,
     "source": "jgrants",
     "startDate": "2026-09-30",
-    "endDate": "2026-11-30",
+    "endDate": "2027-03-31",
     "updatedAt": "2026-09-30T07:10:25.759Z"
   },
   {
@@ -173992,6 +173992,63 @@
     "updatedAt": "2026-12-05T17:14:52.944Z"
   },
   {
+    "id": "a0WfQ000004PoIfUAK",
+    "slug": "a0wfq000004poifuak",
+    "title": "令和８年度 国内資源循環体制構築に向けた再エネ関連製品及びベース素材の全体最適化実証事業",
+    "overview": "",
+    "region": "national",
+    "prefectures": [],
+    "status": "upcoming",
+    "industries": [
+      "漁業",
+      "建設業",
+      "製造業",
+      "電気・ガス・熱供給・水道業",
+      "情報通信業",
+      "複合サービス事業",
+      "サービス業（他に分類されないもの）",
+      "公務（他に分類されるものを除く）",
+      "分類不能の産業",
+      "農業",
+      "林業",
+      "鉱業",
+      "採石業",
+      "砂利採取業",
+      "運輸業",
+      "郵便業",
+      "卸売業",
+      "小売業",
+      "金融業",
+      "保険業",
+      "不動産業",
+      "物品賃貸業",
+      "学術研究",
+      "専門・技術サービス業",
+      "宿泊業",
+      "飲食サービス業",
+      "生活関連サービス業",
+      "娯楽業",
+      "教育",
+      "学習支援業",
+      "医療",
+      "福祉"
+    ],
+    "purposes": [
+      "設備投資",
+      "販路拡大",
+      "研究開発",
+      "創業",
+      "省エネ",
+      "デジタル化"
+    ],
+    "upperLimit": "0円",
+    "isForSME": false,
+    "source": "jgrants",
+    "startDate": "2026-12-15",
+    "endDate": "2027-02-15",
+    "updatedAt": "2026-12-10T09:43:53.821Z"
+  },
+  {
     "id": "a0WfQ000004REW1UAO",
     "slug": "a0wfq000004rew1uao",
     "title": "令和８年度東京都介護老人保健施設等整備資金利子補給補助金➁",
@@ -174116,6 +174173,86 @@
     "startDate": "2026-12-14",
     "endDate": "2027-01-07",
     "updatedAt": "2026-12-07T15:55:19.719Z"
+  },
+  {
+    "id": "a0WfQ000004W0x3UAC",
+    "slug": "a0wfq000004w0x3uac",
+    "title": "川越市住宅改修補助金",
+    "overview": "川越市内に本社・本店を置く事業者を利用することで最大５万円を支援！",
+    "region": "prefecture",
+    "prefectures": [
+      "埼玉県"
+    ],
+    "status": "open",
+    "industries": [
+      "サービス業（他に分類されないもの）",
+      "生活関連サービス業",
+      "娯楽業"
+    ],
+    "purposes": [],
+    "upperLimit": "50,000円",
+    "isForSME": false,
+    "source": "jgrants",
+    "startDate": "2026-09-30",
+    "endDate": "2026-12-28",
+    "updatedAt": "2026-12-10T09:43:53.833Z"
+  },
+  {
+    "id": "a0WfQ000004WLztUAG",
+    "slug": "a0wfq000004wlztuag",
+    "title": "令和8年度第２回ふくいの逸品創造ファンド事業",
+    "overview": "逸品ファンド",
+    "region": "prefecture",
+    "prefectures": [
+      "福井県"
+    ],
+    "status": "open",
+    "industries": [
+      "漁業",
+      "建設業",
+      "製造業",
+      "電気・ガス・熱供給・水道業",
+      "情報通信業",
+      "複合サービス事業",
+      "サービス業（他に分類されないもの）",
+      "分類不能の産業",
+      "農業",
+      "林業",
+      "鉱業",
+      "採石業",
+      "砂利採取業",
+      "運輸業",
+      "郵便業",
+      "卸売業",
+      "小売業",
+      "金融業",
+      "保険業",
+      "不動産業",
+      "物品賃貸業",
+      "学術研究",
+      "専門・技術サービス業",
+      "宿泊業",
+      "飲食サービス業",
+      "生活関連サービス業",
+      "娯楽業",
+      "教育",
+      "学習支援業",
+      "医療",
+      "福祉"
+    ],
+    "purposes": [
+      "設備投資",
+      "販路拡大",
+      "研究開発",
+      "創業",
+      "海外展開"
+    ],
+    "upperLimit": "2,000,000円",
+    "isForSME": true,
+    "source": "jgrants",
+    "startDate": "2026-12-01",
+    "endDate": "2027-01-29",
+    "updatedAt": "2026-12-10T09:43:53.835Z"
   },
   {
     "id": "national-jizokuka-ippan-2026",
@@ -175240,6 +175377,1539 @@
     "updatedAt": "2026-10-15T12:00:31.810Z"
   },
   {
+    "id": "jnet21-198090",
+    "slug": "jnet21-198090",
+    "title": "はたくら補助金【福利厚生補助金】「高知ではたらく、くらす若者を応援！」のご案内（高知市）",
+    "overview": "高知市内中小企業者における若手人材の確保および定着を促進するため、住宅補助、通勤費補助、その他若手人材の確保及び定着に資する福利厚生制度の構築または拡充を行う中小企業に対し、対象労働者の福利厚生制度「拡大部分」にあたる費用の一部を市が助成します。申請期限：当該年度の1月末日まで",
+    "region": "prefecture",
+    "prefectures": [
+      "高知県"
+    ],
+    "status": "unknown",
+    "industries": [],
+    "purposes": [
+      "人材育成"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": null,
+    "endDate": null,
+    "updatedAt": "2026-12-10T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-198001",
+    "slug": "jnet21-198001",
+    "title": "令和8年度高島市商工会物価高騰対応販路開拓支援助成金のご案内",
+    "overview": "高島市商工会では物価高騰の影響を乗り越えるための新たな販路開拓に取り組む高島市内の中小企業に対して、必要経費（展示会・催事出展費、広告宣伝費）の一部を助成する「令和8年度高島市商工会物価高騰対応販路開拓支援助成金」事業（上限3万円）を実施いたします。申請受付期間：令和9年1月20日17時まで募集期間2026年6月1日～2027年1月20日",
+    "region": "prefecture",
+    "prefectures": [
+      "滋賀県"
+    ],
+    "status": "upcoming",
+    "industries": [],
+    "purposes": [
+      "販路拡大"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2027-01-20",
+    "endDate": "2027-01-20",
+    "updatedAt": "2026-12-10T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-198004",
+    "slug": "jnet21-198004",
+    "title": "新規開業支援資金利子補給制度（東近江市）",
+    "overview": "「新規開業」のために受けられた融資について、利子1%を3年間補助します。申請期限：毎年1月（または融資を受けた日）から12月までに支払った利子について、翌年1月末日まで",
+    "region": "prefecture",
+    "prefectures": [
+      "滋賀県"
+    ],
+    "status": "unknown",
+    "industries": [],
+    "purposes": [
+      "創業"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": null,
+    "endDate": null,
+    "updatedAt": "2026-12-10T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-198007",
+    "slug": "jnet21-198007",
+    "title": "小規模事業者経営改善資金（マル経融資）利子補給制度（永平寺町）",
+    "overview": "【マル経融資とは】商工会議所などで経営指導（原則6か月以上）を受けた事業者に対し、無担保、無保証人で融資を行う国の制度です。",
+    "region": "prefecture",
+    "prefectures": [
+      "福井県"
+    ],
+    "status": "unknown",
+    "industries": [],
+    "purposes": [],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": null,
+    "endDate": null,
+    "updatedAt": "2026-12-10T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-198008",
+    "slug": "jnet21-198008",
+    "title": "見附市水田保全管理支援事業補助金",
+    "overview": "物価高騰により営農に係る経費が増大し、農地の適切な保全管理活動の停滞が懸念されることから、見附市では地域が農地の多面的機能を支える目的で、農地などの地域資源の質的向上を図るために行う、水田保全に係る共同活動の取り組みを支援します。申請期限：令和8年12月18日募集期間～2026年12月18日",
+    "region": "prefecture",
+    "prefectures": [
+      "新潟県"
+    ],
+    "status": "upcoming",
+    "industries": [
+      "農業",
+      "林業"
+    ],
+    "purposes": [],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2026-12-18",
+    "endDate": "2026-12-18",
+    "updatedAt": "2026-12-10T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-198009",
+    "slug": "jnet21-198009",
+    "title": "七尾市創業支援事業補助金",
+    "overview": "七尾市内の産業の振興、新規雇用の創出及び定住促進を図るため、市内での創業を支援します。",
+    "region": "prefecture",
+    "prefectures": [
+      "石川県"
+    ],
+    "status": "unknown",
+    "industries": [],
+    "purposes": [
+      "人材育成",
+      "創業"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": null,
+    "endDate": null,
+    "updatedAt": "2026-12-10T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-198010",
+    "slug": "jnet21-198010",
+    "title": "【農業経営】豊浦町スマート農業機器の導入補助事業について",
+    "overview": "作業の省力化・経営改善につながるスマート農業機器の導入を町とJAとうや湖が応援します！受付期間：随時※年間10件程度（最大3年間予定）",
+    "region": "prefecture",
+    "prefectures": [
+      "北海道"
+    ],
+    "status": "unknown",
+    "industries": [
+      "農業",
+      "林業"
+    ],
+    "purposes": [
+      "設備投資",
+      "デジタル化"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": null,
+    "endDate": null,
+    "updatedAt": "2026-12-10T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-198030",
+    "slug": "jnet21-198030",
+    "title": "令和9年度地域農業構造転換支援事業等の要望調査について（玉名市）",
+    "overview": "地域計画の実現に向け、農業用機械・施設の導入などに対して支援を行う事業について、要望調査を行います。提出期限：令和8年12月25日（金曜日）午後5時まで募集期間～2026年12月25日",
+    "region": "prefecture",
+    "prefectures": [
+      "熊本県"
+    ],
+    "status": "upcoming",
+    "industries": [
+      "農業",
+      "林業"
+    ],
+    "purposes": [
+      "設備投資"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2026-12-25",
+    "endDate": "2026-12-25",
+    "updatedAt": "2026-12-10T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-198036",
+    "slug": "jnet21-198036",
+    "title": "鳥取県外国人活躍促進企業支援補助金",
+    "overview": "企業や業界団体等が取り組む外国人労働者のための日本語学習支援や働きやすい社内環境整備、技能・学科試験対策に要する経費の一部を助成します。申請期限：事業実施前",
+    "region": "prefecture",
+    "prefectures": [
+      "鳥取県"
+    ],
+    "status": "unknown",
+    "industries": [],
+    "purposes": [
+      "人材育成"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": null,
+    "endDate": null,
+    "updatedAt": "2026-12-10T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-198039",
+    "slug": "jnet21-198039",
+    "title": "令和8年度 いわき市燃料電池バス導入促進補助金",
+    "overview": "いわき市では、水素エネルギーの普及拡大を通し、将来における水素社会の実現につなげるため、市内に燃料電池バスを導入する事業者に対して、車両の購入に要した費用の一部を補助します。",
+    "region": "prefecture",
+    "prefectures": [
+      "福島県"
+    ],
+    "status": "unknown",
+    "industries": [
+      "運輸業",
+      "郵便業 不動産業",
+      "物品賃貸業"
+    ],
+    "purposes": [
+      "設備投資",
+      "省エネ"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": null,
+    "endDate": null,
+    "updatedAt": "2026-12-10T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-198040",
+    "slug": "jnet21-198040",
+    "title": "6次産業化促進支援事業補助金について（大台町）",
+    "overview": "農林漁業者（グループ・中小企業者含む。）が行う6次産業化による新商品開発、販路開拓等にかかる費用の一部を補助します。",
+    "region": "prefecture",
+    "prefectures": [
+      "三重県"
+    ],
+    "status": "unknown",
+    "industries": [
+      "農業",
+      "林業 漁業"
+    ],
+    "purposes": [
+      "販路拡大",
+      "研究開発"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": null,
+    "endDate": null,
+    "updatedAt": "2026-12-10T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-198041",
+    "slug": "jnet21-198041",
+    "title": "令和8年度 太陽光発電設備等設置費補助金について（志摩市）",
+    "overview": "志摩市では、脱炭素社会の実現に向けた各種施策に取り組んでいます。再生可能エネルギーの利用促進を図り、温室効果ガスの排出削減を図るため太陽光発電設備等を設置しようとする市民、事業所に対して、設置費用の一部を補助します。募集期間：令和8年12月28日（月曜日）まで【必着】募集期間～2026年12月28日",
+    "region": "prefecture",
+    "prefectures": [
+      "三重県"
+    ],
+    "status": "upcoming",
+    "industries": [],
+    "purposes": [
+      "設備投資",
+      "省エネ"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2026-12-28",
+    "endDate": "2026-12-28",
+    "updatedAt": "2026-12-10T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-198042",
+    "slug": "jnet21-198042",
+    "title": "【新規創業者向け】新たに創業する方に対して創業にかかる経費の一部を助成します（日向市）",
+    "overview": "日向市では、市内で新たに創業する方に対し、創業にかかる経費の一部を助成します。補助件数：20件程度申請方法ほか詳細情報は、「詳細情報を見る」からご確認ください。募集期間2026年4月1日～",
+    "region": "prefecture",
+    "prefectures": [
+      "宮崎県"
+    ],
+    "status": "open",
+    "industries": [],
+    "purposes": [
+      "創業"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2026-04-01",
+    "endDate": null,
+    "updatedAt": "2026-12-10T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-198043",
+    "slug": "jnet21-198043",
+    "title": "令和8年度 桑名市中心市街地 新規出店支援補助金のご案内（桑名商工会議所）",
+    "overview": "桑名駅周辺をはじめとする、桑名市の中心市街地における商店街区の集客力と回遊性を向上させ、中心市街地の活性化を図るため、新規出店する者に対して店舗等の建築費および改装費の一部を補助することにより、持続可能な経営を支援します。まずは、事前相談をお願い致します。申請期限：令和8年12月25日（金）17：00募集期間2026年9月1日～2026年12月25日",
+    "region": "prefecture",
+    "prefectures": [
+      "三重県"
+    ],
+    "status": "upcoming",
+    "industries": [],
+    "purposes": [
+      "創業"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2026-12-25",
+    "endDate": "2026-12-25",
+    "updatedAt": "2026-12-10T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-198047",
+    "slug": "jnet21-198047",
+    "title": "リフレッシュ資金融資保証料補給制度（亀山市）",
+    "overview": "市内の中小企業者・小規模事業者が融資を受けた場合、融資にかかる保証料を補給する制度です。申請期限：令和9年3月31日（必着）募集期間2026年10月1日～2027年3月31日",
+    "region": "prefecture",
+    "prefectures": [
+      "三重県"
+    ],
+    "status": "upcoming",
+    "industries": [],
+    "purposes": [],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2027-03-31",
+    "endDate": "2027-03-31",
+    "updatedAt": "2026-12-10T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-198051",
+    "slug": "jnet21-198051",
+    "title": "尾鷲市DX推進支援補助金（令和8年度）",
+    "overview": "市内の経済の活性化に繋げるため、市内事業者が行うDX推進に係る経費に補助金を交付します。申請期限：令和9年2月26日まで募集期間2026年5月28日～2027年2月26日",
+    "region": "prefecture",
+    "prefectures": [
+      "三重県"
+    ],
+    "status": "upcoming",
+    "industries": [],
+    "purposes": [
+      "設備投資",
+      "デジタル化"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2027-02-26",
+    "endDate": "2027-02-26",
+    "updatedAt": "2026-12-10T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-198061",
+    "slug": "jnet21-198061",
+    "title": "玉城町農作業機械修繕費支援事業補助金について",
+    "overview": "玉城町では、農作業機械の修理費用の一部を支援しています。申請期限：令和8年12月25日（金曜日）募集期間2026年11月9日～2026年12月25日",
+    "region": "prefecture",
+    "prefectures": [
+      "三重県"
+    ],
+    "status": "upcoming",
+    "industries": [
+      "農業",
+      "林業"
+    ],
+    "purposes": [
+      "設備投資"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2026-12-25",
+    "endDate": "2026-12-25",
+    "updatedAt": "2026-12-10T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-198058",
+    "slug": "jnet21-198058",
+    "title": "松阪市産業用地民間開発支援事業補助金",
+    "overview": "市内において産業用地が不足するなか、民間開発事業者による産業用地開発を支援することで、本市における企業立地及び追加投資産業の集積及び雇用の機会の確保を図り、本市の経済の活性化に資することを目的とします。",
+    "region": "prefecture",
+    "prefectures": [
+      "三重県"
+    ],
+    "status": "unknown",
+    "industries": [],
+    "purposes": [
+      "人材育成",
+      "研究開発"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": null,
+    "endDate": null,
+    "updatedAt": "2026-12-10T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-198089",
+    "slug": "jnet21-198089",
+    "title": "安芸市中小企業者等経営支援事業保証料補給金",
+    "overview": "市内の中小企業者等の経済的負担の軽減及び経営の維持、継続につなげることを目的として融資の保証料を補給します。",
+    "region": "prefecture",
+    "prefectures": [
+      "高知県"
+    ],
+    "status": "unknown",
+    "industries": [],
+    "purposes": [],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": null,
+    "endDate": null,
+    "updatedAt": "2026-12-10T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-198088",
+    "slug": "jnet21-198088",
+    "title": "高知市販路拡大サポート事業費のご案内",
+    "overview": "見本市出展やコンテスト申込、広告掲載に係る経費を支援します！高知市では、自社開発商品の新たな販路拡大を目的に、見本市への出展や既存のチラシ・パンフレット等の改良、コンテスト申込、外商促進のためのセミナー受講、栄養成分検査等、広告掲載によって、積極的な取引先の開拓を進める中小企業者等のみなさまを応援いたします。申請期限：令和9年2月26日（金曜日）募集期間～2027年2月26日",
+    "region": "prefecture",
+    "prefectures": [
+      "高知県"
+    ],
+    "status": "upcoming",
+    "industries": [],
+    "purposes": [
+      "販路拡大",
+      "研究開発"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2027-02-26",
+    "endDate": "2027-02-26",
+    "updatedAt": "2026-12-10T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-198087",
+    "slug": "jnet21-198087",
+    "title": "サイバーセキュリティ対策促進助成金（公益財団法人 東京都中小企業振興公社）",
+    "overview": "本事業は、中小企業者等が自社の企業秘密や個人情報等を保護する観点から構築したサイバーセキュリティ対策を実施するための設備等の導入を支援します。受付期間（第3回）：令和9年1月8日（金）9：00～1月15日（金）17：00（予定）申請方法ほか詳細情報は、「詳細情報を見る」からご確認ください。募集期間2027年1月8日～2027年1月15日",
+    "region": "tokyo",
+    "prefectures": [
+      "東京都"
+    ],
+    "status": "upcoming",
+    "industries": [],
+    "purposes": [
+      "設備投資",
+      "デジタル化"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2027-01-08",
+    "endDate": "2027-01-15",
+    "updatedAt": "2026-12-10T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-198086",
+    "slug": "jnet21-198086",
+    "title": "いの町事業所LED照明導入促進事業費補助金（令和8年11月2日受付開始分）",
+    "overview": "物価高騰の影響を受けた町内事業所の電気料金の負担軽減及び電気の使用に伴う二酸化炭素の排出量を抑制し省エネルギー化することで、地球温暖化防止対策を推進するため、LED照明器具を導入する法人及び個人事業主が、事業所や工場等で使用する照明のLED化に要する経費に対し、予算の範囲内において補助金を交付します。申請期限：令和8年12月25日（金）まで募集期間2026年11月2日～2026年12月25日",
+    "region": "prefecture",
+    "prefectures": [
+      "高知県"
+    ],
+    "status": "upcoming",
+    "industries": [],
+    "purposes": [
+      "設備投資",
+      "省エネ"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2026-12-25",
+    "endDate": "2026-12-25",
+    "updatedAt": "2026-12-10T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-198085",
+    "slug": "jnet21-198085",
+    "title": "令和8年度四万十市介護事業所等物価高騰に関する緊急対策給付金について",
+    "overview": "四万十市では原油価格や物価の高騰により、光熱水費等の負担が増大している法人を支援するため、四万十市介護事業所等物価高騰に関する緊急対策給付金を給付することとしました。提出期限：令和9年3月5日（金曜日）募集期間～2027年3月5日",
+    "region": "prefecture",
+    "prefectures": [
+      "高知県"
+    ],
+    "status": "upcoming",
+    "industries": [
+      "医療",
+      "福祉"
+    ],
+    "purposes": [],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2027-03-05",
+    "endDate": "2027-03-05",
+    "updatedAt": "2026-12-10T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-198084",
+    "slug": "jnet21-198084",
+    "title": "スポットワーク導入支援事業補助金のご案内（宿毛市）",
+    "overview": "宿毛市では市内中小企業者に対して、短時間・単発の雇用契約を仲介するスポットワーク仲介サービスを利用するにあたり、サービス利用料として支払う手数料に対して補助を行う事業を行っております。それに伴い、市内中小企業者が登録するスポットワーク仲介サービス事業者を宿毛市が指定するに当たり、スポットワーク仲介サービス事業者の募集も行います。ただし、成果報酬型の手数料とする事業者に限ります。",
+    "region": "prefecture",
+    "prefectures": [
+      "高知県"
+    ],
+    "status": "unknown",
+    "industries": [],
+    "purposes": [
+      "設備投資",
+      "人材育成"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": null,
+    "endDate": null,
+    "updatedAt": "2026-12-10T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-198083",
+    "slug": "jnet21-198083",
+    "title": "田野町特産品開発支援事業費補助金について",
+    "overview": "特産品を新たに開発もしくは既存商品を改良又は量産化する事業に対して補助する事業です。積極的な新商品の開発や既存商品の改良を応援します！申請期限：1月末募集期間～2027年1月31日",
+    "region": "prefecture",
+    "prefectures": [
+      "高知県"
+    ],
+    "status": "open",
+    "industries": [],
+    "purposes": [
+      "研究開発"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": null,
+    "endDate": "2027-01-31",
+    "updatedAt": "2026-12-10T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-198064",
+    "slug": "jnet21-198064",
+    "title": "物価高騰対応重点支援地方創生臨時交付金活用事業について（名張市）",
+    "overview": "原材料費、光熱水費等の物価高騰の影響を受けておられる林業者の皆さんが、林業機械を購入する時の費用の一部を補助します。申請期限：令和9年1月29日（金曜日）募集期間2026年4月1日～2027年1月29日",
+    "region": "prefecture",
+    "prefectures": [
+      "三重県"
+    ],
+    "status": "upcoming",
+    "industries": [
+      "農業",
+      "林業"
+    ],
+    "purposes": [
+      "設備投資"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2027-01-29",
+    "endDate": "2027-01-29",
+    "updatedAt": "2026-12-10T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-198069",
+    "slug": "jnet21-198069",
+    "title": "四日市市空き店舗等活用支援事業補助金について",
+    "overview": "四日市市では、空き店舗の解消によるにぎわいの創出と、市内の買い物拠点の維持および再生を図るために、商店街、郊外住宅団地又は地区空き家等活用計画を定めた地区（小山田地区、水沢地区）の空き店舗等に出店する際に補助を行っています。",
+    "region": "prefecture",
+    "prefectures": [
+      "三重県"
+    ],
+    "status": "unknown",
+    "industries": [],
+    "purposes": [
+      "創業"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": null,
+    "endDate": null,
+    "updatedAt": "2026-12-10T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197914",
+    "slug": "jnet21-197914",
+    "title": "高岡市女性の働く環境改善促進事業支援補助金",
+    "overview": "昨今の物価高騰や人材不足の状況においても、市内中小企業者等の賃上げや人材を確保できる環境を整備するため、女性の働く環境を改善し、女性の活躍の場を広げることを目的とする。募集期間：令和9年1月29日（金曜日）まで募集期間2026年4月1日～2027年1月29日",
+    "region": "prefecture",
+    "prefectures": [
+      "富山県"
+    ],
+    "status": "upcoming",
+    "industries": [],
+    "purposes": [
+      "人材育成",
+      "省エネ"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2027-01-29",
+    "endDate": "2027-01-29",
+    "updatedAt": "2026-12-09T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197908",
+    "slug": "jnet21-197908",
+    "title": "「とやまの食」新幹線・航空機輸送事業助成金について（富山県）",
+    "overview": "県では、「とやまの食」の付加価値を高めるため、北陸新幹線および航空機を利用した速達による富山県産農林水産物等の輸送経費を支援しています。募集期間：令和8年12月25日（金）募集期間～2026年12月25日",
+    "region": "prefecture",
+    "prefectures": [
+      "富山県"
+    ],
+    "status": "upcoming",
+    "industries": [],
+    "purposes": [],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2026-12-25",
+    "endDate": "2026-12-25",
+    "updatedAt": "2026-12-09T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197910",
+    "slug": "jnet21-197910",
+    "title": "国内輸送費助成金の交付について【申請期限：令和8年12月28日（月曜日）】（富山県）",
+    "overview": "県では、国内の陸送輸送高騰を踏まえ、伏木富山港を利用する荷主企業に対し、国内輸送（トラック、トレーラー、鉄道等）に係る経費の一部を助成する制度を設けております。申請期限：令和8年12月28日（月曜日）募集期間～2026年12月28日",
+    "region": "prefecture",
+    "prefectures": [
+      "富山県"
+    ],
+    "status": "upcoming",
+    "industries": [],
+    "purposes": [],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2026-12-28",
+    "endDate": "2026-12-28",
+    "updatedAt": "2026-12-09T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197911",
+    "slug": "jnet21-197911",
+    "title": "荷主企業奨励金の交付について【申請期限：令和8年12月28日（月曜日）】（富山県）",
+    "overview": "県では、伏木富山港の利用促進を図り、拠点化を推進するため、伏木富山港でコンテナ貨物を扱う荷主企業等の皆様に対し「荷主企業奨励金」を交付します。申請期限：令和8年12月28日（月曜日）募集期間～2026年12月28日",
+    "region": "prefecture",
+    "prefectures": [
+      "富山県"
+    ],
+    "status": "upcoming",
+    "industries": [],
+    "purposes": [],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2026-12-28",
+    "endDate": "2026-12-28",
+    "updatedAt": "2026-12-09T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197912",
+    "slug": "jnet21-197912",
+    "title": "立山町介護事業所省エネ型機器切替支援事業補助金",
+    "overview": "町内の介護事業所への省エネ型機器普及を促進するため、省エネ型機器への買い替えに伴う購入費用等の一部を助成します。申請期限：購入または工事着工前の1月末日まで募集期間～2027年1月31日",
+    "region": "prefecture",
+    "prefectures": [
+      "富山県"
+    ],
+    "status": "open",
+    "industries": [
+      "医療",
+      "福祉"
+    ],
+    "purposes": [
+      "設備投資",
+      "省エネ"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": null,
+    "endDate": "2027-01-31",
+    "updatedAt": "2026-12-09T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197915",
+    "slug": "jnet21-197915",
+    "title": "令和8年度山形県県産米需要創出緊急対策事業費補助金",
+    "overview": "米価高騰の影響により、山形県産の主食用米の販売進捗が遅れていることを踏まえ、県産米の消費拡大及び販売促進を図るため、県内の米穀集荷事業者、販売事業者、卸売事業者等が実施する需要創出、消費拡大及び販売促進に係る事業に要する経費の一部を補助する。申請期間：令和8年12月8日（火曜日）から令和9年1月29日（金曜日）午後5時15分まで募集期間2026年12月8日～2027年1月29日",
+    "region": "prefecture",
+    "prefectures": [
+      "山形県"
+    ],
+    "status": "closed",
+    "industries": [
+      "卸売業",
+      "小売業"
+    ],
+    "purposes": [
+      "販路拡大"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2026-12-08",
+    "endDate": "2026-12-08",
+    "updatedAt": "2026-12-09T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197916",
+    "slug": "jnet21-197916",
+    "title": "リユースEV導入促進補助金（富山市）",
+    "overview": "中小企業や団体等の脱炭素化を推進するため、リユース（中古）EVのリースにより導入した場合に要した費用及びリユースEV導入に伴う充電器の導入に要した費用の一部を補助します。申請期限：令和9年2月26日（金曜）申請方法ほか詳細情報は、「詳細情報を見る」からご確認ください。募集期間～2027年2月26日",
+    "region": "prefecture",
+    "prefectures": [
+      "富山県"
+    ],
+    "status": "open",
+    "industries": [],
+    "purposes": [
+      "設備投資",
+      "省エネ"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": null,
+    "endDate": "2027-02-26",
+    "updatedAt": "2026-12-09T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197918",
+    "slug": "jnet21-197918",
+    "title": "【事業者向け】小矢部市地域脱炭素移行・再エネ推進重点対策加速化事業補助金",
+    "overview": "小矢部市では、2050年までのゼロカーボンシティの実現に向けて二酸化炭素排出量を削減するため、太陽光発電等の再生可能エネルギーの導入を推進しています。本事業は、市内の事業所に太陽光発電設備等を導入する際の必要な経費について、予算の範囲内で補助金を交付するものです。申請期限：令和8年12月28日（月曜日）申請方法ほか詳細情報は、「詳細情報を見る」からご確認ください。募集期間～2026年12月28日",
+    "region": "prefecture",
+    "prefectures": [
+      "富山県"
+    ],
+    "status": "open",
+    "industries": [],
+    "purposes": [
+      "設備投資",
+      "省エネ"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": null,
+    "endDate": "2026-12-28",
+    "updatedAt": "2026-12-09T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197919",
+    "slug": "jnet21-197919",
+    "title": "とやま米粉商品開発支援事業費補助金について（富山県）",
+    "overview": "用途の広がり等で注目されている米粉の利用拡大に向け、富山県産米粉の特徴を生かし、消費者ニーズに合わせた商品の開発・製造・販路拡大に必要な取組みを支援します。受付期間：令和8年7月28日（火曜日）～随時募集期間2026年7月28日～",
+    "region": "prefecture",
+    "prefectures": [
+      "富山県"
+    ],
+    "status": "closed",
+    "industries": [],
+    "purposes": [
+      "販路拡大",
+      "研究開発"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2026-07-28",
+    "endDate": "2026-07-28",
+    "updatedAt": "2026-12-09T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197920",
+    "slug": "jnet21-197920",
+    "title": "富山市ベンチャー企業等新商品市場創出促進助成金のご案内",
+    "overview": "富山市では、企業の新技術の開発を促進し、新技術に基づく新商品の市場の創出を支援するため、新商品の見本市への出品費用及び広告宣伝費用について、助成金を交付します。申請期限：令和9年3月31日募集期間2026年4月1日～2027年3月31日",
+    "region": "prefecture",
+    "prefectures": [
+      "富山県"
+    ],
+    "status": "upcoming",
+    "industries": [],
+    "purposes": [
+      "販路拡大",
+      "研究開発"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2027-03-31",
+    "endDate": "2027-03-31",
+    "updatedAt": "2026-12-09T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197923",
+    "slug": "jnet21-197923",
+    "title": "ビジネスマッチング販路拡大支援事業補助金のお知らせ（南砺市）",
+    "overview": "新規事業の創出や販路拡大等を図り、市内の魅力発信及び地域の活性化につなげるため、海外で開催される見本市への出展に取り組む市内事業者に対し、補助金の交付を行います。申請期間：4月1日から3月31日までに実施し、支払いを終えた分について、当該年度の3月31日まで",
+    "region": "prefecture",
+    "prefectures": [
+      "富山県"
+    ],
+    "status": "unknown",
+    "industries": [],
+    "purposes": [
+      "販路拡大",
+      "創業",
+      "海外展開"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": null,
+    "endDate": null,
+    "updatedAt": "2026-12-09T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197925",
+    "slug": "jnet21-197925",
+    "title": "【受付中】中小企業向け 令和8年度魚津市男性の育児休業取得促進事業者支援補助金",
+    "overview": "魚津市では、子どもを産み育てやすい環境づくりを促進するため、男性労働者が、子が2歳に達するまでの間に連続14日以上の育児休業を取得し、職場復帰した場合に、申請により補助金10万円を事業主に交付します。申請期間：以下のうち、いずれか早い日まで（必着）。（1）交付対象となる労働者の職場復帰日から2か月以内（2）職場復帰日の属する年度の3月31日まで（＝令和9年3月31日まで）募集期間～2027年3月31日",
+    "region": "prefecture",
+    "prefectures": [
+      "富山県"
+    ],
+    "status": "unknown",
+    "industries": [],
+    "purposes": [
+      "省エネ"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": null,
+    "endDate": null,
+    "updatedAt": "2026-12-09T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197926",
+    "slug": "jnet21-197926",
+    "title": "令和8年度 副業・兼業人材活用促進事業費補助金のご案内（富山県）",
+    "overview": "県内中小企業等が、プロフェッショナル人材を副業・兼業で活用する場合に必要となる経費の一部に対し補助金を交付することにより、当該企業の副業・兼業人材との協業を推進することを目的とします。申請期限：令和9年3月10日募集期間2026年4月1日～2027年3月10日",
+    "region": "prefecture",
+    "prefectures": [
+      "富山県"
+    ],
+    "status": "upcoming",
+    "industries": [],
+    "purposes": [
+      "人材育成"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2027-03-10",
+    "endDate": "2027-03-10",
+    "updatedAt": "2026-12-09T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197928",
+    "slug": "jnet21-197928",
+    "title": "「富山県中小企業再生支援強化事業費補助金」の公募について",
+    "overview": "物価高騰等の影響を受けた中小企業等の経営安定化を図るため、県内中小企業・小規模事業者の皆様を対象に再生計画等の調査に要する経費及び再生計画等の策定に要する経費を一部補助します。申請期限：令和9年2月26日（金曜日）募集期間2026年6月29日～2027年2月26日",
+    "region": "prefecture",
+    "prefectures": [
+      "富山県"
+    ],
+    "status": "upcoming",
+    "industries": [],
+    "purposes": [],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2027-02-26",
+    "endDate": "2027-02-26",
+    "updatedAt": "2026-12-09T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197936",
+    "slug": "jnet21-197936",
+    "title": "鳥取県スタートアップ創出加速化補助金（事業化促進型）",
+    "overview": "次世代の本県産業を牽引するビジネスとなる可能性を秘めた成長性の高いスタートアップビジネスの事業化に向けた事業推進経費を支援します。採択予定件数：2件程度募集期間（2次募集）：令和8年12月2日（水）から令和9年1月29日（金）まで（午後5時必着）募集期間2026年12月2日～2027年1月29日",
+    "region": "prefecture",
+    "prefectures": [
+      "鳥取県"
+    ],
+    "status": "closed",
+    "industries": [],
+    "purposes": [
+      "創業"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2026-12-02",
+    "endDate": "2026-12-02",
+    "updatedAt": "2026-12-09T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197938",
+    "slug": "jnet21-197938",
+    "title": "小規模事業者経営改善資金（マル経融資）利子補給補助金について（三朝町）",
+    "overview": "三朝町では、小規模事業者の経営を支援するため、小規模事業者経営改善資金制度要綱に基づく「小規模事業者経営改善資金」（マル経融資）を利用された事業者に利子補給の支援を行います。",
+    "region": "prefecture",
+    "prefectures": [
+      "鳥取県"
+    ],
+    "status": "unknown",
+    "industries": [],
+    "purposes": [],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": null,
+    "endDate": null,
+    "updatedAt": "2026-12-09T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197939",
+    "slug": "jnet21-197939",
+    "title": "起業を目指す女性の伴走支援事業（鳥取県）",
+    "overview": "【起業を目指す女性の伴走支援補助金】起業を目指す女性同士（育児・介護休業中の方を含む）が交流できる機会を提供し、起業に挑戦してみたいと考えている女性の自己実現を後押ししながら、県内における女性起業者の知名度向上に取組む事業に係る経費を県が支援します。申請期限：令和9年2月15日（月）募集期間～2027年2月15日",
+    "region": "prefecture",
+    "prefectures": [
+      "鳥取県"
+    ],
+    "status": "upcoming",
+    "industries": [],
+    "purposes": [
+      "創業",
+      "省エネ"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2027-02-15",
+    "endDate": "2027-02-15",
+    "updatedAt": "2026-12-09T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197988",
+    "slug": "jnet21-197988",
+    "title": "【令和8年度】大津市デジタル化セミナー開催事業費補助金について",
+    "overview": "中小企業者を対象にその事業活動におけるデジタル技術の活用に関して必要な知識を習得させるための講習会を開催するものに対し、その開催に要する経費の一部を予算の範囲内において補助することにより、中小企業者が社会経済情勢の変化に対応し、デジタル技術を活用した経営課題の解決に取り組むことを促進し、もって中小企業者の経営の効率化、事業の高度化及び生産性の向上を図ることを目的とする。申請期限：令和9年1月29日（金曜）まで募集期間2026年5月1日～2027年1月29日",
+    "region": "prefecture",
+    "prefectures": [
+      "滋賀県"
+    ],
+    "status": "upcoming",
+    "industries": [],
+    "purposes": [
+      "設備投資",
+      "人材育成",
+      "研究開発",
+      "デジタル化"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2027-01-29",
+    "endDate": "2027-01-29",
+    "updatedAt": "2026-12-09T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197975",
+    "slug": "jnet21-197975",
+    "title": "令和8年度大津市信用保証料補助金について",
+    "overview": "物価高騰等の影響を鑑み、市内の中小企業者及び小規模企業者が、令和8年度滋賀県中小企業振興資金融資制度のうち対象となる融資制度を利用する際に滋賀県信用保証協会に支払う信用保証料に対し、予算の範囲内において補助金を交付し、もって中小企業者等の負担を軽減し、経営の安定を図ることを目的とする。申請期限：令和9年2月15日（月曜）17時まで（必着）募集期間2026年9月1日～2027年2月15日",
+    "region": "prefecture",
+    "prefectures": [
+      "滋賀県"
+    ],
+    "status": "upcoming",
+    "industries": [],
+    "purposes": [],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2027-02-15",
+    "endDate": "2027-02-15",
+    "updatedAt": "2026-12-09T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197979",
+    "slug": "jnet21-197979",
+    "title": "栗東市中小企業等信用保証料助成金交付制度",
+    "overview": "中小企業等の負担を軽減し、経営基盤の強化を図るため、中小企業等が金融機関から融資を受ける場合における、その信用保証料の一部を助成します。申請期限：当該融資実行日（信用保証料を分割して支払う場合にあっては、当該信用保証料を支払った日）の属する年度末（3月31日）まで",
+    "region": "prefecture",
+    "prefectures": [
+      "滋賀県"
+    ],
+    "status": "unknown",
+    "industries": [],
+    "purposes": [],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": null,
+    "endDate": null,
+    "updatedAt": "2026-12-09T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197984",
+    "slug": "jnet21-197984",
+    "title": "女性の資格取得企業支援事業補助金のご案内（甲賀市）",
+    "overview": "甲賀市では、女性の仕事、職場の理解とニーズに即した雇用の創出を促進するため、女性従業員の技能・資格取得にかかる費用を負担した企業等に対し、経費の一部を助成することで、女性の雇用の安定及び管理職登用を促進し、企業の活性化及び発展を図ります。申請期限：資格を取得した日が属する年度末（3月31日）まで",
+    "region": "prefecture",
+    "prefectures": [
+      "滋賀県"
+    ],
+    "status": "unknown",
+    "industries": [],
+    "purposes": [
+      "人材育成",
+      "省エネ"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": null,
+    "endDate": null,
+    "updatedAt": "2026-12-09T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197940",
+    "slug": "jnet21-197940",
+    "title": "米子市地域経済変動対策資金利子補助金",
+    "overview": "米子市は地域経済変動対策資金のうち、指定事象にかかる融資を受けたかたの利子を補助します。申請期限：翌年2月15日（不備のない状態での受付期限）※1月1日から12月31日までの利払分※不備がある場合、期限までに補正が完了しないと受付できません。早め（翌年1月30日まで）の提出にご協力ください。",
+    "region": "prefecture",
+    "prefectures": [
+      "鳥取県"
+    ],
+    "status": "unknown",
+    "industries": [],
+    "purposes": [],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": null,
+    "endDate": null,
+    "updatedAt": "2026-12-09T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197992",
+    "slug": "jnet21-197992",
+    "title": "令和8年度大津市生産性向上推進事業費補助金 第2次募集について",
+    "overview": "中小企業者及び小規模企業者が業務の効率化、省人化等により生産性の向上を目的として実施する事業に要する経費に対し、補助金を交付することにより、中小企業の事業の拡大を支援し、もって地域経済の活性化を図ることを目的とします。募集期間：令和8年12月28日（月曜）まで（必着）募集期間2026年9月1日～2026年12月28日",
+    "region": "prefecture",
+    "prefectures": [
+      "滋賀県"
+    ],
+    "status": "upcoming",
+    "industries": [],
+    "purposes": [
+      "設備投資",
+      "デジタル化"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2026-12-28",
+    "endDate": "2026-12-28",
+    "updatedAt": "2026-12-09T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197993",
+    "slug": "jnet21-197993",
+    "title": "滋賀県業務改善・賃上げ支援事業補助金",
+    "overview": "滋賀県では、最低賃金の引上げに向けた環境を整備するため、生産性の向上と最低賃金の引上げを目指す県内中小企業等に対し、国の「業務改善助成金」に上乗せして支援します。申請期限：令和9年3月5日（金曜日）申請方法ほか詳細情報は、「詳細情報を見る」からご確認ください。募集期間～2027年3月5日",
+    "region": "prefecture",
+    "prefectures": [
+      "滋賀県"
+    ],
+    "status": "open",
+    "industries": [],
+    "purposes": [
+      "設備投資",
+      "デジタル化"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": null,
+    "endDate": "2027-03-05",
+    "updatedAt": "2026-12-09T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197967",
+    "slug": "jnet21-197967",
+    "title": "創業支援補助金のご案内（甲賀市）",
+    "overview": "市内での創業促進を図るため、創業時の負担軽減を目的として、新たに事業を開始（創業）する小規模企業者を対象とした創業にかかる経費の一部補助を実施します。申請期限：令和9年1月29日（金曜日）申請方法ほか詳細情報は、「詳細情報を見る」からご確認ください。募集期間2026年5月1日～2027年1月29日",
+    "region": "prefecture",
+    "prefectures": [
+      "滋賀県"
+    ],
+    "status": "open",
+    "industries": [],
+    "purposes": [
+      "設備投資",
+      "販路拡大",
+      "創業"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": null,
+    "endDate": "2027-01-29",
+    "updatedAt": "2026-12-09T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197972",
+    "slug": "jnet21-197972",
+    "title": "《市内事業者対象》栗東市人材確保・人材育成支援助成金のご案内（栗東市商工会）",
+    "overview": "栗東市内の中小企業者が取り組む、人材確保または従業員の定着率向上、資質向上等の取り組みに対して、経費の一部を助成します。申請期限：令和9年2月19日（金）17時15分募集期間～2027年2月19日",
+    "region": "prefecture",
+    "prefectures": [
+      "滋賀県"
+    ],
+    "status": "upcoming",
+    "industries": [],
+    "purposes": [
+      "人材育成"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2027-02-19",
+    "endDate": "2027-02-19",
+    "updatedAt": "2026-12-09T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197989",
+    "slug": "jnet21-197989",
+    "title": "令和8年度 野洲市創業支援補助金のご案内",
+    "overview": "市内での創業促進を図るため、創業時の負担軽減を目的として、新たに事業を開始（創業）する小規模企業者を対象とした創業にかかる経費（開業にかかる経費の内、運転費を除く初期投資のことをいう。）の一部補助を実施します。令和6年度・令和7年度、または令和8年度の創業塾の修了が対象要件の一つになっていますのでご確認ください。募集期間：随時受付 ※1事業者あたり1回のみ申請可能です。",
+    "region": "prefecture",
+    "prefectures": [
+      "滋賀県"
+    ],
+    "status": "unknown",
+    "industries": [],
+    "purposes": [
+      "創業"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": null,
+    "endDate": null,
+    "updatedAt": "2026-12-09T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197791",
+    "slug": "jnet21-197791",
+    "title": "浜通り医療提供体制強化事業補助金について（福島県）",
+    "overview": "令和8年度、福島県では、浜通り地方の医療機関における医療従事者の確保及び定着に係る費用の補助を実施します。＜令和8年度 所要額調査について＞補助金交付申請をされる医療機関は、期日までに医療人材対策室へ御提出ください。提出期限：令和8年12月22日募集期間～2026年12月22日",
+    "region": "prefecture",
+    "prefectures": [
+      "福島県"
+    ],
+    "status": "upcoming",
+    "industries": [
+      "医療",
+      "福祉"
+    ],
+    "purposes": [
+      "人材育成"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2026-12-22",
+    "endDate": "2026-12-22",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197792",
+    "slug": "jnet21-197792",
+    "title": "令和9年度第1回とくしま経済飛躍ファンド（「LED×藍」産業応援枠、地域資源産業応援枠）助成事業の募集について（公益財団法人とくしま産業振興機構）",
+    "overview": "公益財団法人とくしま産業振興機構では、国、県、地域の金融機関等が出資した131億円のファンドの運用益により、県内の頑張る中小企業等が行う新商品・技術開発や新商品の販路開拓等の取り組みに対して、その経費の一部を助成するとくしま経済飛躍ファンド（「LED×藍」産業応援枠、地域資源産業応援枠）の助成事業を実施しております。このたび、令和9年度第1回助成事業の募集を行いますので、ご案内いたします。募集期間：令和8年12月7日（月）～令和9年2月12日（金）午後5時（必着）※応募にあたっては、事業や事業経費の内容についての事前確認が必要となりますので、必ず令和9年1月29日（金）までに来所（要予約）して確認をしてください。募集期間2026年12月7日～2027年2月12日",
+    "region": "prefecture",
+    "prefectures": [
+      "徳島県"
+    ],
+    "status": "open",
+    "industries": [],
+    "purposes": [
+      "販路拡大",
+      "研究開発"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2026-12-07",
+    "endDate": "2027-02-12",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197793",
+    "slug": "jnet21-197793",
+    "title": "令和6年能登半島地震等 営業再開支援補助金（石川県）",
+    "overview": "令和6年能登半島地震及び令和6年奥能登豪雨により被害を受けた事業者が行う営業再開の取組を支援します。申請期限（20次受付締切）：令和9年2月12日（金）※令和8年12月補正予算が県議会において議決されることが前提となりますので、ご留意ください。募集期間～2027年2月12日",
+    "region": "prefecture",
+    "prefectures": [
+      "石川県"
+    ],
+    "status": "open",
+    "industries": [],
+    "purposes": [],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": null,
+    "endDate": "2027-02-12",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197795",
+    "slug": "jnet21-197795",
+    "title": "【受付中】浄化槽の設置費用への補助金ご活用ください（令和8年度）（小美玉市）",
+    "overview": "排水による水質汚染を防止し自然環境を守るため、合併浄化槽（高度処理型）を設置する費用を一部補助します受付期間：令和8年4月13日（月曜日）8時30分～募集期間2026年4月13日～",
+    "region": "prefecture",
+    "prefectures": [
+      "茨城県"
+    ],
+    "status": "closed",
+    "industries": [],
+    "purposes": [
+      "省エネ"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2026-04-13",
+    "endDate": "2026-04-13",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197798",
+    "slug": "jnet21-197798",
+    "title": "令和6年能登半島地震等 起業促進補助金（石川県）",
+    "overview": "令和6年能登半島地震以降、新たな起業・既存起業の第二創業・第三者承継により、能登に新規参入される方を支援します。申請期限（10次受付締切）：令和9年2月12日（金）※令和8年12月補正予算が県議会において議決されることが前提となりますので、ご留意ください。募集期間～2027年2月12日",
+    "region": "prefecture",
+    "prefectures": [
+      "石川県"
+    ],
+    "status": "open",
+    "industries": [],
+    "purposes": [
+      "事業承継",
+      "創業"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": null,
+    "endDate": "2027-02-12",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197816",
+    "slug": "jnet21-197816",
+    "title": "省エネ家電製品買換え等促進補助金（新城市）",
+    "overview": "国の重点支援地方交付金を活用し、経済負担の軽減とCO2削減を推進するために、省エネ家電製品への買換え等費用を補助します。申請受付期間：2026年9月19日（土曜日）から2027年3月1日（月曜日）まで募集期間2026年9月19日～2027年3月1日",
+    "region": "prefecture",
+    "prefectures": [
+      "愛知県"
+    ],
+    "status": "open",
+    "industries": [],
+    "purposes": [
+      "設備投資",
+      "省エネ"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2026-09-19",
+    "endDate": "2027-03-01",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197818",
+    "slug": "jnet21-197818",
+    "title": "新宮市新規開業資金利子補給金の申請について",
+    "overview": "新宮市では、市内で開業または開業しようとする市民や法人が、新規開業に係る特定制度の利用にあたり支払った利子の一部を補助します。希望する方は、要件を参照のうえ、申請書を提出して下さい。提出期限：令和9年1月15日（金）まで募集期間～2027年1月15日",
+    "region": "prefecture",
+    "prefectures": [
+      "和歌山県"
+    ],
+    "status": "upcoming",
+    "industries": [],
+    "purposes": [
+      "創業"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2027-01-15",
+    "endDate": "2027-01-15",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197822",
+    "slug": "jnet21-197822",
+    "title": "【調布市商工会の補助金】「令和8年度 地域共生推進ふれあい商店等補助事業（バリアフリー化対策補助金）」申請受付中です！（申請締切：R8.12.22）",
+    "overview": "調布市商工会では、障害のある方にも暮しやすく利用しやすい街づくりを推進することを目的に調布市からの補助金を受け、市内の商店等がバリアフリー化のために行う改修工事や備品等の購入にかかった費用を補助しています。申請期限：令和8年12月22日（火）申請方法ほか詳細情報は、「詳細情報を見る」からご確認ください。募集期間～2026年12月22日",
+    "region": "tokyo",
+    "prefectures": [
+      "東京都"
+    ],
+    "status": "open",
+    "industries": [],
+    "purposes": [
+      "設備投資"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": null,
+    "endDate": "2026-12-22",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197829",
+    "slug": "jnet21-197829",
+    "title": "宇陀市事業者物価高騰影響緩和対策支援金",
+    "overview": "原油価格及び原材料価格の高騰、為替変動等の影響を受ける市内中小企業者等に対し、事業継続支援を行うことで地域経済の安定化を図る。申請期間：令和9年2月26日まで募集期間～2027年2月26日",
+    "region": "prefecture",
+    "prefectures": [
+      "奈良県"
+    ],
+    "status": "upcoming",
+    "industries": [],
+    "purposes": [],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2027-02-26",
+    "endDate": "2027-02-26",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197830",
+    "slug": "jnet21-197830",
+    "title": "宇陀市原油価格・物価高騰対策支援金",
+    "overview": "原油価格・物価高騰といった社会情勢の中、国や奈良県が実施する補助金制度を活用し、新市場への進出・業種転換、生産性向上の取組み、業務の効率化やDX等を目的としたIT導入、販路拡大、事業の再編や統合、経済の活性化を目的とした起業などに取り組む宇陀市内の企業に対し、予算の範囲内において支援金を交付することにより、事業継続を後押しする。申請期間：令和9年2月26日まで募集期間～2027年2月26日",
+    "region": "prefecture",
+    "prefectures": [
+      "奈良県"
+    ],
+    "status": "upcoming",
+    "industries": [],
+    "purposes": [
+      "設備投資",
+      "販路拡大",
+      "創業",
+      "デジタル化"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2027-02-26",
+    "endDate": "2027-02-26",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197817",
+    "slug": "jnet21-197817",
+    "title": "新宮市商工業活性化資金利子補給金の申請について",
+    "overview": "新宮市では、商工業者の経営の安定と発展を図るため、特定の融資制度の利用にあたり支払った利子の一部を補助します。希望する方は、要件を参照のうえ、申請書を提出して下さい。【対象となる融資制度】1.日本政策金融公庫 小規模事業者経営改善資金（マル経）2.日本政策金融公庫 生活衛生改善貸付3.和歌山県一般融資制度 小企業応援資金（特小）提出期限：＜対象融資制度1＞令和9年1月14日（木）まで＜対象融資制度2、3＞令和9年1月15日（金）まで",
+    "region": "prefecture",
+    "prefectures": [
+      "和歌山県"
+    ],
+    "status": "upcoming",
+    "industries": [],
+    "purposes": [],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2027-01-14",
+    "endDate": "2027-01-15",
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197694",
+    "slug": "jnet21-197694",
+    "title": "令和9年度保健衛生施設等施設・設備整備費国庫補助金（マンモグラフィ検診精度向上事業）に係る整備計画書の提出について（第一次募集）（広島県）",
+    "overview": "令和9年度保健衛生施設等施設・設備整備費国庫補助金（マンモグラフィ検診精度向上事業）に係る整備計画書の提出について（第一次募集）提出期限：令和9年1月12日（火曜日）【必着】募集期間～2027年1月12日",
+    "region": "prefecture",
+    "prefectures": [
+      "広島県"
+    ],
+    "status": "upcoming",
+    "industries": [
+      "医療",
+      "福祉"
+    ],
+    "purposes": [
+      "設備投資"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2027-01-12",
+    "endDate": "2027-01-12",
+    "updatedAt": "2026-12-07T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197691",
+    "slug": "jnet21-197691",
+    "title": "令和8年度地域農業構造転換支援事業（被災農業者向け）（銚子市）",
+    "overview": "令和8年8月千葉豪雨以降の一連の災害で被害を受けた農業者が経営改善に必要な農業用機械・施設の導入にあたり、国の既存事業である地域農業構造転換支援事業を活用する場合に、千葉県が独自に補助率10分の1を上乗せすることとなりました。要望期限：令和8年12月11日（金曜日）※【注意】本事業の活用を要望される場合は、期限に関わらず事前に農産課までご相談ください。募集期間～2026年12月11日",
+    "region": "prefecture",
+    "prefectures": [
+      "千葉県"
+    ],
+    "status": "upcoming",
+    "industries": [
+      "農業",
+      "林業"
+    ],
+    "purposes": [
+      "設備投資"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2026-12-11",
+    "endDate": null,
+    "updatedAt": "2026-12-07T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197692",
+    "slug": "jnet21-197692",
+    "title": "新型コロナウイルス感染症緊急対策特別資金 利子補給について（由布市）",
+    "overview": "由布市では、新型コロナウイルス感染症により影響を受けた市内中小企業が、大分県の融資制度「新型コロナウイルス感染症緊急対策特別資金」の借り入れをした場合に、支払利子を補給します。申請期限：令和9年1月18日（月）まで（1月から12月までに支払った利子分を翌年の1月下旬までに申請）募集期間～2027年1月18日",
+    "region": "prefecture",
+    "prefectures": [
+      "大分県"
+    ],
+    "status": "open",
+    "industries": [],
+    "purposes": [],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": null,
+    "endDate": "2027-01-18",
+    "updatedAt": "2026-12-07T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197744",
+    "slug": "jnet21-197744",
+    "title": "令和8年度事業用設備等脱炭素化促進事業補助金（八千代市）",
+    "overview": "八千代市では、エネルギー価格の高騰の影響を受ける事業者の経済的負担の軽減を目的に、「国の物価高騰対応重点支援地方創生臨時交付金」を活用し、省エネルギー設備を導入する事業者へその費用の一部を補助します。申請期限：令和9年1月29日（金曜日）午後5時※交付申請は、工事着工（電気自動車の場合は納車）の14日前（土日祝日はその前日）までに提出する必要があります。募集期間2026年4月15日～2027年1月29日",
+    "region": "prefecture",
+    "prefectures": [
+      "千葉県"
+    ],
+    "status": "open",
+    "industries": [],
+    "purposes": [
+      "設備投資",
+      "省エネ"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": null,
+    "endDate": "2027-01-29",
+    "updatedAt": "2026-12-07T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197745",
+    "slug": "jnet21-197745",
+    "title": "【12/4追記】畜産敷料に対する補助を行います。（都農町）",
+    "overview": "物価高騰の影響を受ける町内畜産経営の支援として、全畜種（養鶏、養豚、肉用牛肥育、肉用牛繫殖）を対象に畜産敷料緊急支援事業補助金を実施します。受付期間：令和9年1月12日（火）から2月5日（金）※新館1階小会議室にて受付を行います。必ず印鑑（認印可）をご持参ください。募集期間2027年1月12日～2027年2月5日",
+    "region": "prefecture",
+    "prefectures": [
+      "宮崎県"
+    ],
+    "status": "upcoming",
+    "industries": [
+      "農業",
+      "林業"
+    ],
+    "purposes": [],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2027-01-12",
+    "endDate": "2027-02-05",
+    "updatedAt": "2026-12-07T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197756",
+    "slug": "jnet21-197756",
+    "title": "防府市販路開拓支援補助金の募集について",
+    "overview": "展示会・商談会等に出展する市内中小企業者等に対し、必要な経費の一部を補助します。申請方法ほか詳細情報は、「詳細情報を見る」からご確認ください。",
+    "region": "prefecture",
+    "prefectures": [
+      "山口県"
+    ],
+    "status": "unknown",
+    "industries": [],
+    "purposes": [
+      "販路拡大"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": null,
+    "endDate": null,
+    "updatedAt": "2026-12-07T00:00:00.000Z"
+  },
+  {
     "id": "jnet21-197785",
     "slug": "jnet21-197785",
     "title": "令和6年能登半島地震等 チャレンジ支援補助金（石川県）",
@@ -175283,27 +176953,6 @@
     "updatedAt": "2026-12-07T00:00:00.000Z"
   },
   {
-    "id": "jnet21-197756",
-    "slug": "jnet21-197756",
-    "title": "防府市販路開拓支援補助金の募集について",
-    "overview": "展示会・商談会等に出展する市内中小企業者等に対し、必要な経費の一部を補助します。申請方法ほか詳細情報は、「詳細情報を見る」からご確認ください。",
-    "region": "prefecture",
-    "prefectures": [
-      "山口県"
-    ],
-    "status": "unknown",
-    "industries": [],
-    "purposes": [
-      "販路拡大"
-    ],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": null,
-    "endDate": null,
-    "updatedAt": "2026-12-07T00:00:00.000Z"
-  },
-  {
     "id": "jnet21-197747",
     "slug": "jnet21-197747",
     "title": "令和9年度鳥獣被害防止総合対策事業（整備事業）の事前要望調査（天草市）",
@@ -175326,159 +176975,25 @@
     "updatedAt": "2026-12-07T00:00:00.000Z"
   },
   {
-    "id": "jnet21-197745",
-    "slug": "jnet21-197745",
-    "title": "【12/4追記】畜産敷料に対する補助を行います。（都農町）",
-    "overview": "物価高騰の影響を受ける町内畜産経営の支援として、全畜種（養鶏、養豚、肉用牛肥育、肉用牛繫殖）を対象に畜産敷料緊急支援事業補助金を実施します。受付期間：令和9年1月12日（火）から2月5日（金）※新館1階小会議室にて受付を行います。必ず印鑑（認印可）をご持参ください。募集期間2027年1月12日～2027年2月5日",
+    "id": "jnet21-197665",
+    "slug": "jnet21-197665",
+    "title": "高野町社会福祉施設等物価高騰対策臨時支援事業",
+    "overview": "高野町では、国から交付される「物価高騰対応重点支援地方創生臨時交付金」を活用し、物価高騰の影響を受けている町内に所在する社会福祉施設等に対し、安全・安心で質の高い福祉サービス等の支援するため補助金を交付します。申請受付期間：令和8年12月28日まで募集期間～2026年12月28日",
     "region": "prefecture",
     "prefectures": [
-      "宮崎県"
-    ],
-    "status": "upcoming",
-    "industries": [
-      "農業",
-      "林業"
-    ],
-    "purposes": [],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": "2027-01-12",
-    "endDate": "2027-02-05",
-    "updatedAt": "2026-12-07T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-197744",
-    "slug": "jnet21-197744",
-    "title": "令和8年度事業用設備等脱炭素化促進事業補助金（八千代市）",
-    "overview": "八千代市では、エネルギー価格の高騰の影響を受ける事業者の経済的負担の軽減を目的に、「国の物価高騰対応重点支援地方創生臨時交付金」を活用し、省エネルギー設備を導入する事業者へその費用の一部を補助します。申請期限：令和9年1月29日（金曜日）午後5時※交付申請は、工事着工（電気自動車の場合は納車）の14日前（土日祝日はその前日）までに提出する必要があります。募集期間2026年4月15日～2027年1月29日",
-    "region": "prefecture",
-    "prefectures": [
-      "千葉県"
-    ],
-    "status": "open",
-    "industries": [],
-    "purposes": [
-      "設備投資",
-      "省エネ"
-    ],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": null,
-    "endDate": "2027-01-29",
-    "updatedAt": "2026-12-07T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-197696",
-    "slug": "jnet21-197696",
-    "title": "【12月9日まで】（国事業）環境保全型農業直接支払交付金の令和9年度事業要望調査の実施について（つくば市）",
-    "overview": "令和9年度からの新たな環境保全型農業直接支払交付金の内容が農林水産省から公表されたことを受け、要望調査を実施します。提出期限：2026年12月9日（水曜日）募集期間～2026年12月9日",
-    "region": "prefecture",
-    "prefectures": [
-      "茨城県"
-    ],
-    "status": "upcoming",
-    "industries": [
-      "農業",
-      "林業"
-    ],
-    "purposes": [
-      "省エネ"
-    ],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": "2026-12-09",
-    "endDate": "2026-12-09",
-    "updatedAt": "2026-12-07T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-197694",
-    "slug": "jnet21-197694",
-    "title": "令和9年度保健衛生施設等施設・設備整備費国庫補助金（マンモグラフィ検診精度向上事業）に係る整備計画書の提出について（第一次募集）（広島県）",
-    "overview": "令和9年度保健衛生施設等施設・設備整備費国庫補助金（マンモグラフィ検診精度向上事業）に係る整備計画書の提出について（第一次募集）提出期限：令和9年1月12日（火曜日）【必着】募集期間～2027年1月12日",
-    "region": "prefecture",
-    "prefectures": [
-      "広島県"
+      "和歌山県"
     ],
     "status": "upcoming",
     "industries": [
       "医療",
       "福祉"
     ],
-    "purposes": [
-      "設備投資"
-    ],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": "2027-01-12",
-    "endDate": "2027-01-12",
-    "updatedAt": "2026-12-07T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-197692",
-    "slug": "jnet21-197692",
-    "title": "新型コロナウイルス感染症緊急対策特別資金 利子補給について（由布市）",
-    "overview": "由布市では、新型コロナウイルス感染症により影響を受けた市内中小企業が、大分県の融資制度「新型コロナウイルス感染症緊急対策特別資金」の借り入れをした場合に、支払利子を補給します。申請期限：令和9年1月18日（月）まで（1月から12月までに支払った利子分を翌年の1月下旬までに申請）募集期間～2027年1月18日",
-    "region": "prefecture",
-    "prefectures": [
-      "大分県"
-    ],
-    "status": "open",
-    "industries": [],
     "purposes": [],
     "upperLimit": null,
     "isForSME": true,
     "source": "jnet21",
-    "startDate": null,
-    "endDate": "2027-01-18",
-    "updatedAt": "2026-12-07T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-197691",
-    "slug": "jnet21-197691",
-    "title": "令和8年度地域農業構造転換支援事業（被災農業者向け）（銚子市）",
-    "overview": "令和8年8月千葉豪雨以降の一連の災害で被害を受けた農業者が経営改善に必要な農業用機械・施設の導入にあたり、国の既存事業である地域農業構造転換支援事業を活用する場合に、千葉県が独自に補助率10分の1を上乗せすることとなりました。要望期限：令和8年12月11日（金曜日）※【注意】本事業の活用を要望される場合は、期限に関わらず事前に農産課までご相談ください。募集期間～2026年12月11日",
-    "region": "prefecture",
-    "prefectures": [
-      "千葉県"
-    ],
-    "status": "upcoming",
-    "industries": [
-      "農業",
-      "林業"
-    ],
-    "purposes": [
-      "設備投資"
-    ],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": "2026-12-11",
-    "endDate": null,
-    "updatedAt": "2026-12-07T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-197490",
-    "slug": "jnet21-197490",
-    "title": "滝沢市エネルギー高騰対策事業継続支援金の給付について",
-    "overview": "エネルギー価格の高騰の影響を受けている中小企業の事業継続のため、支援金を給付しておりましたが、要件を緩和して再度申請を受け付けます。申請期限：令和9年1月29日（金）まで（当日消印有効）申請方法ほか詳細情報は、「詳細情報を見る」からご確認ください。募集期間～2027年1月29日",
-    "region": "prefecture",
-    "prefectures": [
-      "岩手県"
-    ],
-    "status": "open",
-    "industries": [],
-    "purposes": [
-      "省エネ"
-    ],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": null,
-    "endDate": "2027-01-29",
+    "startDate": "2026-12-28",
+    "endDate": "2026-12-28",
     "updatedAt": "2026-12-04T00:00:00.000Z"
   },
   {
@@ -175590,6 +177105,27 @@
     "source": "jnet21",
     "startDate": "2026-12-22",
     "endDate": "2026-12-22",
+    "updatedAt": "2026-12-04T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197490",
+    "slug": "jnet21-197490",
+    "title": "滝沢市エネルギー高騰対策事業継続支援金の給付について",
+    "overview": "エネルギー価格の高騰の影響を受けている中小企業の事業継続のため、支援金を給付しておりましたが、要件を緩和して再度申請を受け付けます。申請期限：令和9年1月29日（金）まで（当日消印有効）申請方法ほか詳細情報は、「詳細情報を見る」からご確認ください。募集期間～2027年1月29日",
+    "region": "prefecture",
+    "prefectures": [
+      "岩手県"
+    ],
+    "status": "open",
+    "industries": [],
+    "purposes": [
+      "省エネ"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": null,
+    "endDate": "2027-01-29",
     "updatedAt": "2026-12-04T00:00:00.000Z"
   },
   {
@@ -175880,60 +177416,23 @@
     "updatedAt": "2026-12-04T00:00:00.000Z"
   },
   {
-    "id": "jnet21-197658",
-    "slug": "jnet21-197658",
-    "title": "小規模事業者経営改善資金等利子補給金について（上富田町）",
-    "overview": "町内小企業の育成を図るため、日本政策金融公庫のマル経融資（小規模事業者経営改善資金）又は生活衛生改善貸付（生活衛生関係営業経営改善資金特別貸付）の制度融資を受けた小規模事業者の方に対し、その利子の一部を補助します。",
-    "region": "prefecture",
-    "prefectures": [
-      "和歌山県"
-    ],
-    "status": "unknown",
-    "industries": [],
-    "purposes": [],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": null,
-    "endDate": null,
-    "updatedAt": "2026-12-04T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-197637",
-    "slug": "jnet21-197637",
-    "title": "鹿島市脱炭素に向けた重点対策加速化事業補助金について",
-    "overview": "市民の皆さんが取り組まれる地域の脱炭素化と再生可能エネルギー等の導入に補助金を交付することで取り組みを促進し、2030年度温室効果ガス排出削減目標の達成および2050年カーボンニュートラルの実現を目的としています。申請受付期間：令和8年12月28日（月曜日）まで【事業者向け】募集期間2026年6月1日～2026年12月28日",
+    "id": "jnet21-197632",
+    "slug": "jnet21-197632",
+    "title": "佐賀県訪問看護ステーション規模拡大支援事業費補助金について",
+    "overview": "本補助金は、高齢者が可能な限り住み慣れた地域で自分らしい暮らしを続けることができる「地域包括ケアシステム」の構築を促進するため、佐賀県内における訪問看護ステーションの設置者が、訪問看護ステーションの規模拡大のための人員体制等の整備に取り組む際の経費に対して、予算の範囲内において、支援を行うものです。",
     "region": "prefecture",
     "prefectures": [
       "佐賀県"
     ],
-    "status": "upcoming",
-    "industries": [],
+    "status": "unknown",
+    "industries": [
+      "医療",
+      "福祉"
+    ],
     "purposes": [
       "設備投資",
-      "省エネ"
-    ],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": "2026-12-28",
-    "endDate": "2026-12-28",
-    "updatedAt": "2026-12-04T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-197638",
-    "slug": "jnet21-197638",
-    "title": "男性の育児休業取得を支援する事業所に奨励金を交付します！＜専用サイトを開設しました＞（佐賀県）",
-    "overview": "佐賀県では、男性の育児休業取得を支援する事業所に「SAGAPAPA育休アシスト奨励金」を交付します。奨励金は、男性があたりまえに育児休業を取得する職場づくりにご活用いただけます。申請期間：育児休業後に復職した日から復職した日が属する年度の3月31日",
-    "region": "prefecture",
-    "prefectures": [
-      "佐賀県"
-    ],
-    "status": "unknown",
-    "industries": [],
-    "purposes": [
       "人材育成",
-      "省エネ"
+      "デジタル化"
     ],
     "upperLimit": null,
     "isForSME": true,
@@ -175943,81 +177442,44 @@
     "updatedAt": "2026-12-04T00:00:00.000Z"
   },
   {
-    "id": "jnet21-197641",
-    "slug": "jnet21-197641",
-    "title": "設備資金借入利子補給（大町町）",
-    "overview": "中小企業の振興を図るため、町内の商工業者のうち、設備の近代化、経営の合理化を図るために国、県及び町の各種制度資金の中設備資金の貸付を受けた人に対し、利子補給を行うものです。",
-    "region": "prefecture",
-    "prefectures": [
-      "佐賀県"
-    ],
-    "status": "unknown",
-    "industries": [],
-    "purposes": [
-      "設備投資"
-    ],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": null,
-    "endDate": null,
-    "updatedAt": "2026-12-04T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-197643",
-    "slug": "jnet21-197643",
-    "title": "神埼市空き店舗等活用支援事業補助金の公募を開始します。",
-    "overview": "神埼市では、市内の空き店舗等に出店する方を対象に、改装費等の一部を支援します。募集期間：令和8年12月25日まで募集期間2026年4月1日～2026年12月25日",
-    "region": "prefecture",
-    "prefectures": [
-      "佐賀県"
-    ],
-    "status": "upcoming",
-    "industries": [],
-    "purposes": [
-      "創業"
-    ],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": "2026-12-25",
-    "endDate": "2026-12-25",
-    "updatedAt": "2026-12-04T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-197645",
-    "slug": "jnet21-197645",
-    "title": "≪募集開始≫嬉野市省エネルギー診断補助金について",
-    "overview": "嬉野市では、エネルギー使⽤の合理化を図るため、市内の中⼩企業者が事業所の省エネルギー診断を実施する際に、予算の範囲内で補助⾦を交付します。省エネルギー診断は、⼀般財団法⼈省エネルギーセンター等が実施しており、エネルギー使⽤量や設備の状況等に基づき、専⾨家が運⽤状況等を確認し、診断結果が報告書として事業者に提出されます。この報告書では、投資を伴う設備更新や再⽣可能エネルギー設備等の導⼊の提案だけでなく、投資を伴わない運⽤改善などの提案もありますので、即効性のある省エネ化やコスト削減が期待できます。",
-    "region": "prefecture",
-    "prefectures": [
-      "佐賀県"
-    ],
-    "status": "unknown",
-    "industries": [],
-    "purposes": [
-      "設備投資",
-      "省エネ"
-    ],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": null,
-    "endDate": null,
-    "updatedAt": "2026-12-04T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-197648",
-    "slug": "jnet21-197648",
-    "title": "海南市中小企業設備投資促進事業補助金の募集",
-    "overview": "生産性の向上と経営基盤の安定を図り、地域経済の活性化につなげることを目的に、市内で製造業を営む事業者が、新たな設備（機械及び装置、金型）を取得する際、その経費の一部を補助します。提出期限：令和8年12月28日（月曜日）募集期間2026年4月1日～2026年12月28日",
+    "id": "jnet21-197672",
+    "slug": "jnet21-197672",
+    "title": "農産物等インターネット販売促進事業の実施者を募集します（橋本市）",
+    "overview": "農産物等インターネット販売促進事業は、市内農業者が自ら生産した農産物・加工品を市が指定するオンラインショッピングモールを活用して販売した場合の販売手数料を補助する事業です。近年、インターネットを活用した農産物の販売いわゆる「Eコマース（EC/electronic commerce）」による販売実績が急増しています。インターネット販売を実施することで全国にリピーターとなるお客さまをつくる販路拡大を応援します。市では農産物等インターネット販売促進事業を実施される事業者を募集しています。お気軽にお問い合わせください。申請期限：令和9年3月1日（月）募集期間～2027年3月1日",
     "region": "prefecture",
     "prefectures": [
       "和歌山県"
     ],
     "status": "upcoming",
     "industries": [
-      "製造業"
+      "農業",
+      "林業"
+    ],
+    "purposes": [
+      "設備投資",
+      "販路拡大",
+      "デジタル化"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2027-03-01",
+    "endDate": "2027-03-01",
+    "updatedAt": "2026-12-04T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197670",
+    "slug": "jnet21-197670",
+    "title": "白浜町宿泊税対応システム改修等事業補助金のご案内",
+    "overview": "宿泊税の導入に伴い、宿泊事業者の皆さまの事務負担を軽減するために、既存システムの改修等に要する経費の一部を補助します。申請期間：令和9年1月26日（火）まで募集期間～2027年1月26日",
+    "region": "prefecture",
+    "prefectures": [
+      "和歌山県"
+    ],
+    "status": "upcoming",
+    "industries": [
+      "宿泊業",
+      "飲食サービス業"
     ],
     "purposes": [
       "設備投資",
@@ -176026,34 +177488,15 @@
     "upperLimit": null,
     "isForSME": true,
     "source": "jnet21",
-    "startDate": "2026-12-28",
-    "endDate": "2026-12-28",
+    "startDate": "2027-01-26",
+    "endDate": "2027-01-26",
     "updatedAt": "2026-12-04T00:00:00.000Z"
   },
   {
-    "id": "jnet21-197651",
-    "slug": "jnet21-197651",
-    "title": "和歌山県特別高圧受電事業者支援について",
-    "overview": "特別高圧電力を受電する県内に事業所を有する中小企業者を支援するため、国の物価高騰対応重点支援地方創生臨時交付金を活用し、予算の範囲内で支援金を交付します。申請受付期間：2026年11月16日（月）から2027年1月15日（金）募集期間2026年11月16日～2027年1月15日",
-    "region": "prefecture",
-    "prefectures": [
-      "和歌山県"
-    ],
-    "status": "open",
-    "industries": [],
-    "purposes": [],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": "2026-11-16",
-    "endDate": "2027-01-15",
-    "updatedAt": "2026-12-04T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-197654",
-    "slug": "jnet21-197654",
-    "title": "6次産業化に向けた取組みを支援します！（紀の川市）",
-    "overview": "本市における6次産業化を推進することにより、産業力の向上および地域活性化を図るため、農業者、地元農産物の加工・販売者等が実施する6次産業化に係る事業に要する経費に対し、予算の範囲内で補助金を交付します。申請期間：随時",
+    "id": "jnet21-197663",
+    "slug": "jnet21-197663",
+    "title": "ワーク・ライフ・バランスの実現に取り組む事業所を応援します！（紀の川市ワークライフバランス推進奨励金交付の募集）",
+    "overview": "紀の川市では、仕事と子育ての両立支援と男女が働きやすい職場環境づくりを推進するため、次世代育成支援対策推進法に基づく一般事業主行動計画を新たに策定した事業主に対し、助成金を交付します。101人以上の労働者を雇用する事業主に対し、労働者のワーク・ライフ・バランス実現に関する行動計画の策定を義務付けており、100人以下の企業は任意の策定となっていますが、紀の川市では、労働者100人以下の事業所での行動計画策定を促進し、ワーク・ライフ・バランスの実現に取り組む第一歩となるよう支援するものです。労働者が安心して子育てができ、男女ともに働きやすい職場環境づくりの第一歩として行動計画をつくることから始めてみませんか。",
     "region": "prefecture",
     "prefectures": [
       "和歌山県"
@@ -176061,8 +177504,8 @@
     "status": "unknown",
     "industries": [],
     "purposes": [
-      "販路拡大",
-      "研究開発"
+      "人材育成",
+      "省エネ"
     ],
     "upperLimit": null,
     "isForSME": true,
@@ -176072,10 +177515,10 @@
     "updatedAt": "2026-12-04T00:00:00.000Z"
   },
   {
-    "id": "jnet21-197656",
-    "slug": "jnet21-197656",
-    "title": "田辺市創業及び事業規模拡大支援事業費補助金及び雇用奨励金",
-    "overview": "【初期投資補助金】中心市街地区域内で創業又は新たな事業所を開設する中小企業者に対して、創業又は新たな事業所開設に必要となる初期投資費用を補助します。【雇用奨励金】新規市内雇用者1名につき10万円の奨励金を支給します。",
+    "id": "jnet21-197660",
+    "slug": "jnet21-197660",
+    "title": "新宮市ビジネスチャンス支援補助金",
+    "overview": "市内の中小企業者等の販路拡大及び需要開拓を促進し、産業の振興及び経済の活性化を図るため、展示会等への出展に係る経費の一部を補助します。申請期間：通年",
     "region": "prefecture",
     "prefectures": [
       "和歌山県"
@@ -176083,8 +177526,7 @@
     "status": "unknown",
     "industries": [],
     "purposes": [
-      "人材育成",
-      "創業"
+      "販路拡大"
     ],
     "upperLimit": null,
     "isForSME": true,
@@ -176116,168 +177558,89 @@
     "updatedAt": "2026-12-04T00:00:00.000Z"
   },
   {
-    "id": "jnet21-197631",
-    "slug": "jnet21-197631",
-    "title": "ドローン技能認定取得補助・大型特殊免許等取得補助について（神埼市）",
-    "overview": "【農業用ドローン技能認定取得補助金】本市では、次世代農業の担い手育成支援、担い手の農業経営の後押しを目指し、農業用ドローンの技能認定取得に係る費用に対して経費の一部を補助いたします。【農業者大型特殊免許等取得補助金】本市では安全で効率的な機械化の推進と、地域農業の維持発展を目指し、大型特殊免許等農業機械の免許取得に対して、農業大学校以外で受講する方を対象に経費の一部を補助いたします。申請期限：令和9年3月31日申請方法ほか詳細情報は、「詳細情報を見る」からご確認ください。募集期間～2027年3月31日",
-    "region": "prefecture",
-    "prefectures": [
-      "佐賀県"
-    ],
-    "status": "open",
-    "industries": [
-      "農業",
-      "林業"
-    ],
-    "purposes": [
-      "設備投資",
-      "人材育成",
-      "デジタル化"
-    ],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": null,
-    "endDate": "2027-03-31",
-    "updatedAt": "2026-12-04T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-197660",
-    "slug": "jnet21-197660",
-    "title": "新宮市ビジネスチャンス支援補助金",
-    "overview": "市内の中小企業者等の販路拡大及び需要開拓を促進し、産業の振興及び経済の活性化を図るため、展示会等への出展に係る経費の一部を補助します。申請期間：通年",
+    "id": "jnet21-197658",
+    "slug": "jnet21-197658",
+    "title": "小規模事業者経営改善資金等利子補給金について（上富田町）",
+    "overview": "町内小企業の育成を図るため、日本政策金融公庫のマル経融資（小規模事業者経営改善資金）又は生活衛生改善貸付（生活衛生関係営業経営改善資金特別貸付）の制度融資を受けた小規模事業者の方に対し、その利子の一部を補助します。",
     "region": "prefecture",
     "prefectures": [
       "和歌山県"
     ],
     "status": "unknown",
     "industries": [],
-    "purposes": [
-      "販路拡大"
-    ],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": null,
-    "endDate": null,
-    "updatedAt": "2026-12-04T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-197663",
-    "slug": "jnet21-197663",
-    "title": "ワーク・ライフ・バランスの実現に取り組む事業所を応援します！（紀の川市ワークライフバランス推進奨励金交付の募集）",
-    "overview": "紀の川市では、仕事と子育ての両立支援と男女が働きやすい職場環境づくりを推進するため、次世代育成支援対策推進法に基づく一般事業主行動計画を新たに策定した事業主に対し、助成金を交付します。101人以上の労働者を雇用する事業主に対し、労働者のワーク・ライフ・バランス実現に関する行動計画の策定を義務付けており、100人以下の企業は任意の策定となっていますが、紀の川市では、労働者100人以下の事業所での行動計画策定を促進し、ワーク・ライフ・バランスの実現に取り組む第一歩となるよう支援するものです。労働者が安心して子育てができ、男女ともに働きやすい職場環境づくりの第一歩として行動計画をつくることから始めてみませんか。",
-    "region": "prefecture",
-    "prefectures": [
-      "和歌山県"
-    ],
-    "status": "unknown",
-    "industries": [],
-    "purposes": [
-      "人材育成",
-      "省エネ"
-    ],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": null,
-    "endDate": null,
-    "updatedAt": "2026-12-04T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-197665",
-    "slug": "jnet21-197665",
-    "title": "高野町社会福祉施設等物価高騰対策臨時支援事業",
-    "overview": "高野町では、国から交付される「物価高騰対応重点支援地方創生臨時交付金」を活用し、物価高騰の影響を受けている町内に所在する社会福祉施設等に対し、安全・安心で質の高い福祉サービス等の支援するため補助金を交付します。申請受付期間：令和8年12月28日まで募集期間～2026年12月28日",
-    "region": "prefecture",
-    "prefectures": [
-      "和歌山県"
-    ],
-    "status": "upcoming",
-    "industries": [
-      "医療",
-      "福祉"
-    ],
     "purposes": [],
     "upperLimit": null,
     "isForSME": true,
     "source": "jnet21",
-    "startDate": "2026-12-28",
-    "endDate": "2026-12-28",
+    "startDate": null,
+    "endDate": null,
     "updatedAt": "2026-12-04T00:00:00.000Z"
   },
   {
-    "id": "jnet21-197670",
-    "slug": "jnet21-197670",
-    "title": "白浜町宿泊税対応システム改修等事業補助金のご案内",
-    "overview": "宿泊税の導入に伴い、宿泊事業者の皆さまの事務負担を軽減するために、既存システムの改修等に要する経費の一部を補助します。申請期間：令和9年1月26日（火）まで募集期間～2027年1月26日",
+    "id": "jnet21-197656",
+    "slug": "jnet21-197656",
+    "title": "田辺市創業及び事業規模拡大支援事業費補助金及び雇用奨励金",
+    "overview": "【初期投資補助金】中心市街地区域内で創業又は新たな事業所を開設する中小企業者に対して、創業又は新たな事業所開設に必要となる初期投資費用を補助します。【雇用奨励金】新規市内雇用者1名につき10万円の奨励金を支給します。",
     "region": "prefecture",
     "prefectures": [
       "和歌山県"
     ],
-    "status": "upcoming",
-    "industries": [
-      "宿泊業",
-      "飲食サービス業"
-    ],
-    "purposes": [
-      "設備投資",
-      "デジタル化"
-    ],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": "2027-01-26",
-    "endDate": "2027-01-26",
-    "updatedAt": "2026-12-04T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-197672",
-    "slug": "jnet21-197672",
-    "title": "農産物等インターネット販売促進事業の実施者を募集します（橋本市）",
-    "overview": "農産物等インターネット販売促進事業は、市内農業者が自ら生産した農産物・加工品を市が指定するオンラインショッピングモールを活用して販売した場合の販売手数料を補助する事業です。近年、インターネットを活用した農産物の販売いわゆる「Eコマース（EC/electronic commerce）」による販売実績が急増しています。インターネット販売を実施することで全国にリピーターとなるお客さまをつくる販路拡大を応援します。市では農産物等インターネット販売促進事業を実施される事業者を募集しています。お気軽にお問い合わせください。申請期限：令和9年3月1日（月）募集期間～2027年3月1日",
-    "region": "prefecture",
-    "prefectures": [
-      "和歌山県"
-    ],
-    "status": "upcoming",
-    "industries": [
-      "農業",
-      "林業"
-    ],
-    "purposes": [
-      "設備投資",
-      "販路拡大",
-      "デジタル化"
-    ],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": "2027-03-01",
-    "endDate": "2027-03-01",
-    "updatedAt": "2026-12-04T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-197396",
-    "slug": "jnet21-197396",
-    "title": "商用車等の電動化促進事業（建設機械）（環境省）",
-    "overview": "本事業では、GX建設機械の普及初期の導入を支援することにより、産業競争力強化、経済成長と温室効果ガスの排出削減を共に実現することを目的とします。また、本事業の実施により補助対象の建設機械稼働時にCO2が無排出であり、現場等における二酸化炭素の排出量が確実に削減されることが重要です。公募受付期間：令和8年3月19日（木）～令和9年1月29日（金）募集期間2026年3月19日～2027年1月29日",
-    "region": "national",
-    "prefectures": [
-      "全国"
-    ],
-    "status": "open",
+    "status": "unknown",
     "industries": [],
     "purposes": [
-      "設備投資",
+      "人材育成",
+      "創業"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": null,
+    "endDate": null,
+    "updatedAt": "2026-12-04T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197654",
+    "slug": "jnet21-197654",
+    "title": "6次産業化に向けた取組みを支援します！（紀の川市）",
+    "overview": "本市における6次産業化を推進することにより、産業力の向上および地域活性化を図るため、農業者、地元農産物の加工・販売者等が実施する6次産業化に係る事業に要する経費に対し、予算の範囲内で補助金を交付します。申請期間：随時",
+    "region": "prefecture",
+    "prefectures": [
+      "和歌山県"
+    ],
+    "status": "unknown",
+    "industries": [],
+    "purposes": [
+      "販路拡大",
+      "研究開発"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": null,
+    "endDate": null,
+    "updatedAt": "2026-12-04T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197638",
+    "slug": "jnet21-197638",
+    "title": "男性の育児休業取得を支援する事業所に奨励金を交付します！＜専用サイトを開設しました＞（佐賀県）",
+    "overview": "佐賀県では、男性の育児休業取得を支援する事業所に「SAGAPAPA育休アシスト奨励金」を交付します。奨励金は、男性があたりまえに育児休業を取得する職場づくりにご活用いただけます。申請期間：育児休業後に復職した日から復職した日が属する年度の3月31日",
+    "region": "prefecture",
+    "prefectures": [
+      "佐賀県"
+    ],
+    "status": "unknown",
+    "industries": [],
+    "purposes": [
+      "人材育成",
       "省エネ"
     ],
     "upperLimit": null,
     "isForSME": true,
     "source": "jnet21",
-    "startDate": "2026-03-19",
-    "endDate": "2027-01-29",
-    "updatedAt": "2026-12-03T00:00:00.000Z"
+    "startDate": null,
+    "endDate": null,
+    "updatedAt": "2026-12-04T00:00:00.000Z"
   },
   {
     "id": "jnet21-197388",
@@ -176322,6 +177685,28 @@
     "source": "jnet21",
     "startDate": "2026-12-01",
     "endDate": "2027-05-31",
+    "updatedAt": "2026-12-03T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197396",
+    "slug": "jnet21-197396",
+    "title": "商用車等の電動化促進事業（建設機械）（環境省）",
+    "overview": "本事業では、GX建設機械の普及初期の導入を支援することにより、産業競争力強化、経済成長と温室効果ガスの排出削減を共に実現することを目的とします。また、本事業の実施により補助対象の建設機械稼働時にCO2が無排出であり、現場等における二酸化炭素の排出量が確実に削減されることが重要です。公募受付期間：令和8年3月19日（木）～令和9年1月29日（金）募集期間2026年3月19日～2027年1月29日",
+    "region": "national",
+    "prefectures": [
+      "全国"
+    ],
+    "status": "open",
+    "industries": [],
+    "purposes": [
+      "設備投資",
+      "省エネ"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2026-03-19",
+    "endDate": "2027-01-29",
     "updatedAt": "2026-12-03T00:00:00.000Z"
   },
   {
@@ -176393,24 +177778,50 @@
     "updatedAt": "2026-12-03T00:00:00.000Z"
   },
   {
-    "id": "jnet21-197566",
-    "slug": "jnet21-197566",
-    "title": "省エネ診断支援補助事業（那須塩原市）",
-    "overview": "市内事業所の脱炭素化及びエネルギー費用の負担を軽減するため、国の「物価高騰対応重点支援地方創生臨時交付金」を活用し、省エネ診断を受診する費用の一部を補助します。申請受付期間：令和9年3月1日まで募集期間2026年9月14日～2027年3月1日",
+    "id": "jnet21-197442",
+    "slug": "jnet21-197442",
+    "title": "小布施町障がい福祉サービス事業所等整備事業費補助金に係る応募者を公募します",
+    "overview": "町では、障がいのある人及び生きづらさを抱える人にとって、「気軽に立ち寄れて、人とつながることができる場所」であり、自分のペースで通うことができる居場所となる、地域活動支援センターの整備を目的として、小布施町障がい福祉サービス事業所等整備事業費補助金に係る応募者を公募します。また、この補助金は、就労継続支援や自立訓練などの障がい福祉サービスを併せて整備する場合も対象とし、「まず居場所でつながる」ことから「就労など次のステップへ進む」ところまでを、同じ拠点で切れ目なく支援できる体制を目指します。（応募書類）提出期限：令和8年12月1日（火）から令和9年5月31日（月）（消印有効）募集期間2026年12月1日～2027年5月31日",
     "region": "prefecture",
     "prefectures": [
-      "栃木県"
+      "長野県"
     ],
-    "status": "upcoming",
-    "industries": [],
+    "status": "open",
+    "industries": [
+      "医療",
+      "福祉"
+    ],
     "purposes": [
-      "省エネ"
+      "設備投資",
+      "人材育成"
     ],
     "upperLimit": null,
     "isForSME": true,
     "source": "jnet21",
-    "startDate": "2027-03-01",
-    "endDate": "2027-03-01",
+    "startDate": "2026-12-01",
+    "endDate": "2027-05-31",
+    "updatedAt": "2026-12-03T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197547",
+    "slug": "jnet21-197547",
+    "title": "稲作経営支援事業費補助金（大仙市）",
+    "overview": "令和8年産米の生産に取り組んだ農家の皆さまを対象に、米価の先行き不透明な状況や農業資材の価格高騰による経営への影響を緩和するため、補助金を交付します。申請期間：令和8年12月1日（火曜日）～令和9年2月28日（日曜日）募集期間2026年12月1日～2027年2月28日",
+    "region": "prefecture",
+    "prefectures": [
+      "秋田県"
+    ],
+    "status": "open",
+    "industries": [
+      "農業",
+      "林業"
+    ],
+    "purposes": [],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2026-12-01",
+    "endDate": "2027-02-28",
     "updatedAt": "2026-12-03T00:00:00.000Z"
   },
   {
@@ -176438,188 +177849,65 @@
     "updatedAt": "2026-12-03T00:00:00.000Z"
   },
   {
-    "id": "jnet21-197547",
-    "slug": "jnet21-197547",
-    "title": "稲作経営支援事業費補助金（大仙市）",
-    "overview": "令和8年産米の生産に取り組んだ農家の皆さまを対象に、米価の先行き不透明な状況や農業資材の価格高騰による経営への影響を緩和するため、補助金を交付します。申請期間：令和8年12月1日（火曜日）～令和9年2月28日（日曜日）募集期間2026年12月1日～2027年2月28日",
+    "id": "jnet21-197566",
+    "slug": "jnet21-197566",
+    "title": "省エネ診断支援補助事業（那須塩原市）",
+    "overview": "市内事業所の脱炭素化及びエネルギー費用の負担を軽減するため、国の「物価高騰対応重点支援地方創生臨時交付金」を活用し、省エネ診断を受診する費用の一部を補助します。申請受付期間：令和9年3月1日まで募集期間2026年9月14日～2027年3月1日",
     "region": "prefecture",
     "prefectures": [
-      "秋田県"
-    ],
-    "status": "open",
-    "industries": [
-      "農業",
-      "林業"
-    ],
-    "purposes": [],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": "2026-12-01",
-    "endDate": "2027-02-28",
-    "updatedAt": "2026-12-03T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-197442",
-    "slug": "jnet21-197442",
-    "title": "小布施町障がい福祉サービス事業所等整備事業費補助金に係る応募者を公募します",
-    "overview": "町では、障がいのある人及び生きづらさを抱える人にとって、「気軽に立ち寄れて、人とつながることができる場所」であり、自分のペースで通うことができる居場所となる、地域活動支援センターの整備を目的として、小布施町障がい福祉サービス事業所等整備事業費補助金に係る応募者を公募します。また、この補助金は、就労継続支援や自立訓練などの障がい福祉サービスを併せて整備する場合も対象とし、「まず居場所でつながる」ことから「就労など次のステップへ進む」ところまでを、同じ拠点で切れ目なく支援できる体制を目指します。（応募書類）提出期限：令和8年12月1日（火）から令和9年5月31日（月）（消印有効）募集期間2026年12月1日～2027年5月31日",
-    "region": "prefecture",
-    "prefectures": [
-      "長野県"
-    ],
-    "status": "open",
-    "industries": [
-      "医療",
-      "福祉"
-    ],
-    "purposes": [
-      "設備投資",
-      "人材育成"
-    ],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": "2026-12-01",
-    "endDate": "2027-05-31",
-    "updatedAt": "2026-12-03T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-197411",
-    "slug": "jnet21-197411",
-    "title": "神戸市知的財産出願支援補助金 公募開始！（公益財団法人こうべ産業・就労支援財団）",
-    "overview": "市内企業を対象に、知的財産権を活用した事業化を支援することを目的として、特許権の取得に要する費用の一部を補助します。公募期間：2026年12月1日（火曜）～2026年12月28日（月曜）募集期間2026年12月1日～2026年12月28日",
-    "region": "prefecture",
-    "prefectures": [
-      "兵庫県"
-    ],
-    "status": "open",
-    "industries": [],
-    "purposes": [],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": "2026-12-01",
-    "endDate": "2026-12-28",
-    "updatedAt": "2026-12-02T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-197409",
-    "slug": "jnet21-197409",
-    "title": "令和8年度ユニバーサルツーリズム推進機器導入等補助事業の申請受付期間を延長します（長野県）",
-    "overview": "長野県の山岳高原観光地を、誰もが安心して楽しむためのユニバーサルツーリズム推進機器導入等補助事業について、より多くの方にご活用いただけるよう、申請受付期間を延長します。申請受付期間：令和8年12月28日17時まで募集期間～2026年12月28日",
-    "region": "prefecture",
-    "prefectures": [
-      "長野県"
-    ],
-    "status": "unknown",
-    "industries": [],
-    "purposes": [
-      "設備投資",
-      "省エネ"
-    ],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": null,
-    "endDate": null,
-    "updatedAt": "2026-12-02T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-197370",
-    "slug": "jnet21-197370",
-    "title": "申込締切間近 物価高騰対策支援金 申込締切【12月15日（火）】（見附市）",
-    "overview": "エネルギー価格等物価高騰の影響を受けている見附市内の中小事業者のうち、指定する業種で、対象要件を満たした事業者に対し、従業員数に応じて支援金を交付します。申請期限：令和8年12月15日火曜日募集期間2026年7月15日～2026年12月15日",
-    "region": "prefecture",
-    "prefectures": [
-      "新潟県"
+      "栃木県"
     ],
     "status": "upcoming",
-    "industries": [
-      "製造業 建設業 卸売業",
-      "小売業 運輸業",
-      "郵便業"
-    ],
+    "industries": [],
     "purposes": [
       "省エネ"
     ],
     "upperLimit": null,
     "isForSME": true,
     "source": "jnet21",
-    "startDate": "2026-12-15",
-    "endDate": "2026-12-15",
-    "updatedAt": "2026-12-02T00:00:00.000Z"
+    "startDate": "2027-03-01",
+    "endDate": "2027-03-01",
+    "updatedAt": "2026-12-03T00:00:00.000Z"
   },
   {
-    "id": "jnet21-197369",
-    "slug": "jnet21-197369",
-    "title": "徳島県臨床研修等一時支援金の募集について（令和9年度に研修等を開始する方）",
-    "overview": "本県では、令和6年度から若手医師の確保・養成を図ることを目的として、県内の医療機関で臨床研修又は専門研修を行う医師で要件を満たす者に対する「一時支援金制度」を実施しております。申請受付期間：令和8年11月30日（月）から令和9年2月26日（金）まで募集期間2026年11月30日～2027年2月26日",
-    "region": "prefecture",
+    "id": "jnet21-197362",
+    "slug": "jnet21-197362",
+    "title": "八王子市介護サービス事業所等物価高騰対策支援金（令和8年7月から令和9年3月分まで）交付事業について",
+    "overview": "物価高騰等の影響を受けた市内に所在する介護サービス事業所等の負担軽減を図り、安定的で持続可能な事業運営が行えるようにするため、国の「物価高騰対応重点支援地方創生臨時交付金」を活用し、八王子市介護サービス事業所等物価高騰対策支援金交付事業を実施します。申請受付期間：令和8年12月1日（火）から令和9年1月8日（金）まで【必着】募集期間2026年12月1日～2027年1月8日",
+    "region": "tokyo",
     "prefectures": [
-      "徳島県"
+      "東京都"
     ],
     "status": "open",
     "industries": [
       "医療",
       "福祉"
     ],
-    "purposes": [
-      "人材育成"
-    ],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": "2026-11-30",
-    "endDate": "2027-02-26",
-    "updatedAt": "2026-12-02T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-197367",
-    "slug": "jnet21-197367",
-    "title": "要望調査について（令和9年度倉敷市耕作放棄地対策事業費補助金）",
-    "overview": "限られた予算を最大限に有効活用するため、令和9年度事業の倉敷市耕作放棄地対策補助金に関する要望調査を実施します。要望調査期間：令和8年12月14日（月曜日）から令和9年2月26日（金曜日）まで募集期間2026年12月14日～2027年2月26日",
-    "region": "prefecture",
-    "prefectures": [
-      "岡山県"
-    ],
-    "status": "upcoming",
-    "industries": [
-      "農業",
-      "林業"
-    ],
     "purposes": [],
     "upperLimit": null,
     "isForSME": true,
     "source": "jnet21",
-    "startDate": "2026-12-14",
-    "endDate": "2027-02-26",
+    "startDate": "2026-12-01",
+    "endDate": "2027-01-08",
     "updatedAt": "2026-12-02T00:00:00.000Z"
   },
   {
-    "id": "jnet21-197366",
-    "slug": "jnet21-197366",
-    "title": "農業所得向上支援事業（大村市）",
-    "overview": "農作物の品種改良もしくは品質の向上、または新規品目の導入を図るための調査研究に要する経費の一部を助成します。募集期間：令和8年12月1日（火曜日）～12月25日（金曜日）募集期間2026年12月1日～2026年12月25日",
+    "id": "jnet21-197363",
+    "slug": "jnet21-197363",
+    "title": "【事業者向け】清水町物価高騰事業者支援給付金（第2弾）",
+    "overview": "物価高騰の影響を受けた事業者を支援するため、光熱費、燃料費または原価率のいずれかが”一定以上”増加している事業者に対し、給付金を交付します。申請期間：令和8年12月1日（火）～令和9年1月29日（金）※郵送は令和9年1月29日（金）消印募集期間2026年12月1日～2027年1月29日",
     "region": "prefecture",
     "prefectures": [
-      "長崎県"
+      "静岡県"
     ],
-    "status": "open",
-    "industries": [
-      "農業",
-      "林業"
-    ],
-    "purposes": [
-      "設備投資",
-      "研究開発",
-      "創業"
-    ],
+    "status": "closed",
+    "industries": [],
+    "purposes": [],
     "upperLimit": null,
     "isForSME": true,
     "source": "jnet21",
     "startDate": "2026-12-01",
-    "endDate": "2026-12-25",
+    "endDate": "2026-12-01",
     "updatedAt": "2026-12-02T00:00:00.000Z"
   },
   {
@@ -176649,67 +177937,166 @@
     "updatedAt": "2026-12-02T00:00:00.000Z"
   },
   {
-    "id": "jnet21-197363",
-    "slug": "jnet21-197363",
-    "title": "【事業者向け】清水町物価高騰事業者支援給付金（第2弾）",
-    "overview": "物価高騰の影響を受けた事業者を支援するため、光熱費、燃料費または原価率のいずれかが”一定以上”増加している事業者に対し、給付金を交付します。申請期間：令和8年12月1日（火）～令和9年1月29日（金）※郵送は令和9年1月29日（金）消印募集期間2026年12月1日～2027年1月29日",
+    "id": "jnet21-197366",
+    "slug": "jnet21-197366",
+    "title": "農業所得向上支援事業（大村市）",
+    "overview": "農作物の品種改良もしくは品質の向上、または新規品目の導入を図るための調査研究に要する経費の一部を助成します。募集期間：令和8年12月1日（火曜日）～12月25日（金曜日）募集期間2026年12月1日～2026年12月25日",
     "region": "prefecture",
     "prefectures": [
-      "静岡県"
+      "長崎県"
     ],
-    "status": "closed",
-    "industries": [],
-    "purposes": [],
+    "status": "open",
+    "industries": [
+      "農業",
+      "林業"
+    ],
+    "purposes": [
+      "設備投資",
+      "研究開発",
+      "創業"
+    ],
     "upperLimit": null,
     "isForSME": true,
     "source": "jnet21",
     "startDate": "2026-12-01",
-    "endDate": "2026-12-01",
+    "endDate": "2026-12-25",
     "updatedAt": "2026-12-02T00:00:00.000Z"
   },
   {
-    "id": "jnet21-197362",
-    "slug": "jnet21-197362",
-    "title": "八王子市介護サービス事業所等物価高騰対策支援金（令和8年7月から令和9年3月分まで）交付事業について",
-    "overview": "物価高騰等の影響を受けた市内に所在する介護サービス事業所等の負担軽減を図り、安定的で持続可能な事業運営が行えるようにするため、国の「物価高騰対応重点支援地方創生臨時交付金」を活用し、八王子市介護サービス事業所等物価高騰対策支援金交付事業を実施します。申請受付期間：令和8年12月1日（火）から令和9年1月8日（金）まで【必着】募集期間2026年12月1日～2027年1月8日",
-    "region": "tokyo",
+    "id": "jnet21-197367",
+    "slug": "jnet21-197367",
+    "title": "要望調査について（令和9年度倉敷市耕作放棄地対策事業費補助金）",
+    "overview": "限られた予算を最大限に有効活用するため、令和9年度事業の倉敷市耕作放棄地対策補助金に関する要望調査を実施します。要望調査期間：令和8年12月14日（月曜日）から令和9年2月26日（金曜日）まで募集期間2026年12月14日～2027年2月26日",
+    "region": "prefecture",
     "prefectures": [
-      "東京都"
+      "岡山県"
+    ],
+    "status": "upcoming",
+    "industries": [
+      "農業",
+      "林業"
+    ],
+    "purposes": [],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2026-12-14",
+    "endDate": "2027-02-26",
+    "updatedAt": "2026-12-02T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197369",
+    "slug": "jnet21-197369",
+    "title": "徳島県臨床研修等一時支援金の募集について（令和9年度に研修等を開始する方）",
+    "overview": "本県では、令和6年度から若手医師の確保・養成を図ることを目的として、県内の医療機関で臨床研修又は専門研修を行う医師で要件を満たす者に対する「一時支援金制度」を実施しております。申請受付期間：令和8年11月30日（月）から令和9年2月26日（金）まで募集期間2026年11月30日～2027年2月26日",
+    "region": "prefecture",
+    "prefectures": [
+      "徳島県"
     ],
     "status": "open",
     "industries": [
       "医療",
       "福祉"
     ],
+    "purposes": [
+      "人材育成"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2026-11-30",
+    "endDate": "2027-02-26",
+    "updatedAt": "2026-12-02T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197370",
+    "slug": "jnet21-197370",
+    "title": "申込締切間近 物価高騰対策支援金 申込締切【12月15日（火）】（見附市）",
+    "overview": "エネルギー価格等物価高騰の影響を受けている見附市内の中小事業者のうち、指定する業種で、対象要件を満たした事業者に対し、従業員数に応じて支援金を交付します。申請期限：令和8年12月15日火曜日募集期間2026年7月15日～2026年12月15日",
+    "region": "prefecture",
+    "prefectures": [
+      "新潟県"
+    ],
+    "status": "upcoming",
+    "industries": [
+      "製造業 建設業 卸売業",
+      "小売業 運輸業",
+      "郵便業"
+    ],
+    "purposes": [
+      "省エネ"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2026-12-15",
+    "endDate": "2026-12-15",
+    "updatedAt": "2026-12-02T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197409",
+    "slug": "jnet21-197409",
+    "title": "令和8年度ユニバーサルツーリズム推進機器導入等補助事業の申請受付期間を延長します（長野県）",
+    "overview": "長野県の山岳高原観光地を、誰もが安心して楽しむためのユニバーサルツーリズム推進機器導入等補助事業について、より多くの方にご活用いただけるよう、申請受付期間を延長します。申請受付期間：令和8年12月28日17時まで募集期間～2026年12月28日",
+    "region": "prefecture",
+    "prefectures": [
+      "長野県"
+    ],
+    "status": "unknown",
+    "industries": [],
+    "purposes": [
+      "設備投資",
+      "省エネ"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": null,
+    "endDate": null,
+    "updatedAt": "2026-12-02T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197411",
+    "slug": "jnet21-197411",
+    "title": "神戸市知的財産出願支援補助金 公募開始！（公益財団法人こうべ産業・就労支援財団）",
+    "overview": "市内企業を対象に、知的財産権を活用した事業化を支援することを目的として、特許権の取得に要する費用の一部を補助します。公募期間：2026年12月1日（火曜）～2026年12月28日（月曜）募集期間2026年12月1日～2026年12月28日",
+    "region": "prefecture",
+    "prefectures": [
+      "兵庫県"
+    ],
+    "status": "open",
+    "industries": [],
     "purposes": [],
     "upperLimit": null,
     "isForSME": true,
     "source": "jnet21",
     "startDate": "2026-12-01",
-    "endDate": "2027-01-08",
+    "endDate": "2026-12-28",
     "updatedAt": "2026-12-02T00:00:00.000Z"
   },
   {
-    "id": "jnet21-197361",
-    "slug": "jnet21-197361",
-    "title": "令和8年度 ふくいの逸品創造ファンド事業（公益財団法人ふくい産業支援センター）",
-    "overview": "県内の中小企業者等が、繊維産業、眼鏡産業といった地場産業をはじめとする地域の産業が培ってきた技術、海山の豊かな農林水産物、歴史伝統など地域の特色ある観光資源等の「ふくいの強み」を活かした商品開発や販路開拓事業について、その費用の一部を助成します。募集期間：令和8年12月1日（火）～令和9年1月29日（金）17時必着募集期間2026年12月1日～2027年1月29日",
+    "id": "jnet21-197279",
+    "slug": "jnet21-197279",
+    "title": "2027年度事業化案件研究調査事業の募集について（1/18～2/12）（一般財団法人四国産業・技術振興センター）",
+    "overview": "四国内に本社または事業所を持つ企業等が事業化に向けて取り組み中または検討中の技術開発・製品開発のうち、単独または他の企業等と共同で行う事業について、最大100万円を支援します。募集期間：2027年1月18日（月）～2027年2月12日（金）募集期間2027年1月18日～2027年2月12日",
     "region": "prefecture",
     "prefectures": [
-      "福井県"
+      "徳島県",
+      "香川県",
+      "愛媛県",
+      "高知県"
     ],
-    "status": "open",
+    "status": "upcoming",
     "industries": [],
     "purposes": [
-      "販路拡大",
       "研究開発"
     ],
     "upperLimit": null,
     "isForSME": true,
     "source": "jnet21",
-    "startDate": "2026-12-01",
-    "endDate": "2027-01-29",
-    "updatedAt": "2026-12-02T00:00:00.000Z"
+    "startDate": "2027-01-18",
+    "endDate": "2027-02-12",
+    "updatedAt": "2026-12-01T00:00:00.000Z"
   },
   {
     "id": "jnet21-197342",
@@ -176737,27 +178124,27 @@
     "updatedAt": "2026-12-01T00:00:00.000Z"
   },
   {
-    "id": "jnet21-197279",
-    "slug": "jnet21-197279",
-    "title": "2027年度事業化案件研究調査事業の募集について（1/18～2/12）（一般財団法人四国産業・技術振興センター）",
-    "overview": "四国内に本社または事業所を持つ企業等が事業化に向けて取り組み中または検討中の技術開発・製品開発のうち、単独または他の企業等と共同で行う事業について、最大100万円を支援します。募集期間：2027年1月18日（月）～2027年2月12日（金）募集期間2027年1月18日～2027年2月12日",
+    "id": "jnet21-197356",
+    "slug": "jnet21-197356",
+    "title": "令和8年度 第4回 とっとり起業化促進事業助成金公募のご案内（公益財団法人鳥取県産業振興機構）",
+    "overview": "本助成金は、特に、今後世界的にも成長が見込まれるとともに、地域産業への波及効果が期待される「先端技術分野」における起業化の支援を目的としています。先端技術分野における製品等の事業化に向け必要となる資金をサポートすることで、事業者の課題解決を図り、もって県内での新産業創出や生産性向上等の実現を目指します。募集期間：令和8年12月1日（火）～令和9年1月15日（金）〔午後5時必着〕募集期間2026年12月1日～2027年1月15日",
     "region": "prefecture",
     "prefectures": [
-      "徳島県",
-      "香川県",
-      "愛媛県",
-      "高知県"
+      "鳥取県"
     ],
-    "status": "upcoming",
+    "status": "open",
     "industries": [],
     "purposes": [
-      "研究開発"
+      "設備投資",
+      "研究開発",
+      "創業",
+      "デジタル化"
     ],
     "upperLimit": null,
     "isForSME": true,
     "source": "jnet21",
-    "startDate": "2027-01-18",
-    "endDate": "2027-02-12",
+    "startDate": "2026-12-01",
+    "endDate": "2027-01-15",
     "updatedAt": "2026-12-01T00:00:00.000Z"
   },
   {
@@ -176785,69 +178172,90 @@
     "updatedAt": "2026-12-01T00:00:00.000Z"
   },
   {
-    "id": "jnet21-197356",
-    "slug": "jnet21-197356",
-    "title": "令和8年度 第4回 とっとり起業化促進事業助成金公募のご案内（公益財団法人鳥取県産業振興機構）",
-    "overview": "本助成金は、特に、今後世界的にも成長が見込まれるとともに、地域産業への波及効果が期待される「先端技術分野」における起業化の支援を目的としています。先端技術分野における製品等の事業化に向け必要となる資金をサポートすることで、事業者の課題解決を図り、もって県内での新産業創出や生産性向上等の実現を目指します。募集期間：令和8年12月1日（火）～令和9年1月15日（金）〔午後5時必着〕募集期間2026年12月1日～2027年1月15日",
+    "id": "jnet21-197213",
+    "slug": "jnet21-197213",
+    "title": "鳥獣被害防止施設整備促進事業補助金について（阿見町）",
+    "overview": "阿見町では、鳥獣による農作物被害の防止を図ることを目的として、農地への防護柵等設置にかかる費用について支援を行います。申請受付期限：令和8年12月28日（月曜日）申請方法ほか詳細情報は、「詳細情報を見る」からご確認ください。募集期間～2026年12月28日",
     "region": "prefecture",
     "prefectures": [
-      "鳥取県"
+      "茨城県"
     ],
     "status": "open",
+    "industries": [
+      "農業",
+      "林業"
+    ],
+    "purposes": [],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": null,
+    "endDate": "2026-12-28",
+    "updatedAt": "2026-11-30T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197229",
+    "slug": "jnet21-197229",
+    "title": "【今年度の補助金活用をお考えの方はお早めに！】クラウドファンディングを活用して共感を広げよう（西条市）",
+    "overview": "西条市では、ソーシャルビジネス事業者等が実施するクラウドファンディングを支援をします。一定の要件を満たした事業者等がクラウドファンディングを活用して資金調達したときに発生する利用手数料の補助を行います。クラウドファンディングを活用して、皆さんの活動への共感を広げませんか。申請期限：クラウドファンディング開始日の前日",
+    "region": "prefecture",
+    "prefectures": [
+      "愛媛県"
+    ],
+    "status": "unknown",
     "industries": [],
     "purposes": [
-      "設備投資",
-      "研究開発",
       "創業",
       "デジタル化"
     ],
     "upperLimit": null,
     "isForSME": true,
     "source": "jnet21",
-    "startDate": "2026-12-01",
-    "endDate": "2027-01-15",
-    "updatedAt": "2026-12-01T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-197245",
-    "slug": "jnet21-197245",
-    "title": "中東情勢物価高騰対応中小企業等特別支援金の受付を11月30日（月）から開始します！（長野県）",
-    "overview": "県では、地域産業と雇用の維持を図るため、物価高騰の影響を受け、支援機関の伴走により経営課題に対応する中小企業・小規模事業者等に対し、臨時的に支給する支援金の受付を本日より開始します。申請期間：令和8年11月30日（月）から令和9年2月12日（金）まで募集期間2026年11月30日～2027年2月12日",
-    "region": "prefecture",
-    "prefectures": [
-      "長野県"
-    ],
-    "status": "open",
-    "industries": [],
-    "purposes": [
-      "人材育成"
-    ],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": "2026-11-30",
-    "endDate": "2027-02-12",
+    "startDate": null,
+    "endDate": null,
     "updatedAt": "2026-11-30T00:00:00.000Z"
   },
   {
-    "id": "jnet21-197240",
-    "slug": "jnet21-197240",
-    "title": "奈半利町インターンシップ（就業体験）支援事業補助金について",
-    "overview": "奈半利町は、奈半利町内事業者が実施するインターンシップ（就業体験）に要する費用負担を軽減することにより、積極的な就業体験の実施を促進し、町内外の若年層の就職促進及び雇用の確保を図るため、補助金を交付いたします。申請期限：補助対象事業の開始の日の10日前まで",
-    "region": "prefecture",
+    "id": "jnet21-197231",
+    "slug": "jnet21-197231",
+    "title": "千代田区ゼロエミッション地区省エネ診断支援事業補助金",
+    "overview": "区では、ゼロエミッション地区に選定された神田錦町南部地区において、中小企業者等および個人事業主が省エネ診断を受診する際の費用を補助します。省エネ診断を活用し、事業所における省エネルギー化にお役立てください。申請受付期間：各年度3月1日（閉庁日の場合は直前の開庁日）まで",
+    "region": "tokyo",
     "prefectures": [
-      "高知県"
+      "東京都"
     ],
     "status": "unknown",
     "industries": [],
     "purposes": [
-      "人材育成"
+      "省エネ"
     ],
     "upperLimit": null,
     "isForSME": true,
     "source": "jnet21",
     "startDate": null,
     "endDate": null,
+    "updatedAt": "2026-11-30T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-197234",
+    "slug": "jnet21-197234",
+    "title": "令和8年7月豪雨災害に係る自力復旧支援事業（飯豊町）",
+    "overview": "令和8年7月の豪雨災害により農地や農業用施設等に甚大な被害が発生しました。町でも被災を受けた農地への次の作付けに向け、自力復旧される農業者の皆さまが円滑に復旧作業に取り組めるよう、復旧工事に要する経費を支援いたしますので、事業概要・交付要綱を確認のうえ、該当する農業者の皆さまは申請手続きいただきますようお願いします。申請期限：令和8年12月25日（金）募集期間～2026年12月25日",
+    "region": "prefecture",
+    "prefectures": [
+      "山形県"
+    ],
+    "status": "upcoming",
+    "industries": [
+      "農業",
+      "林業"
+    ],
+    "purposes": [],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2026-12-25",
+    "endDate": "2026-12-25",
     "updatedAt": "2026-11-30T00:00:00.000Z"
   },
   {
@@ -176876,40 +178284,18 @@
     "updatedAt": "2026-11-30T00:00:00.000Z"
   },
   {
-    "id": "jnet21-197234",
-    "slug": "jnet21-197234",
-    "title": "令和8年7月豪雨災害に係る自力復旧支援事業（飯豊町）",
-    "overview": "令和8年7月の豪雨災害により農地や農業用施設等に甚大な被害が発生しました。町でも被災を受けた農地への次の作付けに向け、自力復旧される農業者の皆さまが円滑に復旧作業に取り組めるよう、復旧工事に要する経費を支援いたしますので、事業概要・交付要綱を確認のうえ、該当する農業者の皆さまは申請手続きいただきますようお願いします。申請期限：令和8年12月25日（金）募集期間～2026年12月25日",
+    "id": "jnet21-197240",
+    "slug": "jnet21-197240",
+    "title": "奈半利町インターンシップ（就業体験）支援事業補助金について",
+    "overview": "奈半利町は、奈半利町内事業者が実施するインターンシップ（就業体験）に要する費用負担を軽減することにより、積極的な就業体験の実施を促進し、町内外の若年層の就職促進及び雇用の確保を図るため、補助金を交付いたします。申請期限：補助対象事業の開始の日の10日前まで",
     "region": "prefecture",
     "prefectures": [
-      "山形県"
-    ],
-    "status": "upcoming",
-    "industries": [
-      "農業",
-      "林業"
-    ],
-    "purposes": [],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": "2026-12-25",
-    "endDate": "2026-12-25",
-    "updatedAt": "2026-11-30T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-197231",
-    "slug": "jnet21-197231",
-    "title": "千代田区ゼロエミッション地区省エネ診断支援事業補助金",
-    "overview": "区では、ゼロエミッション地区に選定された神田錦町南部地区において、中小企業者等および個人事業主が省エネ診断を受診する際の費用を補助します。省エネ診断を活用し、事業所における省エネルギー化にお役立てください。申請受付期間：各年度3月1日（閉庁日の場合は直前の開庁日）まで",
-    "region": "tokyo",
-    "prefectures": [
-      "東京都"
+      "高知県"
     ],
     "status": "unknown",
     "industries": [],
     "purposes": [
-      "省エネ"
+      "人材育成"
     ],
     "upperLimit": null,
     "isForSME": true,
@@ -176919,67 +178305,25 @@
     "updatedAt": "2026-11-30T00:00:00.000Z"
   },
   {
-    "id": "jnet21-197229",
-    "slug": "jnet21-197229",
-    "title": "【今年度の補助金活用をお考えの方はお早めに！】クラウドファンディングを活用して共感を広げよう（西条市）",
-    "overview": "西条市では、ソーシャルビジネス事業者等が実施するクラウドファンディングを支援をします。一定の要件を満たした事業者等がクラウドファンディングを活用して資金調達したときに発生する利用手数料の補助を行います。クラウドファンディングを活用して、皆さんの活動への共感を広げませんか。申請期限：クラウドファンディング開始日の前日",
+    "id": "jnet21-197245",
+    "slug": "jnet21-197245",
+    "title": "中東情勢物価高騰対応中小企業等特別支援金の受付を11月30日（月）から開始します！（長野県）",
+    "overview": "県では、地域産業と雇用の維持を図るため、物価高騰の影響を受け、支援機関の伴走により経営課題に対応する中小企業・小規模事業者等に対し、臨時的に支給する支援金の受付を本日より開始します。申請期間：令和8年11月30日（月）から令和9年2月12日（金）まで募集期間2026年11月30日～2027年2月12日",
     "region": "prefecture",
     "prefectures": [
-      "愛媛県"
+      "長野県"
     ],
-    "status": "unknown",
+    "status": "open",
     "industries": [],
     "purposes": [
-      "創業",
-      "デジタル化"
+      "人材育成"
     ],
     "upperLimit": null,
     "isForSME": true,
     "source": "jnet21",
-    "startDate": null,
-    "endDate": null,
+    "startDate": "2026-11-30",
+    "endDate": "2027-02-12",
     "updatedAt": "2026-11-30T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-197213",
-    "slug": "jnet21-197213",
-    "title": "鳥獣被害防止施設整備促進事業補助金について（阿見町）",
-    "overview": "阿見町では、鳥獣による農作物被害の防止を図ることを目的として、農地への防護柵等設置にかかる費用について支援を行います。申請受付期限：令和8年12月28日（月曜日）申請方法ほか詳細情報は、「詳細情報を見る」からご確認ください。募集期間～2026年12月28日",
-    "region": "prefecture",
-    "prefectures": [
-      "茨城県"
-    ],
-    "status": "open",
-    "industries": [
-      "農業",
-      "林業"
-    ],
-    "purposes": [],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": null,
-    "endDate": "2026-12-28",
-    "updatedAt": "2026-11-30T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-197147",
-    "slug": "jnet21-197147",
-    "title": "令和8年度中小企業コスト上昇対策支援金のご案内（北九州市）",
-    "overview": "北九州市では、燃料費、電気料金、ガス料金、原材料費、物流費等のコスト上昇の影響を受ける市内中小企業等（個人事業主を含む、業種制限なし）の事業継続及び経営安定化を支援するため、「中小企業コスト上昇対策支援金」を交付します。募集期間：令和8年11月27日（金）9：00〜令和9年1月29日（金） ※郵送申請は令和9年1月29日（金）必着募集期間2026年11月27日～2027年1月29日",
-    "region": "prefecture",
-    "prefectures": [
-      "福岡県"
-    ],
-    "status": "open",
-    "industries": [],
-    "purposes": [],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": "2026-11-27",
-    "endDate": "2027-01-29",
-    "updatedAt": "2026-11-27T00:00:00.000Z"
   },
   {
     "id": "jnet21-197145",
@@ -177022,22 +178366,46 @@
     "updatedAt": "2026-11-27T00:00:00.000Z"
   },
   {
-    "id": "jnet21-196987",
-    "slug": "jnet21-196987",
-    "title": "七尾市なりわい再生支援補助金",
-    "overview": "震災からの事業再建に取り組む事業者で「石川県なりわい再建支援補助金」・「小規模事業者持続化補助金（災害支援枠（令和6年能登半島地震））」「中小企業持続化補助金（災害支援枠（令和6年能登半島地震））」のいずれかの交付を受けた場合に上乗せ補助します。",
+    "id": "jnet21-197147",
+    "slug": "jnet21-197147",
+    "title": "令和8年度中小企業コスト上昇対策支援金のご案内（北九州市）",
+    "overview": "北九州市では、燃料費、電気料金、ガス料金、原材料費、物流費等のコスト上昇の影響を受ける市内中小企業等（個人事業主を含む、業種制限なし）の事業継続及び経営安定化を支援するため、「中小企業コスト上昇対策支援金」を交付します。募集期間：令和8年11月27日（金）9：00〜令和9年1月29日（金） ※郵送申請は令和9年1月29日（金）必着募集期間2026年11月27日～2027年1月29日",
     "region": "prefecture",
     "prefectures": [
-      "石川県"
+      "福岡県"
     ],
-    "status": "unknown",
+    "status": "open",
     "industries": [],
     "purposes": [],
     "upperLimit": null,
     "isForSME": true,
     "source": "jnet21",
-    "startDate": null,
-    "endDate": null,
+    "startDate": "2026-11-27",
+    "endDate": "2027-01-29",
+    "updatedAt": "2026-11-27T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-196911",
+    "slug": "jnet21-196911",
+    "title": "令和8年度 特定行為研修推進事業補助金について（福島県）",
+    "overview": "福島県では「福島県地域医療介護総合確保基金事業補助金交付要綱」に基づき、看護師の特定行為研修の受講料等を補助し、研修の受講促進を図っています。申請期限：令和8年12月11日（金）募集期間～2026年12月11日",
+    "region": "prefecture",
+    "prefectures": [
+      "福島県"
+    ],
+    "status": "upcoming",
+    "industries": [
+      "医療",
+      "福祉"
+    ],
+    "purposes": [
+      "人材育成"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2026-12-11",
+    "endDate": "2026-12-11",
     "updatedAt": "2026-11-26T00:00:00.000Z"
   },
   {
@@ -177107,10 +178475,32 @@
     "updatedAt": "2026-11-26T00:00:00.000Z"
   },
   {
-    "id": "jnet21-196989",
-    "slug": "jnet21-196989",
-    "title": "七尾市チャレンジ支援補助金",
-    "overview": "「石川県チャレンジ支援補助金」の交付を受けた市内の事業者に対して市から上乗せ補助します。",
+    "id": "jnet21-196986",
+    "slug": "jnet21-196986",
+    "title": "令和8年度京都市小売店等における使い捨てプラスチック発生抑制モデル事業補助金の2次募集",
+    "overview": "プラスチックごみ問題や気候変動への対応、循環経済への移行の必要性などを背景に、国内外においてプラスチック削減の重要性が高まっています。京都市では、消費者が商品購入の際にプラスチック製容器包装の少ない商品を選択できる環境を整えるため、小売店等における販売時のプラスチック製容器包装の削減に取り組むモデル事業を支援し、その成果を市内へ広く展開することとしています。この度、市内の食品小売店等において、はだか売りや量り売りなど、食料品の販売時に使用する使い捨てプラスチック製容器包装の削減に資する取組を実施する事業者等に対し、その経費の一部を補助する「京都市小売店等における使い捨てプラスチック発生抑制モデル事業補助金」の2次募集を開始します。受付期間：令和8年12月1日（火曜日）午前10時から同月28日（月曜日）午後5時まで募集期間2026年12月1日～2026年12月28日",
+    "region": "prefecture",
+    "prefectures": [
+      "京都府"
+    ],
+    "status": "closed",
+    "industries": [],
+    "purposes": [
+      "設備投資",
+      "省エネ"
+    ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2026-12-01",
+    "endDate": "2026-12-01",
+    "updatedAt": "2026-11-26T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-196987",
+    "slug": "jnet21-196987",
+    "title": "七尾市なりわい再生支援補助金",
+    "overview": "震災からの事業再建に取り組む事業者で「石川県なりわい再建支援補助金」・「小規模事業者持続化補助金（災害支援枠（令和6年能登半島地震））」「中小企業持続化補助金（災害支援枠（令和6年能登半島地震））」のいずれかの交付を受けた場合に上乗せ補助します。",
     "region": "prefecture",
     "prefectures": [
       "石川県"
@@ -177126,34 +178516,29 @@
     "updatedAt": "2026-11-26T00:00:00.000Z"
   },
   {
-    "id": "jnet21-196911",
-    "slug": "jnet21-196911",
-    "title": "令和8年度 特定行為研修推進事業補助金について（福島県）",
-    "overview": "福島県では「福島県地域医療介護総合確保基金事業補助金交付要綱」に基づき、看護師の特定行為研修の受講料等を補助し、研修の受講促進を図っています。申請期限：令和8年12月11日（金）募集期間～2026年12月11日",
-    "region": "prefecture",
-    "prefectures": [
-      "福島県"
-    ],
-    "status": "upcoming",
-    "industries": [
-      "医療",
-      "福祉"
-    ],
-    "purposes": [
-      "人材育成"
-    ],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": "2026-12-11",
-    "endDate": "2026-12-11",
-    "updatedAt": "2026-11-26T00:00:00.000Z"
-  },
-  {
     "id": "jnet21-196988",
     "slug": "jnet21-196988",
     "title": "七尾市営業再開支援補助金",
     "overview": "「石川県営業再開支援補助金」の交付を受けた市内の事業者に対して市から上乗せ補助します。",
+    "region": "prefecture",
+    "prefectures": [
+      "石川県"
+    ],
+    "status": "unknown",
+    "industries": [],
+    "purposes": [],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": null,
+    "endDate": null,
+    "updatedAt": "2026-11-26T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-196989",
+    "slug": "jnet21-196989",
+    "title": "七尾市チャレンジ支援補助金",
+    "overview": "「石川県チャレンジ支援補助金」の交付を受けた市内の事業者に対して市から上乗せ補助します。",
     "region": "prefecture",
     "prefectures": [
       "石川県"
@@ -177761,7 +179146,7 @@
     "prefectures": [
       "福島県"
     ],
-    "status": "upcoming",
+    "status": "open",
     "industries": [
       "医療",
       "福祉"
@@ -179084,49 +180469,6 @@
     "updatedAt": "2026-11-09T00:00:00.000Z"
   },
   {
-    "id": "jnet21-195691",
-    "slug": "jnet21-195691",
-    "title": "水産加工原材料調達対策支援金（神栖市）",
-    "overview": "水産業の経営持続および事業の安定を図るため、地元水産物の水揚げ量の大幅な減少により、水産加工原材料の仕入れ経費高騰の影響を大きく受けている水産加工業者に対し、仕入れ経費の一部を支援します。申請期限：2027年1月29日（金曜日）募集期間～2027年1月29日",
-    "region": "prefecture",
-    "prefectures": [
-      "茨城県"
-    ],
-    "status": "upcoming",
-    "industries": [
-      "製造業"
-    ],
-    "purposes": [],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": "2027-01-29",
-    "endDate": "2027-01-29",
-    "updatedAt": "2026-11-06T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-195695",
-    "slug": "jnet21-195695",
-    "title": "小規模農林事業等補助金（農地改良、ため池改修、用排水路改修、頭首工改修等）（吉備中央町）",
-    "overview": "農林業拡大を図るため、農地改良、ため池改修、用排水路改修、頭首工改修等に対し、補助金を交付する制度です。",
-    "region": "prefecture",
-    "prefectures": [
-      "岡山県"
-    ],
-    "status": "unknown",
-    "industries": [
-      "農業",
-      "林業"
-    ],
-    "purposes": [],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": null,
-    "endDate": null,
-    "updatedAt": "2026-11-06T00:00:00.000Z"
-  },
-  {
     "id": "jnet21-195559",
     "slug": "jnet21-195559",
     "title": "配合飼料価格高騰対策支援事業（令和8年度第1四半期）（徳島県）",
@@ -179351,6 +180693,49 @@
       "研究開発",
       "デジタル化"
     ],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": null,
+    "endDate": null,
+    "updatedAt": "2026-11-06T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-195691",
+    "slug": "jnet21-195691",
+    "title": "水産加工原材料調達対策支援金（神栖市）",
+    "overview": "水産業の経営持続および事業の安定を図るため、地元水産物の水揚げ量の大幅な減少により、水産加工原材料の仕入れ経費高騰の影響を大きく受けている水産加工業者に対し、仕入れ経費の一部を支援します。申請期限：2027年1月29日（金曜日）募集期間～2027年1月29日",
+    "region": "prefecture",
+    "prefectures": [
+      "茨城県"
+    ],
+    "status": "upcoming",
+    "industries": [
+      "製造業"
+    ],
+    "purposes": [],
+    "upperLimit": null,
+    "isForSME": true,
+    "source": "jnet21",
+    "startDate": "2027-01-29",
+    "endDate": "2027-01-29",
+    "updatedAt": "2026-11-06T00:00:00.000Z"
+  },
+  {
+    "id": "jnet21-195695",
+    "slug": "jnet21-195695",
+    "title": "小規模農林事業等補助金（農地改良、ため池改修、用排水路改修、頭首工改修等）（吉備中央町）",
+    "overview": "農林業拡大を図るため、農地改良、ため池改修、用排水路改修、頭首工改修等に対し、補助金を交付する制度です。",
+    "region": "prefecture",
+    "prefectures": [
+      "岡山県"
+    ],
+    "status": "unknown",
+    "industries": [
+      "農業",
+      "林業"
+    ],
+    "purposes": [],
     "upperLimit": null,
     "isForSME": true,
     "source": "jnet21",
@@ -179702,25 +181087,6 @@
     "source": "jnet21",
     "startDate": "2026-11-02",
     "endDate": "2026-12-25",
-    "updatedAt": "2026-11-04T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-195400",
-    "slug": "jnet21-195400",
-    "title": "令和7年度補正「地域商業機能複合化推進事業（被災商店街等再建支援事業）」の概要について（中小企業庁）",
-    "overview": "令和6年能登半島地震により被害を受けた地域に所在する商店街等の復旧のための取組を、県とともに支援します。【8次公募】公募期間：［事業者から県への申請］令和8年3月9日（月）開始～令和8年12月8日（火）まで募集期間2026年3月9日～2026年12月8日",
-    "region": "prefecture",
-    "prefectures": [
-      "石川県"
-    ],
-    "status": "open",
-    "industries": [],
-    "purposes": [],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": "2026-03-09",
-    "endDate": "2026-12-08",
     "updatedAt": "2026-11-04T00:00:00.000Z"
   },
   {
@@ -181551,47 +182917,6 @@
     "source": "jnet21",
     "startDate": null,
     "endDate": "2026-12-25",
-    "updatedAt": "2026-10-20T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-194374",
-    "slug": "jnet21-194374",
-    "title": "商工会議所地区 小規模事業者持続化補助金＜一般型 災害支援枠（令和8年熊本地震）＞（独立行政法人中小企業基盤整備機構）",
-    "overview": "熊本県に所在する令和8年熊本地震により被害を受けた小規模事業者および一定要件を満たす特定非営利活動法人が、事業再建を図ることを目的とします。本補助金事業は、被災した小規模事業者等が、事業者自ら策定する経営計画に基づき、商工会・商工会議所の支援を受け実施する機械装置等の復旧や販路開拓等に向けた事業再建の取組に要する経費の一部を補助するものです。支援機関確認書（様式3）発行の受付期限：令和8年12月8日（火）申請受付期間：令和8年11月2日（月）〜令和8年12月15日（火）［郵送 締切日当日消印有効、電子申請 締切日17：00］募集期間2026年11月2日～2026年12月15日",
-    "region": "prefecture",
-    "prefectures": [
-      "熊本県"
-    ],
-    "status": "open",
-    "industries": [],
-    "purposes": [
-      "設備投資",
-      "販路拡大"
-    ],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": "2026-12-08",
-    "endDate": "2026-12-15",
-    "updatedAt": "2026-10-20T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-194375",
-    "slug": "jnet21-194375",
-    "title": "商工会地区 小規模事業者持続化補助金 一般型 災害支援枠（令和8年熊本地震）（独立行政法人中小企業基盤整備機構）",
-    "overview": "【一般型 災害支援枠（令和8年熊本地震）とは】熊本県に所在する、令和8年熊本地震より被害を受けた、商工会の管轄地域で事業を営んでいる小規模事業者等が対象です。支援機関確認書（様式3）発行の受付締切：令和8年12月8日（火）申請受付期間：令和8年11月2日（月）〜令和8年12月15日（火）［郵送 締切日当日消印有効、電子申請 締切日17：00］募集期間2026年11月2日～2026年12月15日",
-    "region": "prefecture",
-    "prefectures": [
-      "熊本県"
-    ],
-    "status": "open",
-    "industries": [],
-    "purposes": [],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": "2026-12-08",
-    "endDate": "2026-12-15",
     "updatedAt": "2026-10-20T00:00:00.000Z"
   },
   {
@@ -194091,664 +195416,5 @@
     "startDate": null,
     "endDate": null,
     "updatedAt": "2026-06-15T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-184921",
-    "slug": "jnet21-184921",
-    "title": "令和8年度山形県洋上風力発電関連産業参入支援等事業費補助金について",
-    "overview": "県では洋上風力発電関連産業へ県内中小企業者の参入を支援するため、洋上風力発電の建設工事、運転、保守管理、点検その他関連業務に必要な知識、技能及び資格の取得に要する経費に対して補助金を交付します。申請期間：令和8年6月4日（木）から令和9年3月1日（月）募集期間2025年6月4日～2027年3月1日",
-    "region": "prefecture",
-    "prefectures": [
-      "山形県"
-    ],
-    "status": "open",
-    "industries": [],
-    "purposes": [
-      "人材育成",
-      "省エネ"
-    ],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": "2026-06-04",
-    "endDate": "2027-03-01",
-    "updatedAt": "2026-06-12T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-184976",
-    "slug": "jnet21-184976",
-    "title": "勤労者福祉推進のための補助金について（高砂市）",
-    "overview": "市内事業者及び勤労者の福祉の維持・増進を図るため、令和8年度より4つの補助制度を創設しました。・中小事業者福利厚生向上奨励補助金・中小事業者しごと・子育て両立支援事業奨励金・中小事業者働きやすい就業規則整備補助金・リカレント教育支援事業補助金申請期限：令和9年3月31日まで募集期間～2027年3月31日",
-    "region": "prefecture",
-    "prefectures": [
-      "兵庫県"
-    ],
-    "status": "upcoming",
-    "industries": [],
-    "purposes": [
-      "人材育成"
-    ],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": "2027-03-31",
-    "endDate": "2027-03-31",
-    "updatedAt": "2026-06-12T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-184980",
-    "slug": "jnet21-184980",
-    "title": "経営力強化支援事業助成金（大垣労務推進協会）",
-    "overview": "大垣労務推進協会では、西美濃地域の企業が、経営力強化に向けた取組（DX・GX推進、業務効率化、働き方改革、人材育成、経営可視化等）にかかる外部講師謝礼や研修費、コンサルタント費、専門人材派遣等に係る経費を助成しています。（1）人材育成コース（2）経営力強化支援コース申請期限：事業の実施の1週間前申請方法ほか詳細情報は、「詳細情報を見る」からご確認ください。",
-    "region": "prefecture",
-    "prefectures": [
-      "岐阜県"
-    ],
-    "status": "unknown",
-    "industries": [],
-    "purposes": [
-      "設備投資",
-      "人材育成",
-      "省エネ",
-      "デジタル化"
-    ],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": null,
-    "endDate": null,
-    "updatedAt": "2026-06-12T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-184988",
-    "slug": "jnet21-184988",
-    "title": "三朝町持続的な賃上げに伴う事業者支援交付金について",
-    "overview": "三朝町では、国の「物価高騰対応重点支援地方創生臨時交付金」を活用し、エネルギー・食料品価格の高騰など厳しい経営環境が続く中で、一定水準以上の賃金引き上げを行う町内事業者を支援します。申請期限：令和9年2月1日（月）募集期間～2027年2月1日",
-    "region": "prefecture",
-    "prefectures": [
-      "鳥取県"
-    ],
-    "status": "upcoming",
-    "industries": [
-      "農業",
-      "林業"
-    ],
-    "purposes": [
-      "人材育成",
-      "省エネ"
-    ],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": "2027-02-01",
-    "endDate": "2027-02-01",
-    "updatedAt": "2026-06-12T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-184994",
-    "slug": "jnet21-184994",
-    "title": "令和8年度岡山県外国人介護福祉士候補者受入施設学習支援事業の実施について",
-    "overview": "岡山県では、経済連携協定（EPA）又は交換公文に基づき入国する外国人介護福祉士候補者が円滑に就労・研修できるように、候補者を受け入れた個々の施設における日本語及び介護分野の専門知識・技術習得の支援を行います。受入施設等が実施する候補者の日本語習得状況に応じた日本語学習に必要な経費（日本語講師の派遣に要する費用、日本語学校利用時の受講料等）や介護分野の専門学習の費用（民間業者が実施する模擬試験や介護技術講習会への参加費用等）の一部を助成します。",
-    "region": "prefecture",
-    "prefectures": [
-      "岡山県"
-    ],
-    "status": "unknown",
-    "industries": [
-      "医療",
-      "福祉"
-    ],
-    "purposes": [
-      "人材育成",
-      "研究開発"
-    ],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": null,
-    "endDate": null,
-    "updatedAt": "2026-06-12T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-184999",
-    "slug": "jnet21-184999",
-    "title": "令和8年度省エネ診断・排出量見える化等支援事業費補助金（和歌山県）",
-    "overview": "世界規模で進む脱炭素社会の実現に向けた動きを、単なる制約ではなく持続的な成長の機会と捉え、県内中小企業者等のビジネスチャンスの拡充や競争力の向上につなげていくため、県内企業が脱炭素経営の第一歩として取り組む「省エネ診断による効率化」から、「CO2排出量の算定・見える化」、さらには外部評価を高める「認証取得」等に至るまでに要する経費の一部を予算の範囲内で補助します。受付期間：【事後申請（省エネ診断完了後に申請）】ア.省エネ診断事業令和8年4月20日（月）～令和9年3月1日（月）17：00まで【事前申請（交付決定後に事業着手）】イ.排出量見える化事業ウ.認証取得・認知拡大等事業令和8年4月20日（月）～11月2日（月）17：00まで申請方法ほか詳細情報は、「詳細情報を見る」からご確認ください。募集期間2026年4月20日～",
-    "region": "prefecture",
-    "prefectures": [
-      "和歌山県"
-    ],
-    "status": "open",
-    "industries": [],
-    "purposes": [
-      "省エネ"
-    ],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": "2026-04-20",
-    "endDate": "2027-03-01",
-    "updatedAt": "2026-06-12T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-185003",
-    "slug": "jnet21-185003",
-    "title": "鳥取県企業の省エネ・再エネ推進事業補助金",
-    "overview": "県内企業の省エネ、再エネ設備及び電気自動車等の商用車・充電設備の導入経費を支援することにより、本県が定める2030年の温室効果ガス削減目標の達成及び2050年のゼロカーボン社会実現に向けた取組の推進を図ることを目的としています。申請期限：令和9年1月末※別途、鳥取県地球温暖化対策条例第9条第1項に基づく事業者取組計画書の提出が必要です。申請方法ほか詳細情報は、「詳細情報を見る」からご確認ください。募集期間～2027年1月31日",
-    "region": "prefecture",
-    "prefectures": [
-      "鳥取県"
-    ],
-    "status": "unknown",
-    "industries": [],
-    "purposes": [
-      "設備投資",
-      "省エネ"
-    ],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": null,
-    "endDate": null,
-    "updatedAt": "2026-06-12T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-185015",
-    "slug": "jnet21-185015",
-    "title": "障害者相談支援事業所運営費補助金について（葛飾区）",
-    "overview": "葛飾区では、障害者総合支援法に基づく計画相談支援または児童福祉法に基づく障害児相談支援を行う区内事業所に対して、相談支援専門の人材確保と質の向上を図ることを目的に、相談支援事業所の運営費補助を行っています。",
-    "region": "tokyo",
-    "prefectures": [
-      "東京都"
-    ],
-    "status": "unknown",
-    "industries": [],
-    "purposes": [
-      "人材育成"
-    ],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": null,
-    "endDate": null,
-    "updatedAt": "2026-06-12T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-184719",
-    "slug": "jnet21-184719",
-    "title": "小川町小口金融利子補給事業",
-    "overview": "小口金融の利子補給を図ることで、町内中小企業者の金融を円滑にし、企業運営の好転を図る。募集期間：随時申請方法ほか詳細情報は、「詳細情報を見る」からご確認ください。",
-    "region": "prefecture",
-    "prefectures": [
-      "埼玉県"
-    ],
-    "status": "unknown",
-    "industries": [],
-    "purposes": [],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": null,
-    "endDate": null,
-    "updatedAt": "2026-06-11T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-184738",
-    "slug": "jnet21-184738",
-    "title": "万葉歌碑による県内周遊推進事業補助金について（福岡県）",
-    "overview": "福岡県では、万葉歌碑をテーマに市町村連携を図り、魅力ある広域観光エリアを創出し、県内周遊の推進を目的として、本県の万葉歌碑を観光資源とした観光プログラムの開発、インバウンド受入整備及び観光消費促進等に関する取組に対し、補助金を交付します。申請期間：令和8年6月9日（火曜日）から令和9年1月29日（金曜日）※補助事業の実施期間は令和9年2月末までとなります。募集期間2026年6月9日～2027年1月29日",
-    "region": "prefecture",
-    "prefectures": [
-      "福岡県"
-    ],
-    "status": "open",
-    "industries": [],
-    "purposes": [
-      "研究開発",
-      "海外展開"
-    ],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": "2026-06-09",
-    "endDate": "2027-01-29",
-    "updatedAt": "2026-06-11T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-184743",
-    "slug": "jnet21-184743",
-    "title": "山口県採用活動効率化支援補助金の募集について",
-    "overview": "山口県では、県内中小企業者等の人材の確保及び若者の本県への就職・定着の促進を図ることを目的として、採用活動の効率化を実施する県内の中小企業者等に対して、補助金を支給します。受付期間：令和8年6月8日（月曜日）から令和9年2月10日（水曜日）まで募集期間2026年6月8日～2027年2月10日",
-    "region": "prefecture",
-    "prefectures": [
-      "山口県"
-    ],
-    "status": "open",
-    "industries": [],
-    "purposes": [
-      "人材育成"
-    ],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": "2026-06-08",
-    "endDate": "2027-02-10",
-    "updatedAt": "2026-06-11T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-184746",
-    "slug": "jnet21-184746",
-    "title": "低炭素型ディーゼルトラックの導入を支援！～令和8年度二酸化炭素排出抑制対策事業費等補助金（低炭素型ディーゼルトラック普及加速化事業）の公募を開始～（国土交通省）",
-    "overview": "中小トラック運送業者における保有車両の燃費性能を高めるとともに、燃費改善に継続的に取り組む事業者の体制整備を促進し、トラック輸送の低炭素化を目指すため、低炭素型ディーゼルトラックを導入する事業について、車両導入経費の一部を補助します。申請受付期間：令和8年6月8日（月）～令和9年1月29日（金）募集期間2026年6月8日～2027年1月29日",
-    "region": "national",
-    "prefectures": [
-      "全国"
-    ],
-    "status": "open",
-    "industries": [
-      "運輸業",
-      "郵便業 不動産業",
-      "物品賃貸業"
-    ],
-    "purposes": [
-      "設備投資",
-      "省エネ"
-    ],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": "2026-06-08",
-    "endDate": "2027-01-29",
-    "updatedAt": "2026-06-11T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-184752",
-    "slug": "jnet21-184752",
-    "title": "新規出店促進事業補助金（飯能市）",
-    "overview": "中心市街地に新規出店する方へ、出店に係る店舗の新築や改装等、その費用の一部を補助します。申請期限：対象工事の着工前申請方法ほか詳細情報は、「詳細情報を見る」からご確認ください。",
-    "region": "prefecture",
-    "prefectures": [
-      "埼玉県"
-    ],
-    "status": "unknown",
-    "industries": [],
-    "purposes": [
-      "創業"
-    ],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": null,
-    "endDate": null,
-    "updatedAt": "2026-06-11T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-184753",
-    "slug": "jnet21-184753",
-    "title": "創業支援補助金（飯能市）",
-    "overview": "飯能市では、地域の創業を支援し、地域経済の活性化や雇用の創出、商工業の振興につなげるため、法人設立する際の定款認証や登記費用等の諸費用、また個人事業主が起業・創業する際に必要な設備・備品等や広報費に対し「飯能市創業支援補助金」を交付しています。申請方法ほか詳細情報は、「詳細情報を見る」からご確認ください。",
-    "region": "prefecture",
-    "prefectures": [
-      "埼玉県"
-    ],
-    "status": "unknown",
-    "industries": [],
-    "purposes": [
-      "設備投資",
-      "人材育成",
-      "創業"
-    ],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": null,
-    "endDate": null,
-    "updatedAt": "2026-06-11T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-184818",
-    "slug": "jnet21-184818",
-    "title": "【人材育成担当者必見！】令和8年度スキルアップ助成金 申請受付中！（公益財団法人東京しごと財団）",
-    "overview": "スキルアップ支援事業では、都内中小企業等が従業員に対して行う研修経費の一部を助成します！ いよいよ新年度、従業員のリスキリング・スキルアップに3つの助成金をぜひご活用ください。 R8年度から事業内スキルアップ助成金の助成額がアップしました！助成金受付期間：令和8年3月1日～令和9年2月28日 研修開始日の1ヶ月前までにご申請ください。※4月1日～14日研修開始の場合、3月1日～15日まで申請を受け付けます。助成対象となる研修の期間：令和8年4月1日から令和9年3月31日までに開始し、 令和9年8月31日までに終了する研修助成金概要：《事業内スキルアップ助成金》職務のスキルアップのために自社で企画した研修が対象です。 助成額：助成対象受講者1人1時間あたり800円《事業外スキルアップ助成金》職務のスキルアップのために教育機関の公開研修を利用して実施する研修が対象です。 助成率：助成対象経費の2分の1《DXリスキリング助成金》自社のDX推進のために実施する研修が対象です。 助成率：助成対象経費の4分の3詳細はこちらhttps://www.koyokankyo.shigotozaidan.or.jp/jigyo/skillup/skillup.html事業説明動画はこちらhttps://youtu.be/IVEQeF1oSwI【スキルアップ支援係：03-5211-0391（平日9時00分から17時00分）※12時00分から13時00分を除く】募集期間2026年3月1日～2027年2月28日",
-    "region": "tokyo",
-    "prefectures": [
-      "東京都"
-    ],
-    "status": "open",
-    "industries": [
-      "業種指定なし"
-    ],
-    "purposes": [
-      "設備投資",
-      "人材育成",
-      "デジタル化"
-    ],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": "2026-03-01",
-    "endDate": "2027-02-28",
-    "updatedAt": "2026-06-11T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-184870",
-    "slug": "jnet21-184870",
-    "title": "手すき和紙研修滞在支援補助金・石州半紙後継者育成支援事業補助金（浜田市）",
-    "overview": "手すき和紙研修に参加する方の経済的負担軽減を図り、石州和紙の振興および技術者育成を目的として、研修にかかる費用の一部を補助します。",
-    "region": "prefecture",
-    "prefectures": [
-      "島根県"
-    ],
-    "status": "unknown",
-    "industries": [],
-    "purposes": [
-      "人材育成",
-      "研究開発",
-      "事業承継"
-    ],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": null,
-    "endDate": null,
-    "updatedAt": "2026-06-11T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-184874",
-    "slug": "jnet21-184874",
-    "title": "豊田市森林保全・林業振興対策事業補助金",
-    "overview": "林業者又は木材流通加工関係者の組織する団体、森林の整備等を行う市民グループ又は林業者が行う森林保全・林業振興対策事業に要する経費を補助します。",
-    "region": "prefecture",
-    "prefectures": [
-      "愛知県"
-    ],
-    "status": "unknown",
-    "industries": [],
-    "purposes": [
-      "設備投資"
-    ],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": null,
-    "endDate": null,
-    "updatedAt": "2026-06-11T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-184878",
-    "slug": "jnet21-184878",
-    "title": "令和8年度 商業者・商工団体等への補助金一覧（喜多方市）",
-    "overview": "【令和8年度 商業者・商工団体等への補助金一覧】1.事業者への補助金2.商工団体等への補助金3.融資関係の補助（金融機関等経由）申請方法ほか詳細情報は、「詳細情報を見る」からご確認下さい。",
-    "region": "prefecture",
-    "prefectures": [
-      "福島県"
-    ],
-    "status": "unknown",
-    "industries": [],
-    "purposes": [
-      "設備投資",
-      "人材育成",
-      "創業"
-    ],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": null,
-    "endDate": null,
-    "updatedAt": "2026-06-11T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-184882",
-    "slug": "jnet21-184882",
-    "title": "郡山市まちなかリノベーション賃借料支援補助事業",
-    "overview": "本市中心市街地における遊休不動産の利活用を図るために、「郡山市まちなかリノベーション改修工事支援補助金」を活用してリノベーションを行った遊休不動産を、所有者から賃借し事業を行う個人・団体の方に対し、その賃借料を補助します。",
-    "region": "prefecture",
-    "prefectures": [
-      "福島県"
-    ],
-    "status": "unknown",
-    "industries": [],
-    "purposes": [],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": null,
-    "endDate": null,
-    "updatedAt": "2026-06-11T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-184884",
-    "slug": "jnet21-184884",
-    "title": "郡山市まちなかリノベーション改修工事支援補助事業",
-    "overview": "本市中心市街地における遊休不動産の利活用を図るために、中心市街地の遊休不動産をリノベーションする個人・団体の方に対し、その改修工事に係る費用を補助します",
-    "region": "prefecture",
-    "prefectures": [
-      "福島県"
-    ],
-    "status": "unknown",
-    "industries": [],
-    "purposes": [
-      "設備投資"
-    ],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": null,
-    "endDate": null,
-    "updatedAt": "2026-06-11T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-184887",
-    "slug": "jnet21-184887",
-    "title": "市民農園開設補助金の手続きの流れ（安城市）",
-    "overview": "市民農園開設補助金の手続きの流れ1.事前相談：市民農園を開設・拡充したいと考えている場合、まずは農務課農政係までご相談ください。2.交付申請：補助金交付に必要な書類を提出していただきます。3.事業実施・実績報告：実績報告書等を提出していただきます。4.交付請求：市で報告書の内容を確認した後、補助金の交付請求書を提出していただきます。5.補助金交付：開設から5年間、年度末に運営状況報告書を市に提出（様式は任意）交付申請提出期日：開設予定日の30日前まで",
-    "region": "prefecture",
-    "prefectures": [
-      "愛知県"
-    ],
-    "status": "unknown",
-    "industries": [
-      "農業",
-      "林業"
-    ],
-    "purposes": [
-      "設備投資",
-      "創業"
-    ],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": null,
-    "endDate": null,
-    "updatedAt": "2026-06-11T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-184896",
-    "slug": "jnet21-184896",
-    "title": "令和8年度離島・過疎地域におけるEV導入推進事業補助金について（沖縄県）",
-    "overview": "県内の離島・過疎地域を運行する電気自動車及びプラグインハイブリッド車への転換を促すことにより、化石燃料を中心とする社会からクリーンエネルギーを中心とする社会への移行を促進するため、電気自動車等及び電気自動車等と合わせて設置する充電設備又はV2Hの購入経費の一部を助成します。申請期間：【第1期】令和8年6月1日（月曜日）～令和8年10月30日（金曜日）【第2期】令和8年11月16日（月曜日）～令和9年3月15日（月曜日）※予算の範囲において実施",
-    "region": "prefecture",
-    "prefectures": [
-      "沖縄県"
-    ],
-    "status": "closed",
-    "industries": [],
-    "purposes": [
-      "設備投資",
-      "省エネ"
-    ],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": "2026-06-01",
-    "endDate": "2026-11-16",
-    "updatedAt": "2026-06-11T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-184902",
-    "slug": "jnet21-184902",
-    "title": "ゼロエネルギー・ビル（ZEB）・ゼロエネルギー・マンション（ZEH-M）設計支援補助金（札幌市）",
-    "overview": "札幌市では、市内の温室効果ガス排出量削減のため、将来を見据えた建物の「ゼロエネルギー化」を推進します。ゼロエネルギー・ビル（ZEB）やゼロエネルギー・マンション（ZEH-M）の新築等に必要な上乗せ設計費に相当する費用として60万円～300万円を建築主等に補助します。申請受付期限：令和9年1月29日募集期間～2027年1月29日",
-    "region": "prefecture",
-    "prefectures": [
-      "北海道"
-    ],
-    "status": "upcoming",
-    "industries": [],
-    "purposes": [
-      "設備投資",
-      "省エネ"
-    ],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": "2027-01-29",
-    "endDate": "2027-01-29",
-    "updatedAt": "2026-06-11T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-184907",
-    "slug": "jnet21-184907",
-    "title": "中東情勢関連対策ポータル（農林水産省）",
-    "overview": "中東情勢関連対策ポータル・農林水産省関係の相談窓口・農林水産関係の支援策の情報・農林水産業・食品産業関連資材の確保に向けた取組状況に関する資料・中東情勢に関する関係閣僚会議・大臣会見・資材の確保に向けた関係団体への要請について詳細情報は、「詳細情報を見る」からご確認ください。",
-    "region": "national",
-    "prefectures": [
-      "全国"
-    ],
-    "status": "unknown",
-    "industries": [],
-    "purposes": [],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": null,
-    "endDate": null,
-    "updatedAt": "2026-06-11T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-184918",
-    "slug": "jnet21-184918",
-    "title": "農業経営体の賃上げ負担軽減のための支援金を給付します（長崎県）",
-    "overview": "農業経営体の賃上げ負担軽減のための支援金を給付します・【雇用保険未加入者】農業経営体賃上げ対策緊急支援金・【雇用保険加入者】中小・小規模事業者賃上げ緊急支援金申請期間：令和8年6月1日～12月28日募集期間2026年6月1日～2026年12月28日",
-    "region": "prefecture",
-    "prefectures": [
-      "長崎県"
-    ],
-    "status": "open",
-    "industries": [
-      "農業",
-      "林業"
-    ],
-    "purposes": [
-      "人材育成"
-    ],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": "2026-06-01",
-    "endDate": "2026-12-28",
-    "updatedAt": "2026-06-11T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-184936",
-    "slug": "jnet21-184936",
-    "title": "三重県企業投資促進制度「本社機能移転促進補助金」",
-    "overview": "本社機能移転促進補助金【雇用型】本社機能従事者1人200万円【県税減額相当分型】拡充型本社機能移転について、移転型本社機能移転に対する県税特例措置（不動産取得税、法人事業税）補助上限額：【雇用型】5,000万円【県税減額相当分型】5,000万円その他要件等：「地方活力向上地域等特定業務施設整備計画」の認定を受けている企業に限る。募集期間：通年申請方法ほか詳細情報は、「詳細情報を見る」からご確認ください。",
-    "region": "prefecture",
-    "prefectures": [
-      "三重県"
-    ],
-    "status": "unknown",
-    "industries": [],
-    "purposes": [
-      "人材育成"
-    ],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": null,
-    "endDate": null,
-    "updatedAt": "2026-06-11T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-184773",
-    "slug": "jnet21-184773",
-    "title": "外国人介護人材雇用緊急支援事業について（射水市）",
-    "overview": "本市では、介護サービス事業者が新たに雇用する外国人介護人材に係る経費を支援し、雇用にかかる負担を軽減することで、介護サービスの提供に必要な人材の確保と定着を図り、継続的に補助することにより、介護サービス事業者の外国人材の雇用を支援します。申請期間：補助対象経費が上限額に達した時点又は、令和9年3月31日まで募集期間～2027年3月31日",
-    "region": "prefecture",
-    "prefectures": [
-      "富山県"
-    ],
-    "status": "upcoming",
-    "industries": [],
-    "purposes": [
-      "人材育成"
-    ],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": "2027-03-31",
-    "endDate": "2027-03-31",
-    "updatedAt": "2026-06-10T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-184785",
-    "slug": "jnet21-184785",
-    "title": "富田林市ツアー造成促進事業補助金のご案内",
-    "overview": "本市における観光振興や地域経済の活性化につなげるため、市内の観光関連施設等の周遊を目的とした観光ツアー造成について支援を行う「富田林市ツアー造成促進補助金」のご案内です。実施期間：令和9年3月31日まで※令和9年4月1日以降に実施予定のツアーでの申請については事前に商工観光課までご相談ください。申請期限：ツアー催行日から起算して30日前まで",
-    "region": "prefecture",
-    "prefectures": [
-      "大阪府"
-    ],
-    "status": "unknown",
-    "industries": [],
-    "purposes": [],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": null,
-    "endDate": null,
-    "updatedAt": "2026-06-10T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-184788",
-    "slug": "jnet21-184788",
-    "title": "事業者向け支援制度（京都市）",
-    "overview": "事業者の皆様に対する京都市及び国・京都府の主な支援制度をまとめました。・京都市の支援制度・京都府の支援制度・国等の支援制度・経営相談窓口",
-    "region": "prefecture",
-    "prefectures": [
-      "京都府"
-    ],
-    "status": "unknown",
-    "industries": [],
-    "purposes": [],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": null,
-    "endDate": null,
-    "updatedAt": "2026-06-10T00:00:00.000Z"
-  },
-  {
-    "id": "jnet21-184801",
-    "slug": "jnet21-184801",
-    "title": "原油価格・物価高騰等に関する相談窓口・支援情報サイト「支援制度」（愛媛県）",
-    "overview": "【支援制度】・原材料や原油価格の高騰に関する支援制度を探したい・資金繰りのために融資を受けたい・設備投資・販路開拓がしたい・農林漁業者向けの制度を探したい",
-    "region": "prefecture",
-    "prefectures": [
-      "愛媛県"
-    ],
-    "status": "unknown",
-    "industries": [],
-    "purposes": [
-      "設備投資",
-      "販路拡大"
-    ],
-    "upperLimit": null,
-    "isForSME": true,
-    "source": "jnet21",
-    "startDate": null,
-    "endDate": null,
-    "updatedAt": "2026-06-10T00:00:00.000Z"
   }
 ]

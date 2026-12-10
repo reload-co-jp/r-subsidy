@@ -1,0 +1,30 @@
+{
+  "overview": "日向市では、市内で新たに創業する方に対し、創業にかかる経費の一部を助成します。補助件数：20件程度申請方法ほか詳細情報は、「詳細情報を見る」からご確認ください。募集期間2026年4月1日～",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>日向市では、市内で新たに創業する方に対し、創業にかかる経費の一部を助成します。補助件数：20件程度申請方法ほか詳細情報は、「詳細情報を見る」からご確認ください。募集期間2026年4月1日～</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：起業・創業、経営改善・経営強化</li><li>業種：指定無し</li><li>地域：宮崎県</li><li>実施機関：日向市</li><li>J-Net21掲載日：2026-12-10</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/198042\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "宮崎県"
+  ],
+  "industries": [],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [
+    "創業"
+  ],
+  "usePurpose": "起業・創業、経営改善・経営強化",
+  "status": "open",
+  "workflow": "日向市",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": "2026-04-01",
+  "endDate": null,
+  "referenceUrl": "https://www.hyugacity.jp/kiji003925/index.html",
+  "updatedAt": "2026-12-10T00:00:00.000Z",
+  "id": "jnet21-198042",
+  "slug": "jnet21-198042",
+  "title": "【新規創業者向け】新たに創業する方に対して創業にかかる経費の一部を助成します（日向市）",
+  "source": "jnet21"
+}

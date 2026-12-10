@@ -1,0 +1,31 @@
+{
+  "overview": "滋賀県では、最低賃金の引上げに向けた環境を整備するため、生産性の向上と最低賃金の引上げを目指す県内中小企業等に対し、国の「業務改善助成金」に上乗せして支援します。申請期限：令和9年3月5日（金曜日）申請方法ほか詳細情報は、「詳細情報を見る」からご確認ください。募集期間～2027年3月5日",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>滋賀県では、最低賃金の引上げに向けた環境を整備するため、生産性の向上と最低賃金の引上げを目指す県内中小企業等に対し、国の「業務改善助成金」に上乗せして支援します。申請期限：令和9年3月5日（金曜日）申請方法ほか詳細情報は、「詳細情報を見る」からご確認ください。募集期間～2027年3月5日</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：生産性向上・IT化、経営改善・経営強化</li><li>業種：指定無し</li><li>地域：滋賀県</li><li>実施機関：滋賀県</li><li>J-Net21掲載日：2026-12-09</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/197993\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "滋賀県"
+  ],
+  "industries": [],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [
+    "設備投資",
+    "デジタル化"
+  ],
+  "usePurpose": "生産性向上・IT化、経営改善・経営強化",
+  "status": "open",
+  "workflow": "滋賀県",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": null,
+  "endDate": "2027-03-05",
+  "referenceUrl": "https://www.pref.shiga.lg.jp/fe00/28970.html",
+  "updatedAt": "2026-12-09T00:00:00.000Z",
+  "id": "jnet21-197993",
+  "slug": "jnet21-197993",
+  "title": "滋賀県業務改善・賃上げ支援事業補助金",
+  "source": "jnet21"
+}

@@ -1,0 +1,31 @@
+{
+  "overview": "本事業は、中小企業者等が自社の企業秘密や個人情報等を保護する観点から構築したサイバーセキュリティ対策を実施するための設備等の導入を支援します。受付期間（第3回）：令和9年1月8日（金）9：00～1月15日（金）17：00（予定）申請方法ほか詳細情報は、「詳細情報を見る」からご確認ください。募集期間2027年1月8日～2027年1月15日",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>本事業は、中小企業者等が自社の企業秘密や個人情報等を保護する観点から構築したサイバーセキュリティ対策を実施するための設備等の導入を支援します。受付期間（第3回）：令和9年1月8日（金）9：00～1月15日（金）17：00（予定）申請方法ほか詳細情報は、「詳細情報を見る」からご確認ください。募集期間2027年1月8日～2027年1月15日</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：生産性向上・IT化、経営改善・経営強化、設備投資</li><li>業種：指定無し</li><li>地域：東京都</li><li>実施機関：公益財団法人 東京都中小企業振興公社</li><li>J-Net21掲載日：2026-12-10</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/198087\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "tokyo",
+  "prefectures": [
+    "東京都"
+  ],
+  "industries": [],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [
+    "設備投資",
+    "デジタル化"
+  ],
+  "usePurpose": "生産性向上・IT化、経営改善・経営強化、設備投資",
+  "status": "upcoming",
+  "workflow": "公益財団法人 東京都中小企業振興公社",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": "2027-01-08",
+  "endDate": "2027-01-15",
+  "referenceUrl": "https://www.tokyo-kosha.or.jp/support/josei/setsubijosei/cyber.html",
+  "updatedAt": "2026-12-10T00:00:00.000Z",
+  "id": "jnet21-198087",
+  "slug": "jnet21-198087",
+  "title": "サイバーセキュリティ対策促進助成金（公益財団法人 東京都中小企業振興公社）",
+  "source": "jnet21"
+}

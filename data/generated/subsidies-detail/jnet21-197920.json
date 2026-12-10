@@ -1,0 +1,31 @@
+{
+  "overview": "富山市では、企業の新技術の開発を促進し、新技術に基づく新商品の市場の創出を支援するため、新商品の見本市への出品費用及び広告宣伝費用について、助成金を交付します。申請期限：令和9年3月31日募集期間2026年4月1日～2027年3月31日",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>富山市では、企業の新技術の開発を促進し、新技術に基づく新商品の市場の創出を支援するため、新商品の見本市への出品費用及び広告宣伝費用について、助成金を交付します。申請期限：令和9年3月31日募集期間2026年4月1日～2027年3月31日</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：販路開拓、研究・商品開発、経営改善・経営強化</li><li>業種：指定無し</li><li>地域：富山県</li><li>実施機関：富山市</li><li>J-Net21掲載日：2026-12-09</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/197920\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "富山県"
+  ],
+  "industries": [],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [
+    "販路拡大",
+    "研究開発"
+  ],
+  "usePurpose": "販路開拓、研究・商品開発、経営改善・経営強化",
+  "status": "upcoming",
+  "workflow": "富山市",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": "2027-03-31",
+  "endDate": "2027-03-31",
+  "referenceUrl": "https://www.city.toyama.lg.jp/business/kigyoshien/1010594/1005678.html",
+  "updatedAt": "2026-12-09T00:00:00.000Z",
+  "id": "jnet21-197920",
+  "slug": "jnet21-197920",
+  "title": "富山市ベンチャー企業等新商品市場創出促進助成金のご案内",
+  "source": "jnet21"
+}

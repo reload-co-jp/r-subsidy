@@ -1,0 +1,33 @@
+{
+  "overview": "玉城町では、農作業機械の修理費用の一部を支援しています。申請期限：令和8年12月25日（金曜日）募集期間2026年11月9日～2026年12月25日",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>玉城町では、農作業機械の修理費用の一部を支援しています。申請期限：令和8年12月25日（金曜日）募集期間2026年11月9日～2026年12月25日</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：経営改善・経営強化、設備投資</li><li>業種：農業，林業</li><li>地域：三重県</li><li>実施機関：玉城町</li><li>J-Net21掲載日：2026-12-10</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/198061\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "三重県"
+  ],
+  "industries": [
+    "農業",
+    "林業"
+  ],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [
+    "設備投資"
+  ],
+  "usePurpose": "経営改善・経営強化、設備投資",
+  "status": "upcoming",
+  "workflow": "玉城町",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": "2026-12-25",
+  "endDate": "2026-12-25",
+  "referenceUrl": "https://kizuna.town.tamaki.mie.jp/sangyobusiness/noringyo/nogyo/R8nosagyokikaihojyokin.html",
+  "updatedAt": "2026-12-10T00:00:00.000Z",
+  "id": "jnet21-198061",
+  "slug": "jnet21-198061",
+  "title": "玉城町農作業機械修繕費支援事業補助金について",
+  "source": "jnet21"
+}

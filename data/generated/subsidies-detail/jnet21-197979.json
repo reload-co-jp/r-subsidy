@@ -1,0 +1,28 @@
+{
+  "overview": "中小企業等の負担を軽減し、経営基盤の強化を図るため、中小企業等が金融機関から融資を受ける場合における、その信用保証料の一部を助成します。申請期限：当該融資実行日（信用保証料を分割して支払う場合にあっては、当該信用保証料を支払った日）の属する年度末（3月31日）まで",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>中小企業等の負担を軽減し、経営基盤の強化を図るため、中小企業等が金融機関から融資を受ける場合における、その信用保証料の一部を助成します。申請期限：当該融資実行日（信用保証料を分割して支払う場合にあっては、当該信用保証料を支払った日）の属する年度末（3月31日）まで</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：経営改善・経営強化</li><li>業種：指定無し</li><li>地域：滋賀県</li><li>実施機関：栗東市</li><li>J-Net21掲載日：2026-12-09</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/197979\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "滋賀県"
+  ],
+  "industries": [],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [],
+  "usePurpose": "経営改善・経営強化",
+  "status": "unknown",
+  "workflow": "栗東市",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": null,
+  "endDate": null,
+  "referenceUrl": "https://www.city.ritto.lg.jp/soshiki/kankyokeizai/shoukoukankourousei/syoukougyou/shienseido/3496.html",
+  "updatedAt": "2026-12-09T00:00:00.000Z",
+  "id": "jnet21-197979",
+  "slug": "jnet21-197979",
+  "title": "栗東市中小企業等信用保証料助成金交付制度",
+  "source": "jnet21"
+}

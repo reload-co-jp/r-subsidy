@@ -48,13 +48,13 @@
     "創業"
   ],
   "usePurpose": "人材育成を行いたい / 雇用・職場環境を改善したい",
-  "status": "closed",
+  "status": "open",
   "workflow": "成田空港の次代を担う若者の奨学金返還支援事業補助金",
   "subsidizedRate": "1/2",
   "upperLimit": "0円",
   "lowerLimit": null,
   "startDate": "2026-09-30",
-  "endDate": "2026-11-30",
+  "endDate": "2027-03-31",
   "source": "jgrants",
   "referenceUrl": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003aZqLUAU",
   "updatedAt": "2026-09-30T07:10:25.759Z"

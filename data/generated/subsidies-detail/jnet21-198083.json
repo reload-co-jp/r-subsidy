@@ -1,0 +1,30 @@
+{
+  "overview": "特産品を新たに開発もしくは既存商品を改良又は量産化する事業に対して補助する事業です。積極的な新商品の開発や既存商品の改良を応援します！申請期限：1月末募集期間～2027年1月31日",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>特産品を新たに開発もしくは既存商品を改良又は量産化する事業に対して補助する事業です。積極的な新商品の開発や既存商品の改良を応援します！申請期限：1月末募集期間～2027年1月31日</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：研究・商品開発、経営改善・経営強化</li><li>業種：指定無し</li><li>地域：高知県</li><li>実施機関：田野町</li><li>J-Net21掲載日：2026-12-10</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/198083\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "高知県"
+  ],
+  "industries": [],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [
+    "研究開発"
+  ],
+  "usePurpose": "研究・商品開発、経営改善・経営強化",
+  "status": "open",
+  "workflow": "田野町",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": null,
+  "endDate": "2027-01-31",
+  "referenceUrl": "https://tanocho.jp/life/detail.php?hdnKey=460",
+  "updatedAt": "2026-12-10T00:00:00.000Z",
+  "id": "jnet21-198083",
+  "slug": "jnet21-198083",
+  "title": "田野町特産品開発支援事業費補助金について",
+  "source": "jnet21"
+}
