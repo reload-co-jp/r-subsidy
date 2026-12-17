@@ -1,0 +1,31 @@
+{
+  "overview": "市内に事業所を有する中小事業者が行う新技術や新商品、新サービスの開発に要する経費の一部を市が補助します。新技術や新商品を開発するための試作や調査分析、改良のほか、開発した新技術、新商品の販路拡大にご活用ください。また、ふるさと納税返礼品の開発に取り組む事業に対し、補助上限額を上乗せして支援します。申請期限（事業承認）：事業実施の14日前まで",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>市内に事業所を有する中小事業者が行う新技術や新商品、新サービスの開発に要する経費の一部を市が補助します。新技術や新商品を開発するための試作や調査分析、改良のほか、開発した新技術、新商品の販路拡大にご活用ください。また、ふるさと納税返礼品の開発に取り組む事業に対し、補助上限額を上乗せして支援します。申請期限（事業承認）：事業実施の14日前まで</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：販路開拓、研究・商品開発、経営改善・経営強化</li><li>業種：指定無し</li><li>地域：秋田県</li><li>実施機関：大館市</li><li>J-Net21掲載日：2026-12-14</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/198220\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "秋田県"
+  ],
+  "industries": [],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [
+    "販路拡大",
+    "研究開発"
+  ],
+  "usePurpose": "販路開拓、研究・商品開発、経営改善・経営強化",
+  "status": "unknown",
+  "workflow": "大館市",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": null,
+  "endDate": null,
+  "referenceUrl": "https://www.city.odate.lg.jp/city/soshiki/shokou/p7200",
+  "updatedAt": "2026-12-14T00:00:00.000Z",
+  "id": "jnet21-198220",
+  "slug": "jnet21-198220",
+  "title": "大館市新技術・新商品開発等支援事業",
+  "source": "jnet21"
+}

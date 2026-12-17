@@ -1,0 +1,33 @@
+{
+  "overview": "町では、近年の気候変動による農作物の生産量・品質の低下の被害状況を踏まえ、農業者に対し、高温対策もしくは寒冷対策に必要な経費の一部助成を始めます。ぜひご活用ください。",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>町では、近年の気候変動による農作物の生産量・品質の低下の被害状況を踏まえ、農業者に対し、高温対策もしくは寒冷対策に必要な経費の一部助成を始めます。ぜひご活用ください。</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：経営改善・経営強化</li><li>業種：農業，林業</li><li>地域：栃木県</li><li>実施機関：益子町</li><li>J-Net21掲載日：2026-12-14</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/198264\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "栃木県"
+  ],
+  "industries": [
+    "農業",
+    "林業"
+  ],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [
+    "設備投資"
+  ],
+  "usePurpose": "経営改善・経営強化",
+  "status": "unknown",
+  "workflow": "益子町",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": null,
+  "endDate": null,
+  "referenceUrl": "https://www.town.mashiko.lg.jp/page/page004661.html",
+  "updatedAt": "2026-12-14T00:00:00.000Z",
+  "id": "jnet21-198264",
+  "slug": "jnet21-198264",
+  "title": "益子町高温寒冷対策農業用資材購入費補助金について",
+  "source": "jnet21"
+}

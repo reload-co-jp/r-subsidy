@@ -1,0 +1,31 @@
+{
+  "overview": "山形県において令和8年11月20日から21日の降雪被害による農作物への影響に対応するため、支援が実施されることになり、需要調査を行います。相談期限：令和8年12月25日（金曜日）募集期間～2026年12月25日",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>山形県において令和8年11月20日から21日の降雪被害による農作物への影響に対応するため、支援が実施されることになり、需要調査を行います。相談期限：令和8年12月25日（金曜日）募集期間～2026年12月25日</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：被災事業者支援</li><li>業種：農業，林業</li><li>地域：山形県</li><li>実施機関：米沢市</li><li>J-Net21掲載日：2026-12-16</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/198504\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "山形県"
+  ],
+  "industries": [
+    "農業",
+    "林業"
+  ],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [],
+  "usePurpose": "被災事業者支援",
+  "status": "upcoming",
+  "workflow": "米沢市",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": "2026-12-25",
+  "endDate": null,
+  "referenceUrl": "https://www.city.yonezawa.yamagata.jp/soshiki/5/1021/3/9810.html",
+  "updatedAt": "2026-12-16T00:00:00.000Z",
+  "id": "jnet21-198504",
+  "slug": "jnet21-198504",
+  "title": "【要望調査】山形県農林水産物等災害対策事業について（米沢市）",
+  "source": "jnet21"
+}

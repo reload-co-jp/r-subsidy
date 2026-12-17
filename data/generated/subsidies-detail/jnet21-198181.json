@@ -1,0 +1,31 @@
+{
+  "overview": "本町における雇用の場の創出や定住促進、また地域経済の活性化を図るため、起業整備に要する費用の一部を助成します。",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>本町における雇用の場の創出や定住促進、また地域経済の活性化を図るため、起業整備に要する費用の一部を助成します。</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：起業・創業、人材育成・雇用、地域活性化、経営改善・経営強化</li><li>業種：指定無し</li><li>地域：岡山県</li><li>実施機関：奈義町</li><li>J-Net21掲載日：2026-12-11</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/198181\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "岡山県"
+  ],
+  "industries": [],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [
+    "人材育成",
+    "創業"
+  ],
+  "usePurpose": "起業・創業、人材育成・雇用、地域活性化、経営改善・経営強化",
+  "status": "unknown",
+  "workflow": "奈義町",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": null,
+  "endDate": null,
+  "referenceUrl": "https://www.town.nagi.okayama.jp/gyousei/nourin_jigyousha/shoukougyou/hojo_shien/kigyousha_shien.html",
+  "updatedAt": "2026-12-11T00:00:00.000Z",
+  "id": "jnet21-198181",
+  "slug": "jnet21-198181",
+  "title": "起業者支援事業（奈義町）",
+  "source": "jnet21"
+}

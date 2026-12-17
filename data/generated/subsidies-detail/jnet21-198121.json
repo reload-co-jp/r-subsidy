@@ -1,0 +1,31 @@
+{
+  "overview": "三宅町では、環境に配慮した持続可能な農業を推進するため、農業用廃プラスチックの適正処分を支援します。",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>三宅町では、環境に配慮した持続可能な農業を推進するため、農業用廃プラスチックの適正処分を支援します。</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：経営改善・経営強化</li><li>業種：農業，林業</li><li>地域：奈良県</li><li>実施機関：三宅町</li><li>J-Net21掲載日：2026-12-11</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/198121\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "奈良県"
+  ],
+  "industries": [
+    "農業",
+    "林業"
+  ],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [],
+  "usePurpose": "経営改善・経営強化",
+  "status": "unknown",
+  "workflow": "三宅町",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": null,
+  "endDate": null,
+  "referenceUrl": "https://www.town.miyake.lg.jp/soshiki/4/7518.html",
+  "updatedAt": "2026-12-11T00:00:00.000Z",
+  "id": "jnet21-198121",
+  "slug": "jnet21-198121",
+  "title": "令和8年度三宅町農業用廃プラスチック適正処分支援事業補助金の交付について",
+  "source": "jnet21"
+}

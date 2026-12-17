@@ -1,0 +1,32 @@
+{
+  "overview": "市民および市内従事者が高度なIT資格を取得する際の経費の一部を補助することにより、高付加価値を持つIT人材育成の環境整備を進め、域内の労働生産性向上や既存ビジネスの高度化、地域経済の発展を図ることを目的としています。申請受付期間：令和8年12月28日（月曜日）募集期間2026年7月27日～2026年12月28日",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>市民および市内従事者が高度なIT資格を取得する際の経費の一部を補助することにより、高付加価値を持つIT人材育成の環境整備を進め、域内の労働生産性向上や既存ビジネスの高度化、地域経済の発展を図ることを目的としています。申請受付期間：令和8年12月28日（月曜日）募集期間2026年7月27日～2026年12月28日</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：人材育成・雇用、生産性向上・IT化、経営改善・経営強化</li><li>業種：指定無し</li><li>地域：沖縄県</li><li>実施機関：那覇市</li><li>J-Net21掲載日：2026-12-11</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/198174\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "沖縄県"
+  ],
+  "industries": [],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [
+    "設備投資",
+    "人材育成",
+    "デジタル化"
+  ],
+  "usePurpose": "人材育成・雇用、生産性向上・IT化、経営改善・経営強化",
+  "status": "upcoming",
+  "workflow": "那覇市",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": "2026-12-28",
+  "endDate": "2026-12-28",
+  "referenceUrl": "https://www.city.naha.okinawa.jp/business/koyou-syuurou/1003550/1007179.html",
+  "updatedAt": "2026-12-11T00:00:00.000Z",
+  "id": "jnet21-198174",
+  "slug": "jnet21-198174",
+  "title": "那覇市高度IT資格取得等支援事業補助金",
+  "source": "jnet21"
+}

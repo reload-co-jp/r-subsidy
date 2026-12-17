@@ -1,0 +1,33 @@
+{
+  "overview": "本市の特徴的な産業である「製造業」と「医療・福祉業」の異業種連携を促進し、医療福祉現場の課題解決と産業振興を図るため、市内中小企業による医療機器等の研究開発又は試作品製作に係る経費の一部を支援します。申請期限：令和8年12月28日（月曜日）必着募集期間～2026年12月28日",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>本市の特徴的な産業である「製造業」と「医療・福祉業」の異業種連携を促進し、医療福祉現場の課題解決と産業振興を図るため、市内中小企業による医療機器等の研究開発又は試作品製作に係る経費の一部を支援します。申請期限：令和8年12月28日（月曜日）必着募集期間～2026年12月28日</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：研究・商品開発、経営改善・経営強化</li><li>業種：製造業 医療，福祉</li><li>地域：岡山県</li><li>実施機関：倉敷市</li><li>J-Net21掲載日：2026-12-11</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/198183\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "岡山県"
+  ],
+  "industries": [
+    "製造業 医療",
+    "福祉"
+  ],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [
+    "研究開発"
+  ],
+  "usePurpose": "研究・商品開発、経営改善・経営強化",
+  "status": "upcoming",
+  "workflow": "倉敷市",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": "2026-12-28",
+  "endDate": "2026-12-28",
+  "referenceUrl": "https://www.city.kurashiki.okayama.jp/business/industry/1012617/1005447.html",
+  "updatedAt": "2026-12-11T00:00:00.000Z",
+  "id": "jnet21-198183",
+  "slug": "jnet21-198183",
+  "title": "医工連携推進事業（倉敷市）",
+  "source": "jnet21"
+}

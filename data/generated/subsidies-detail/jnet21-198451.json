@@ -1,0 +1,30 @@
+{
+  "overview": "従業員（市内在住者）の資格取得に係る経費を負担している事業者に対して、その費用の一部を助成します。申請期間：当該年度の4月1日から翌年の2月28日まで募集期間2026年4月1日～2027年2月28日",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>従業員（市内在住者）の資格取得に係る経費を負担している事業者に対して、その費用の一部を助成します。申請期間：当該年度の4月1日から翌年の2月28日まで募集期間2026年4月1日～2027年2月28日</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：人材育成・雇用、経営改善・経営強化</li><li>業種：指定無し</li><li>地域：秋田県</li><li>実施機関：潟上市</li><li>J-Net21掲載日：2026-12-16</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/198451\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "秋田県"
+  ],
+  "industries": [],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [
+    "人材育成"
+  ],
+  "usePurpose": "人材育成・雇用、経営改善・経営強化",
+  "status": "open",
+  "workflow": "潟上市",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": "2026-04-01",
+  "endDate": "2027-02-28",
+  "referenceUrl": "https://www.city.katagami.lg.jp/soshiki/sangyoushinkoubu/shoukoukankoushinkouka/kigyoushien/tyuusyoukigyoutoushien/4117.html",
+  "updatedAt": "2026-12-16T00:00:00.000Z",
+  "id": "jnet21-198451",
+  "slug": "jnet21-198451",
+  "title": "ワーキングスキルアップ支援助成金（潟上市）",
+  "source": "jnet21"
+}

@@ -1,0 +1,38 @@
+{
+  "overview": "市内の空き店舗等を利用して起業しようとする方又は既存店舗の事業を先代から承継して事業を継続しようとする方が行う店舗改装等の工事費用の一部を補助します。また、営業開始後には当該店舗の賃貸借費用の一部も補助します。申請期限：概ね工事着工予定の10日前まで",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>市内の空き店舗等を利用して起業しようとする方又は既存店舗の事業を先代から承継して事業を継続しようとする方が行う店舗改装等の工事費用の一部を補助します。また、営業開始後には当該店舗の賃貸借費用の一部も補助します。申請期限：概ね工事着工予定の10日前まで</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：起業・創業、事業承継、経営改善・経営強化</li><li>業種：卸売業，小売業 宿泊業，飲食サービス業 医療，福祉 教育，学習支援業 生活関連サービス業，娯楽業</li><li>地域：栃木県</li><li>実施機関：日光市</li><li>J-Net21掲載日：2026-12-14</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/198261\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "栃木県"
+  ],
+  "industries": [
+    "卸売業",
+    "小売業 宿泊業",
+    "飲食サービス業 医療",
+    "福祉 教育",
+    "学習支援業 生活関連サービス業",
+    "娯楽業"
+  ],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [
+    "事業承継",
+    "創業"
+  ],
+  "usePurpose": "起業・創業、事業承継、経営改善・経営強化",
+  "status": "unknown",
+  "workflow": "日光市",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": null,
+  "endDate": null,
+  "referenceUrl": "https://www.city.nikko.lg.jp/soshiki/6/1029/5/1/11730.html",
+  "updatedAt": "2026-12-14T00:00:00.000Z",
+  "id": "jnet21-198261",
+  "slug": "jnet21-198261",
+  "title": "起業者・事業承継者支援事業費補助金（日光市）",
+  "source": "jnet21"
+}

@@ -1,0 +1,31 @@
+{
+  "overview": "物価等の高騰により経営に影響を受けている市内の中小企業等に対し、経営の維持と健全な地域経済の循環を図ることを目的に、給付金を支給します。申請期限：令和9年1月15日（金曜日）募集期間2026年9月14日～2027年1月15日",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>物価等の高騰により経営に影響を受けている市内の中小企業等に対し、経営の維持と健全な地域経済の循環を図ることを目的に、給付金を支給します。申請期限：令和9年1月15日（金曜日）募集期間2026年9月14日～2027年1月15日</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：経営改善・経営強化</li><li>業種：製造業 建設業 卸売業，小売業 サービス業（他に分類されないもの）</li><li>地域：秋田県</li><li>実施機関：大仙市</li><li>J-Net21掲載日：2026-12-14</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/198217\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "秋田県"
+  ],
+  "industries": [
+    "製造業 建設業 卸売業",
+    "小売業 サービス業（他に分類されないもの）"
+  ],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [],
+  "usePurpose": "経営改善・経営強化",
+  "status": "upcoming",
+  "workflow": "大仙市",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": "2027-01-15",
+  "endDate": "2027-01-15",
+  "referenceUrl": "https://www.city.daisen.lg.jp/archive/p20260904113415",
+  "updatedAt": "2026-12-14T00:00:00.000Z",
+  "id": "jnet21-198217",
+  "slug": "jnet21-198217",
+  "title": "【要件拡充・期限延長】大仙市中小企業等物価高騰対策支援給付金",
+  "source": "jnet21"
+}

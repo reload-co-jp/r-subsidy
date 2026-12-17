@@ -1,0 +1,35 @@
+{
+  "overview": "雲南市では、市外からの人材確保を支援し、人材不足解消およびUIターン促進を図ることを目的とした「雲南市企業人材確保支援事業」を実施しています。業界全体で積極的に人材確保に取り組んでいる人材不足業種を営む事業主に対して、UIターン者、市内転居者、市外事業所からの転職者の採用時に支給された入社支度金等を助成します。",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>雲南市では、市外からの人材確保を支援し、人材不足解消およびUIターン促進を図ることを目的とした「雲南市企業人材確保支援事業」を実施しています。業界全体で積極的に人材確保に取り組んでいる人材不足業種を営む事業主に対して、UIターン者、市内転居者、市外事業所からの転職者の採用時に支給された入社支度金等を助成します。</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：人材育成・雇用、経営改善・経営強化</li><li>業種：製造業 建設業 宿泊業，飲食サービス業 運輸業，郵便業 情報通信業 医療，福祉</li><li>地域：島根県</li><li>実施機関：雲南市</li><li>J-Net21掲載日：2026-12-14</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/198226\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "島根県"
+  ],
+  "industries": [
+    "製造業 建設業 宿泊業",
+    "飲食サービス業 運輸業",
+    "郵便業 情報通信業 医療",
+    "福祉"
+  ],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [
+    "人材育成"
+  ],
+  "usePurpose": "人材育成・雇用、経営改善・経営強化",
+  "status": "unknown",
+  "workflow": "雲南市",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": null,
+  "endDate": null,
+  "referenceUrl": "https://www.city.unnan.shimane.jp/unnan/sangyou/syoukou/kigyou/2022-0413-1435-153.html",
+  "updatedAt": "2026-12-14T00:00:00.000Z",
+  "id": "jnet21-198226",
+  "slug": "jnet21-198226",
+  "title": "雲南市企業人材確保支援事業交付金について",
+  "source": "jnet21"
+}

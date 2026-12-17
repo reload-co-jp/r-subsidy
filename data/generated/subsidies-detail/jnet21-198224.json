@@ -1,0 +1,30 @@
+{
+  "overview": "静岡県制度「開業パワーアップ支援資金」を借り受けて、焼津市内で事業を営む（営もうとする）方を対象に、借入日から当初1年間に支払った利子相当額分を利子補給として事業者本人へ交付します。申請期限：2027年1月29日募集期間～2027年1月29日",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>静岡県制度「開業パワーアップ支援資金」を借り受けて、焼津市内で事業を営む（営もうとする）方を対象に、借入日から当初1年間に支払った利子相当額分を利子補給として事業者本人へ交付します。申請期限：2027年1月29日募集期間～2027年1月29日</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：起業・創業、経営改善・経営強化</li><li>業種：指定無し</li><li>地域：静岡県</li><li>実施機関：焼津市</li><li>J-Net21掲載日：2026-12-14</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/198224\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "静岡県"
+  ],
+  "industries": [],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [
+    "創業"
+  ],
+  "usePurpose": "起業・創業、経営改善・経営強化",
+  "status": "upcoming",
+  "workflow": "焼津市",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": "2027-01-29",
+  "endDate": "2027-01-29",
+  "referenceUrl": "https://www.city.yaizu.lg.jp/business/kigyo-shien/yushi/yushi-seido/kaigyou-powerup.html",
+  "updatedAt": "2026-12-14T00:00:00.000Z",
+  "id": "jnet21-198224",
+  "slug": "jnet21-198224",
+  "title": "焼津市開業パワーアップ支援資金融資利子補給制度",
+  "source": "jnet21"
+}

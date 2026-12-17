@@ -1,0 +1,31 @@
+{
+  "overview": "農業用生産資材価格の高騰により影響を受ける農業者等の皆さまへ補助金を交付します。受付期間（予定）：令和8年9月28日（月）～令和8年12月31日（木）申請方法ほか詳細情報は、「詳細情報を見る」からご確認ください。募集期間2026年9月28日～2026年12月31日",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>農業用生産資材価格の高騰により影響を受ける農業者等の皆さまへ補助金を交付します。受付期間（予定）：令和8年9月28日（月）～令和8年12月31日（木）申請方法ほか詳細情報は、「詳細情報を見る」からご確認ください。募集期間2026年9月28日～2026年12月31日</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：経営改善・経営強化</li><li>業種：農業，林業</li><li>地域：長野県</li><li>実施機関：長野県</li><li>J-Net21掲載日：2026-12-17</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/198428\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "長野県"
+  ],
+  "industries": [
+    "農業",
+    "林業"
+  ],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [],
+  "usePurpose": "経営改善・経営強化",
+  "status": "open",
+  "workflow": "長野県",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": "2026-09-28",
+  "endDate": "2026-12-31",
+  "referenceUrl": "https://nagano-nogyo-shizai.com/",
+  "updatedAt": "2026-12-17T00:00:00.000Z",
+  "id": "jnet21-198428",
+  "slug": "jnet21-198428",
+  "title": "長野県農業用生産資材価格高騰対策事業",
+  "source": "jnet21"
+}

@@ -1,0 +1,31 @@
+{
+  "overview": "中小企業で働く従業員の福祉の増進と雇用の安定を図るため、独立行政法人勤労者退職金共済機構の中小企業退職金共済制度に新規に加入した従業員がいる企業へ助成金を支給しています。申請受付期間：令和8年12月1日（火曜日）～12月25日（金曜日）申請方法ほか詳細情報は、「詳細情報を見る」からご確認ください。募集期間2026年12月1日～2026年12月25日",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>中小企業で働く従業員の福祉の増進と雇用の安定を図るため、独立行政法人勤労者退職金共済機構の中小企業退職金共済制度に新規に加入した従業員がいる企業へ助成金を支給しています。申請受付期間：令和8年12月1日（火曜日）～12月25日（金曜日）申請方法ほか詳細情報は、「詳細情報を見る」からご確認ください。募集期間2026年12月1日～2026年12月25日</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：人材育成・雇用、経営改善・経営強化</li><li>業種：指定無し</li><li>地域：群馬県</li><li>実施機関：太田市</li><li>J-Net21掲載日：2026-12-16</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/198484\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "群馬県"
+  ],
+  "industries": [],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [
+    "人材育成",
+    "創業"
+  ],
+  "usePurpose": "人材育成・雇用、経営改善・経営強化",
+  "status": "open",
+  "workflow": "太田市",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": "2026-12-01",
+  "endDate": "2026-12-25",
+  "referenceUrl": "https://www.city.ota.gunma.jp/page/2644.html",
+  "updatedAt": "2026-12-16T00:00:00.000Z",
+  "id": "jnet21-198484",
+  "slug": "jnet21-198484",
+  "title": "太田市中小企業退職金共済制度加入促進助成金",
+  "source": "jnet21"
+}

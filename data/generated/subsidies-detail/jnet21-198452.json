@@ -1,0 +1,32 @@
+{
+  "overview": "市内事業者が自社製品や商品をECサイトを活用し販路拡大を図ることに対して補助します。申請期間：当該年度の4月1日から翌年の2月28日まで募集期間2026年4月1日～2027年2月28日",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>市内事業者が自社製品や商品をECサイトを活用し販路拡大を図ることに対して補助します。申請期間：当該年度の4月1日から翌年の2月28日まで募集期間2026年4月1日～2027年2月28日</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：生産性向上・IT化、販路開拓、経営改善・経営強化</li><li>業種：指定無し</li><li>地域：秋田県</li><li>実施機関：潟上市</li><li>J-Net21掲載日：2026-12-16</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/198452\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "秋田県"
+  ],
+  "industries": [],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [
+    "設備投資",
+    "販路拡大",
+    "デジタル化"
+  ],
+  "usePurpose": "生産性向上・IT化、販路開拓、経営改善・経営強化",
+  "status": "open",
+  "workflow": "潟上市",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": "2026-04-01",
+  "endDate": "2027-02-28",
+  "referenceUrl": "https://www.city.katagami.lg.jp/soshiki/sangyoushinkoubu/shoukoukankoushinkouka/kigyoushien/tyuusyoukigyoutoushien/4092.html",
+  "updatedAt": "2026-12-16T00:00:00.000Z",
+  "id": "jnet21-198452",
+  "slug": "jnet21-198452",
+  "title": "事業者ECサイト活用補助金（潟上市）",
+  "source": "jnet21"
+}

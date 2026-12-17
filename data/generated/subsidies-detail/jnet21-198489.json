@@ -1,0 +1,31 @@
+{
+  "overview": "男性の育児参加の促進と女性の活躍を推進し、安定した雇用を創出するため、育児休業等を取得した労働者を雇用する中小企業者に対し、助成金を交付します。申請期間：対象となる労働者が職場復帰して1月を経過した日から2月以内",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>男性の育児参加の促進と女性の活躍を推進し、安定した雇用を創出するため、育児休業等を取得した労働者を雇用する中小企業者に対し、助成金を交付します。申請期間：対象となる労働者が職場復帰して1月を経過した日から2月以内</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：環境・省エネ・SDGs、経営改善・経営強化</li><li>業種：指定無し</li><li>地域：鹿児島県</li><li>実施機関：いちき串木野市</li><li>J-Net21掲載日：2026-12-16</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/198489\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "鹿児島県"
+  ],
+  "industries": [],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [
+    "人材育成",
+    "省エネ"
+  ],
+  "usePurpose": "環境・省エネ・SDGs、経営改善・経営強化",
+  "status": "unknown",
+  "workflow": "いちき串木野市",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": null,
+  "endDate": null,
+  "referenceUrl": "https://www.city.ichikikushikino.lg.jp/kodomo1/ikubosu_jyoseikin.html",
+  "updatedAt": "2026-12-16T00:00:00.000Z",
+  "id": "jnet21-198489",
+  "slug": "jnet21-198489",
+  "title": "イクボス企業応援助成金（いちき串木野市）",
+  "source": "jnet21"
+}

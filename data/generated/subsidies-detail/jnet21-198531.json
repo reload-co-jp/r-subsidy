@@ -1,0 +1,31 @@
+{
+  "overview": "「障害者」、「ひとり親家庭の父母」を新たに雇い入れ、6か月以上継続して雇用している中小企業に奨励金を交付します。申請期限：国の助成金支給決定後、2か月以内又は令和9年3月31日のいずれか早い日申請方法ほか詳細情報は、「詳細情報を見る」からご確認ください。",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>「障害者」、「ひとり親家庭の父母」を新たに雇い入れ、6か月以上継続して雇用している中小企業に奨励金を交付します。申請期限：国の助成金支給決定後、2か月以内又は令和9年3月31日のいずれか早い日申請方法ほか詳細情報は、「詳細情報を見る」からご確認ください。</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：人材育成・雇用、環境・省エネ・SDGs、経営改善・経営強化</li><li>業種：指定無し</li><li>地域：群馬県</li><li>実施機関：前橋市</li><li>J-Net21掲載日：2026-12-17</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/198531\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "群馬県"
+  ],
+  "industries": [],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [
+    "人材育成",
+    "省エネ"
+  ],
+  "usePurpose": "人材育成・雇用、環境・省エネ・SDGs、経営改善・経営強化",
+  "status": "open",
+  "workflow": "前橋市",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": null,
+  "endDate": "2027-03-31",
+  "referenceUrl": "https://www.city.maebashi.gunma.jp/soshiki/sangyokeizai/sangyoseisaku/shinseisho/7309.html",
+  "updatedAt": "2026-12-17T00:00:00.000Z",
+  "id": "jnet21-198531",
+  "slug": "jnet21-198531",
+  "title": "前橋市障害者・ひとり親雇用奨励金の申請について",
+  "source": "jnet21"
+}

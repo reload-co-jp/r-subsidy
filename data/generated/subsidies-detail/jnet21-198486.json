@@ -1,0 +1,32 @@
+{
+  "overview": "本市では、地域農業の維持や活性化に係る課題の解決のための取り組みや、農業と福祉が連携して行う営農活動を支援しています。要件を満たす方に補助金を交付していますので、活用をご検討ください。",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>本市では、地域農業の維持や活性化に係る課題の解決のための取り組みや、農業と福祉が連携して行う営農活動を支援しています。要件を満たす方に補助金を交付していますので、活用をご検討ください。</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：経営改善・経営強化</li><li>業種：農業，林業 医療，福祉</li><li>地域：鹿児島県</li><li>実施機関：薩摩川内市</li><li>J-Net21掲載日：2026-12-16</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/198486\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "鹿児島県"
+  ],
+  "industries": [
+    "農業",
+    "林業 医療",
+    "福祉"
+  ],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [],
+  "usePurpose": "経営改善・経営強化",
+  "status": "unknown",
+  "workflow": "薩摩川内市",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": null,
+  "endDate": null,
+  "referenceUrl": "https://www.city.satsumasendai.lg.jp/soshiki/1041/1/2/1/21300.html",
+  "updatedAt": "2026-12-16T00:00:00.000Z",
+  "id": "jnet21-198486",
+  "slug": "jnet21-198486",
+  "title": "地域農業活性化・農福連携支援事業補助金のご案内（薩摩川内市）",
+  "source": "jnet21"
+}

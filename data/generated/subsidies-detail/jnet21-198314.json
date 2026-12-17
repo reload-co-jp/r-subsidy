@@ -1,0 +1,33 @@
+{
+  "overview": "生産資材価格高騰の影響を受けた農産・園芸・特産の生産者に対し、燃油、肥料などの生産資材コスト低減につながる資機材導入に必要な経費を助成します。申請期限：令和8年12月18日（金曜日）募集期間～2026年12月18日",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>生産資材価格高騰の影響を受けた農産・園芸・特産の生産者に対し、燃油、肥料などの生産資材コスト低減につながる資機材導入に必要な経費を助成します。申請期限：令和8年12月18日（金曜日）募集期間～2026年12月18日</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：経営改善・経営強化、設備投資</li><li>業種：農業，林業</li><li>地域：熊本県</li><li>実施機関：熊本県</li><li>J-Net21掲載日：2026-12-15</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/198314\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "熊本県"
+  ],
+  "industries": [
+    "農業",
+    "林業"
+  ],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [
+    "設備投資"
+  ],
+  "usePurpose": "経営改善・経営強化、設備投資",
+  "status": "upcoming",
+  "workflow": "熊本県",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": "2026-12-18",
+  "endDate": "2026-12-18",
+  "referenceUrl": "https://www.pref.kumamoto.jp/soshiki/76/274395.html",
+  "updatedAt": "2026-12-15T00:00:00.000Z",
+  "id": "jnet21-198314",
+  "slug": "jnet21-198314",
+  "title": "生産資材価格高騰の影響を受けた生産者のみなさまへ（熊本県）",
+  "source": "jnet21"
+}

@@ -1,0 +1,36 @@
+{
+  "overview": "対象地域の空き店舗・空き地を活用して営業を行う新規出店者に対し、改装費・賃借料を補助します。申請期限：事業開始（工事契約、賃貸借契約を締結する）前",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>対象地域の空き店舗・空き地を活用して営業を行う新規出店者に対し、改装費・賃借料を補助します。申請期限：事業開始（工事契約、賃貸借契約を締結する）前</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：起業・創業、経営改善・経営強化</li><li>業種：卸売業，小売業 宿泊業，飲食サービス業 医療，福祉 生活関連サービス業，娯楽業</li><li>地域：栃木県</li><li>実施機関：上三川町</li><li>J-Net21掲載日：2026-12-14</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/198259\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "栃木県"
+  ],
+  "industries": [
+    "卸売業",
+    "小売業 宿泊業",
+    "飲食サービス業 医療",
+    "福祉 生活関連サービス業",
+    "娯楽業"
+  ],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [
+    "創業"
+  ],
+  "usePurpose": "起業・創業、経営改善・経営強化",
+  "status": "unknown",
+  "workflow": "上三川町",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": null,
+  "endDate": null,
+  "referenceUrl": "https://www.town.kaminokawa.lg.jp/0261/info-0000002895-0.html",
+  "updatedAt": "2026-12-14T00:00:00.000Z",
+  "id": "jnet21-198259",
+  "slug": "jnet21-198259",
+  "title": "空き店舗等利活用促進事業補助金（上三川町）",
+  "source": "jnet21"
+}

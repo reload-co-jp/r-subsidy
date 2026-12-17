@@ -1,0 +1,33 @@
+{
+  "overview": "県内企業が、製品開発や生産性の向上等のため、首都圏の大企業等から副業や兼業の形態で人材を受け入れる場合に、受け入れ企業が負担した経費の一部を助成します。申請期限：令和9年1月末まで募集期間～2027年1月31日",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>県内企業が、製品開発や生産性の向上等のため、首都圏の大企業等から副業や兼業の形態で人材を受け入れる場合に、受け入れ企業が負担した経費の一部を助成します。申請期限：令和9年1月末まで募集期間～2027年1月31日</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：人材育成・雇用、生産性向上・IT化、研究・商品開発、経営改善・経営強化</li><li>業種：指定無し</li><li>地域：秋田県</li><li>実施機関：秋田県</li><li>J-Net21掲載日：2026-12-16</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/198454\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "秋田県"
+  ],
+  "industries": [],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [
+    "設備投資",
+    "人材育成",
+    "研究開発",
+    "デジタル化"
+  ],
+  "usePurpose": "人材育成・雇用、生産性向上・IT化、研究・商品開発、経営改善・経営強化",
+  "status": "open",
+  "workflow": "秋田県",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": null,
+  "endDate": "2027-01-31",
+  "referenceUrl": "https://www.pref.akita.lg.jp/pages/archive/71337",
+  "updatedAt": "2026-12-16T00:00:00.000Z",
+  "id": "jnet21-198454",
+  "slug": "jnet21-198454",
+  "title": "【募集中】令和8年度副業・兼業人材活用促進事業費補助金について（秋田県）",
+  "source": "jnet21"
+}

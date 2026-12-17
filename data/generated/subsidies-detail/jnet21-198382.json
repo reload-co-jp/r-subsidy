@@ -1,0 +1,28 @@
+{
+  "overview": "玉名市では、令和7年8月大雨により影響を受けている中小企業者で要件を満たす人へ利子の全額を3年間補給します。今回は、2年目（令和8年1月1日から12月31日支払分）の利子補給の申請受付を行います。申請期間：令和9年1月4日（月曜日）から2月26日（金曜日）まで募集期間2027年1月4日～2027年2月26日",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>玉名市では、令和7年8月大雨により影響を受けている中小企業者で要件を満たす人へ利子の全額を3年間補給します。今回は、2年目（令和8年1月1日から12月31日支払分）の利子補給の申請受付を行います。申請期間：令和9年1月4日（月曜日）から2月26日（金曜日）まで募集期間2027年1月4日～2027年2月26日</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：被災事業者支援</li><li>業種：指定無し</li><li>地域：熊本県</li><li>実施機関：玉名市</li><li>J-Net21掲載日：2026-12-15</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/198382\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "熊本県"
+  ],
+  "industries": [],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [],
+  "usePurpose": "被災事業者支援",
+  "status": "upcoming",
+  "workflow": "玉名市",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": "2027-01-04",
+  "endDate": "2027-02-26",
+  "referenceUrl": "https://www.city.tamana.lg.jp/q/aview/383/33953.html",
+  "updatedAt": "2026-12-15T00:00:00.000Z",
+  "id": "jnet21-198382",
+  "slug": "jnet21-198382",
+  "title": "令和7年8月大雨に伴う熊本県金融円滑化特別資金に対する利子補給補助金について（玉名市）",
+  "source": "jnet21"
+}

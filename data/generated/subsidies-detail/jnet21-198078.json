@@ -1,0 +1,32 @@
+{
+  "overview": "明和町では、町内における6次産業化を推進し、農漁業者及び農漁業者と連携して取り組む商工業者（中小企業者に限る。）の経営の安定化と競争力の強化・育成を図るため、6次産業化事業の支援に取り組んでいます。",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>明和町では、町内における6次産業化を推進し、農漁業者及び農漁業者と連携して取り組む商工業者（中小企業者に限る。）の経営の安定化と競争力の強化・育成を図るため、6次産業化事業の支援に取り組んでいます。</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：販路開拓、研究・商品開発、経営改善・経営強化、設備投資</li><li>業種：指定無し</li><li>地域：三重県</li><li>実施機関：明和町</li><li>J-Net21掲載日：2026-12-10</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/198078\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "三重県"
+  ],
+  "industries": [],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [
+    "設備投資",
+    "販路拡大",
+    "研究開発"
+  ],
+  "usePurpose": "販路開拓、研究・商品開発、経営改善・経営強化、設備投資",
+  "status": "unknown",
+  "workflow": "明和町",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": null,
+  "endDate": null,
+  "referenceUrl": "https://www.town.meiwa.mie.jp/main/soshiki/nousui_shoukouk/nourink/6jisangyouka/1622176619647.html",
+  "updatedAt": "2026-12-10T00:00:00.000Z",
+  "id": "jnet21-198078",
+  "slug": "jnet21-198078",
+  "title": "6次産業化支援事業（明和町）",
+  "source": "jnet21"
+}

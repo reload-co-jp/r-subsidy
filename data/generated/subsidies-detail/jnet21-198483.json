@@ -1,0 +1,33 @@
+{
+  "overview": "宿泊事業者の事務負担軽減及び宿泊税の円滑な徴収を図るため、宿泊事業者が実施するシステム改修等に要する費用を助成します。申請期限：令和9年2月28日（日曜日）当日消印有効募集期間2026年7月1日～2027年2月28日",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>宿泊事業者の事務負担軽減及び宿泊税の円滑な徴収を図るため、宿泊事業者が実施するシステム改修等に要する費用を助成します。申請期限：令和9年2月28日（日曜日）当日消印有効募集期間2026年7月1日～2027年2月28日</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：経営改善・経営強化</li><li>業種：宿泊業，飲食サービス業</li><li>地域：鹿児島県</li><li>実施機関：鹿児島市</li><li>J-Net21掲載日：2026-12-16</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/198483\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "鹿児島県"
+  ],
+  "industries": [
+    "宿泊業",
+    "飲食サービス業"
+  ],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [
+    "デジタル化"
+  ],
+  "usePurpose": "経営改善・経営強化",
+  "status": "upcoming",
+  "workflow": "鹿児島市",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": "2027-02-28",
+  "endDate": "2027-02-28",
+  "referenceUrl": "https://www.city.kagoshima.lg.jp/kan-senryaku/syukuhakuzei02.html",
+  "updatedAt": "2026-12-16T00:00:00.000Z",
+  "id": "jnet21-198483",
+  "slug": "jnet21-198483",
+  "title": "鹿児島市宿泊事業者システム改修等支援補助金",
+  "source": "jnet21"
+}

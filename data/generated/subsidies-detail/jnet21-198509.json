@@ -1,0 +1,30 @@
+{
+  "overview": "上尾市創業資金融資利子補給補助金とは、上尾市内で創業する人が、埼玉県制度融資または日本政策金融公庫が実施する融資のうち、創業資金に関する融資制度を利用した際に支払った利子の一部を上尾市が補助するものです。申請期限：令和9年2月26日募集期間～2027年2月26日",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>上尾市創業資金融資利子補給補助金とは、上尾市内で創業する人が、埼玉県制度融資または日本政策金融公庫が実施する融資のうち、創業資金に関する融資制度を利用した際に支払った利子の一部を上尾市が補助するものです。申請期限：令和9年2月26日募集期間～2027年2月26日</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：起業・創業、経営改善・経営強化</li><li>業種：指定無し</li><li>地域：埼玉県</li><li>実施機関：上尾市</li><li>J-Net21掲載日：2026-12-16</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/198509\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "埼玉県"
+  ],
+  "industries": [],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [
+    "創業"
+  ],
+  "usePurpose": "起業・創業、経営改善・経営強化",
+  "status": "upcoming",
+  "workflow": "上尾市",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": "2027-02-26",
+  "endDate": "2027-02-26",
+  "referenceUrl": "https://www.city.ageo.lg.jp/page/041116042502.html",
+  "updatedAt": "2026-12-16T00:00:00.000Z",
+  "id": "jnet21-198509",
+  "slug": "jnet21-198509",
+  "title": "上尾市創業資金融資利子補給補助金",
+  "source": "jnet21"
+}
