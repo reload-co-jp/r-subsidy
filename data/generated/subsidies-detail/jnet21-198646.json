@@ -1,0 +1,31 @@
+{
+  "overview": "県では、県内自動車関連企業におけるカーボンニュートラル化を支援するため、自動車関連企業が脱炭素化計画等に従って整備する設備等について、その導入費用の一部を補助します。申請期限：令和8年12月25日（金曜日）募集期間2026年5月14日～2026年12月25日",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>県では、県内自動車関連企業におけるカーボンニュートラル化を支援するため、自動車関連企業が脱炭素化計画等に従って整備する設備等について、その導入費用の一部を補助します。申請期限：令和8年12月25日（金曜日）募集期間2026年5月14日～2026年12月25日</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：環境・省エネ・SDGs、経営改善・経営強化、設備投資</li><li>業種：指定無し</li><li>地域：宮城県</li><li>実施機関：宮城県</li><li>J-Net21掲載日：2026-12-18</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/198646\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "宮城県"
+  ],
+  "industries": [],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [
+    "設備投資",
+    "省エネ"
+  ],
+  "usePurpose": "環境・省エネ・SDGs、経営改善・経営強化、設備投資",
+  "status": "upcoming",
+  "workflow": "宮城県",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": "2026-12-25",
+  "endDate": "2026-12-25",
+  "referenceUrl": "https://www.pref.miyagi.jp/soshiki/jidousha/carbon-neutral.html",
+  "updatedAt": "2026-12-18T00:00:00.000Z",
+  "id": "jnet21-198646",
+  "slug": "jnet21-198646",
+  "title": "令和8年度宮城県カーボンニュートラル化設備導入支援事業費補助金の募集について",
+  "source": "jnet21"
+}

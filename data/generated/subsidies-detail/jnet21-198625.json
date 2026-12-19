@@ -1,0 +1,31 @@
+{
+  "overview": "京都府では、障害のある人の安定的な雇用の確保や就労の機会の拡大を図るため、障害のある人を雇用する上で必要となる施設・設備等の整備や職場定着事業を実施する事業主へ補助を行っています。申請期限：令和9年2月26日募集期間2026年4月1日～2027年2月26日",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>京都府では、障害のある人の安定的な雇用の確保や就労の機会の拡大を図るため、障害のある人を雇用する上で必要となる施設・設備等の整備や職場定着事業を実施する事業主へ補助を行っています。申請期限：令和9年2月26日募集期間2026年4月1日～2027年2月26日</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：人材育成・雇用、経営改善・経営強化、設備投資</li><li>業種：指定無し</li><li>地域：京都府</li><li>実施機関：京都府</li><li>J-Net21掲載日：2026-12-17</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/198625\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "京都府"
+  ],
+  "industries": [],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [
+    "設備投資",
+    "人材育成"
+  ],
+  "usePurpose": "人材育成・雇用、経営改善・経営強化、設備投資",
+  "status": "upcoming",
+  "workflow": "京都府",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": "2027-02-26",
+  "endDate": "2027-02-26",
+  "referenceUrl": "https://www.pref.kyoto.jp/koyou/news/shisetuhojokin.html",
+  "updatedAt": "2026-12-17T00:00:00.000Z",
+  "id": "jnet21-198625",
+  "slug": "jnet21-198625",
+  "title": "京都府障害者雇用施設整備事業等事業費補助金（令和8年度分）",
+  "source": "jnet21"
+}

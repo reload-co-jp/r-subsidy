@@ -1,0 +1,33 @@
+{
+  "overview": "食材料費と光熱水費等の高騰により、負担が増加している市内の医療機関及び社会福祉施設事業所等の負担軽減を図るため、支援金を支給します。提出期限：令和9年1月31日（必着）募集期間～2027年1月31日",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>食材料費と光熱水費等の高騰により、負担が増加している市内の医療機関及び社会福祉施設事業所等の負担軽減を図るため、支援金を支給します。提出期限：令和9年1月31日（必着）募集期間～2027年1月31日</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：経営改善・経営強化</li><li>業種：卸売業，小売業 医療，福祉 教育，学習支援業</li><li>地域：北海道</li><li>実施機関：富良野市</li><li>J-Net21掲載日：2026-12-18</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/198728\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "北海道"
+  ],
+  "industries": [
+    "卸売業",
+    "小売業 医療",
+    "福祉 教育",
+    "学習支援業"
+  ],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [],
+  "usePurpose": "経営改善・経営強化",
+  "status": "upcoming",
+  "workflow": "富良野市",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": "2027-01-31",
+  "endDate": "2027-01-31",
+  "referenceUrl": "https://www.city.furano.hokkaido.jp/life/docs/2424956.html",
+  "updatedAt": "2026-12-18T00:00:00.000Z",
+  "id": "jnet21-198728",
+  "slug": "jnet21-198728",
+  "title": "令和8年度 富良野市医療・福祉施設等物価高騰特別支援金給付事業について",
+  "source": "jnet21"
+}

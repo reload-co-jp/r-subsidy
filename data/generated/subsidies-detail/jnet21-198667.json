@@ -1,0 +1,31 @@
+{
+  "overview": "物価上昇が続く中、労働条件の改善や労働者の生活の安定を図るため、賃金引上げの重要性が高まっています。本市では、厚生労働省の業務改善助成金を活用した生産性向上や賃金引上げに取り組む事業者に対する上乗せの補助金を支給しています。申請期限：令和9年3月31日募集期間～2027年3月31日",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>物価上昇が続く中、労働条件の改善や労働者の生活の安定を図るため、賃金引上げの重要性が高まっています。本市では、厚生労働省の業務改善助成金を活用した生産性向上や賃金引上げに取り組む事業者に対する上乗せの補助金を支給しています。申請期限：令和9年3月31日募集期間～2027年3月31日</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：生産性向上・IT化、経営改善・経営強化</li><li>業種：指定無し</li><li>地域：宮城県</li><li>実施機関：仙台市</li><li>J-Net21掲載日：2026-12-18</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/198667\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "宮城県"
+  ],
+  "industries": [],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [
+    "設備投資",
+    "デジタル化"
+  ],
+  "usePurpose": "生産性向上・IT化、経営改善・経営強化",
+  "status": "upcoming",
+  "workflow": "仙台市",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": "2027-03-31",
+  "endDate": "2027-03-31",
+  "referenceUrl": "https://www.city.sendai.jp/kikakushien/seisanseikoujou_chinginhikiage.html",
+  "updatedAt": "2026-12-18T00:00:00.000Z",
+  "id": "jnet21-198667",
+  "slug": "jnet21-198667",
+  "title": "（受付を再開いたします）仙台市生産性向上・賃金引上げ応援金",
+  "source": "jnet21"
+}

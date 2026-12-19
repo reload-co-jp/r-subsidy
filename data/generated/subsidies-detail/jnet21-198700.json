@@ -1,0 +1,36 @@
+{
+  "overview": "区内小規模企業者の円滑な事業承継を支援するため、経営基盤を強化するための設備更新等に要する経費の一部を区が助成します。対象件数：若干数（申込み順）募集期間2026年4月6日～",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>区内小規模企業者の円滑な事業承継を支援するため、経営基盤を強化するための設備更新等に要する経費の一部を区が助成します。対象件数：若干数（申込み順）募集期間2026年4月6日～</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：事業承継、経営改善・経営強化、設備投資</li><li>業種：製造業 卸売業，小売業 宿泊業，飲食サービス業 生活関連サービス業，娯楽業</li><li>地域：東京都</li><li>実施機関：港区立産業振興センター</li><li>J-Net21掲載日：2026-12-18</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/198700\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "tokyo",
+  "prefectures": [
+    "東京都"
+  ],
+  "industries": [
+    "製造業 卸売業",
+    "小売業 宿泊業",
+    "飲食サービス業 生活関連サービス業",
+    "娯楽業"
+  ],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [
+    "設備投資",
+    "事業承継"
+  ],
+  "usePurpose": "事業承継、経営改善・経営強化、設備投資",
+  "status": "open",
+  "workflow": "港区立産業振興センター",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": "2026-04-06",
+  "endDate": null,
+  "referenceUrl": "https://minato-sansin.com/hozyo_syokei/",
+  "updatedAt": "2026-12-18T00:00:00.000Z",
+  "id": "jnet21-198700",
+  "slug": "jnet21-198700",
+  "title": "小規模企業事業承継支援補助金（港区立産業振興センター）",
+  "source": "jnet21"
+}

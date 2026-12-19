@@ -1,0 +1,30 @@
+{
+  "overview": "市内中小企業者等が、若年者の地元への就職促進及び中小企業者等の人材確保を図ることを目的に、従業員への奨学金返還負担軽減制度を設け、奨学金返還のための金銭を支給する場合において、中小企業者等を対象に補助金を交付します。",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>市内中小企業者等が、若年者の地元への就職促進及び中小企業者等の人材確保を図ることを目的に、従業員への奨学金返還負担軽減制度を設け、奨学金返還のための金銭を支給する場合において、中小企業者等を対象に補助金を交付します。</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：人材育成・雇用、経営改善・経営強化</li><li>業種：指定無し</li><li>地域：京都府</li><li>実施機関：八幡市</li><li>J-Net21掲載日：2026-12-17</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/198612\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "京都府"
+  ],
+  "industries": [],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [
+    "人材育成"
+  ],
+  "usePurpose": "人材育成・雇用、経営改善・経営強化",
+  "status": "unknown",
+  "workflow": "八幡市",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": null,
+  "endDate": null,
+  "referenceUrl": "https://www.city.yawata.kyoto.jp/0000009443.html",
+  "updatedAt": "2026-12-17T00:00:00.000Z",
+  "id": "jnet21-198612",
+  "slug": "jnet21-198612",
+  "title": "八幡市中小企業者等奨学金返還支援事業補助金のご案内",
+  "source": "jnet21"
+}

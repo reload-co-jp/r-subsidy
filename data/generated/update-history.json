@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-17T07:02:07.445Z",
-  "totalCount": 4563,
+  "lastUpdated": "2026-12-19T05:55:15.673Z",
+  "totalCount": 4601,
   "sources": {
-    "jgrants": 3568,
+    "jgrants": 3570,
     "national": 0,
     "tokyo": 12,
     "manual": 6,
-    "jnet21": 995,
+    "jnet21": 1031,
     "mhlw": 36
   }
 }

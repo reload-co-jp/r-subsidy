@@ -1,0 +1,35 @@
+{
+  "overview": "本事業では、自動車運送事業者に対し、EV等の車両の導入に掛かる費用を支援する補助金を交付します。これによりEV等導入時の運用事例を創出し、その導入や運用に係るノウハウを収集、周知啓発を行うことで、自動車運送事業における脱炭素化を促進してまいります。申請受付期間：令和9年3月15日まで募集期間～2027年3月15日",
+  "detail": "<h2>実施機関からのお知らせ</h2><p>本事業では、自動車運送事業者に対し、EV等の車両の導入に掛かる費用を支援する補助金を交付します。これによりEV等導入時の運用事例を創出し、その導入や運用に係るノウハウを収集、周知啓発を行うことで、自動車運送事業における脱炭素化を促進してまいります。申請受付期間：令和9年3月15日まで募集期間～2027年3月15日</p>\n<h2>掲載情報</h2><ul><li>種類：補助金・助成金</li><li>分野：環境・省エネ・SDGs、経営改善・経営強化</li><li>業種：運輸業，郵便業 不動産業，物品賃貸業</li><li>地域：京都府</li><li>実施機関：京都市</li><li>J-Net21掲載日：2026-12-17</li></ul>\n<p>出典：<a href=\"https://j-net21.smrj.go.jp/snavi2/articles/198629\" target=\"_blank\" rel=\"noopener noreferrer\">J-Net21 支援情報ヘッドライン（中小機構）</a>。受付期間・補助額・申請方法は実施機関の公式ページで確認してください。</p>",
+  "region": "prefecture",
+  "prefectures": [
+    "京都府"
+  ],
+  "industries": [
+    "運輸業",
+    "郵便業 不動産業",
+    "物品賃貸業"
+  ],
+  "targetNumberOfEmployees": null,
+  "employeeMin": null,
+  "employeeMax": null,
+  "isForSME": true,
+  "purposes": [
+    "設備投資",
+    "省エネ"
+  ],
+  "usePurpose": "環境・省エネ・SDGs、経営改善・経営強化",
+  "status": "upcoming",
+  "workflow": "京都市",
+  "subsidizedRate": null,
+  "upperLimit": null,
+  "lowerLimit": null,
+  "startDate": "2027-03-15",
+  "endDate": "2027-03-15",
+  "referenceUrl": "https://www.city.kyoto.lg.jp/kankyo/page/0000351701.html",
+  "updatedAt": "2026-12-17T00:00:00.000Z",
+  "id": "jnet21-198629",
+  "slug": "jnet21-198629",
+  "title": "令和8年度京都市自動車運送事業者向け車両の脱炭素化モデル支援事業",
+  "source": "jnet21"
+}
